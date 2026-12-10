@@ -1,0 +1,20 @@
+Total images    : 743
+TEST accuracy   : 0.8048 (80.48%)
+TEST macro-F1   : 0.7135
+TEST weighted-F1: 0.8002
+
+                  precision    recall  f1-score   support
+
+  bacterial_spot     0.7045    0.5636    0.6263       110
+    early_blight     0.7524    0.8977    0.8187        88
+         healthy     0.8310    0.9365    0.8806        63
+     late_blight     0.8374    0.9279    0.8803       111
+       leaf_mold     0.9200    0.7582    0.8313        91
+    mosaic_virus     0.7143    0.8333    0.7692        54
+   septoria_spot     0.8037    0.8792    0.8397       149
+    spider_mites     0.0000    0.0000    0.0000         2
+yellow_leaf_curl     0.9259    0.6667    0.7752        75
+
+        accuracy                         0.8048       743
+       macro avg     0.7210    0.7181    0.7135       743
+    weighted avg     0.8082    0.8048    0.8002       743

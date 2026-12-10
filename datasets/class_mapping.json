@@ -1,0 +1,39 @@
+{
+  "train_dataset": {
+    "kaggle_slug": "mohamedgwad/balanced-classifier-plantdoc",
+    "kaggle_url": "https://www.kaggle.com/datasets/mohamedgwad/balanced-classifier-plantdoc",
+    "size_mb": 3529.1,
+    "split_used": "80/20 stratified train/val (seed=42)",
+    "num_classes": 9
+  },
+  "test_dataset": {
+    "kaggle_slug": "mohamedgwad/plan-doc",
+    "kaggle_url": "https://www.kaggle.com/datasets/mohamedgwad/plan-doc",
+    "size_mb": 236.3,
+    "total_images": 743,
+    "corrupt_images": 0,
+    "split_used": "Full dataset (unsplit held-out field test)"
+  },
+  "folder_to_checkpoint_class": {
+    "tomato_bacterial_spot": "bacterial_spot",
+    "tomato_early_blight": "early_blight",
+    "tomato_healthy": "healthy",
+    "tomato_late_blight": "late_blight",
+    "tomato_leaf_mold": "leaf_mold",
+    "tomato_septoria_leaf_spot": "septoria_spot",
+    "tomato_spider_mites_two_spotted_spider_mite": "spider_mites",
+    "tomato_tomato_mosaic_virus": "mosaic_virus",
+    "tomato_tomato_yellow_leaf_curl_virus": "yellow_leaf_curl"
+  },
+  "plan_doc_class_counts": {
+    "bacterial_spot": 110,
+    "early_blight": 88,
+    "healthy": 63,
+    "late_blight": 111,
+    "leaf_mold": 91,
+    "mosaic_virus": 54,
+    "septoria_spot": 149,
+    "spider_mites": 2,
+    "yellow_leaf_curl": 75
+  }
+}

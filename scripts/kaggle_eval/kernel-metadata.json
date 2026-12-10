@@ -1,0 +1,18 @@
+{
+  "id": "ziadelkenawy/vit-s16-eval-plan-doc",
+  "title": "ViT-S16 Eval on Plan-Doc",
+  "code_file": "eval_plantdoc_vit_s16.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohamedgwad/plan-doc",
+    "ziadelkenawy/vit-s16-plantdoc-weights"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

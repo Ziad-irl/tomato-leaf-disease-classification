@@ -1,0 +1,38 @@
+# Model checkpoints (distributed via GitHub Releases v1.0)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# Downloaded Kaggle datasets (fetch via scripts/download_datasets.py)
+datasets/balanced-classifier-plantdoc/
+datasets/plan-doc/
+datasets/*.zip
+
+# Kaggle notebook scratch / local draft artifacts
+__results___files/
+__huggingface_repos__.json
+/ViT_S16_PlantDoc_Report.pdf
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# LaTeX build artifacts
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

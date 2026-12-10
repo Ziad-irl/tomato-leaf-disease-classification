@@ -1,0 +1,592 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=1.7cm,bottom=1.9cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage[colorlinks=true,linkcolor=primaryblue,urlcolor=primaryblue,citecolor=primaryblue]{hyperref}
+
+% -------------------- Color Palette --------------------
+\definecolor{navy}{HTML}{0F172A}
+\definecolor{primaryblue}{HTML}{1D4ED8}
+\definecolor{deepblue}{HTML}{1E3A8A}
+\definecolor{lightblue}{HTML}{DBEAFE}
+\definecolor{softblue}{HTML}{EFF6FF}
+\definecolor{tealaccent}{HTML}{0F766E}
+\definecolor{lightteal}{HTML}{CCFBF1}
+\definecolor{softteal}{HTML}{F0FDFA}
+\definecolor{amberaccent}{HTML}{B45309}
+\definecolor{softamber}{HTML}{FFFBEB}
+\definecolor{roseaccent}{HTML}{BE123C}
+\definecolor{softrose}{HTML}{FFF1F2}
+\definecolor{slate}{HTML}{475569}
+\definecolor{muted}{HTML}{64748B}
+\definecolor{softgray}{HTML}{F8FAFC}
+\definecolor{bordergray}{HTML}{CBD5E1}
+\definecolor{warnrow}{HTML}{FFF7ED}
+
+% -------------------- Typography & Spacing --------------------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.18}
+
+\captionsetup{
+  font={small,sf},
+  labelfont={bf,color=navy},
+  textfont={color=slate},
+  skip=6pt
+}
+
+% Section styling
+\titleformat{\section}
+  {\large\sffamily\bfseries\color{navy}}
+  {\textcolor{primaryblue}{\thesection.}}
+  {0.5em}{}
+  [\vspace{-4pt}\textcolor{primaryblue}{\rule{\linewidth}{1.3pt}}]
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+
+\titleformat{\subsection}
+  {\normalsize\sffamily\bfseries\color{deepblue}}
+  {\thesubsection}
+  {0.5em}{}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+
+% Headers & Footers
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\sffamily\scriptsize\color{muted} ViT-S/16 Tomato Leaf Disease Classification --- Architecture, Attention, Results \& Research Gaps}
+\fancyfoot[R]{\sffamily\scriptsize\bfseries\color{slate} Page \thepage}
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \fancyfoot[R]{\sffamily\scriptsize\bfseries\color{slate} Page \thepage}
+}
+
+% Custom tcolorbox styles
+\newtcolorbox{calloutbox}[3][]{
+  enhanced,
+  colback=#2, colframe=#3,
+  colbacktitle=#3, coltitle=white,
+  boxrule=0.5pt, leftrule=3.5pt,
+  arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt,
+  toptitle=3pt, bottomtitle=3pt,
+  fonttitle=\sffamily\bfseries\footnotesize,
+  title=#1
+}
+
+\newtcolorbox{gapcard}[3]{
+  enhanced, breakable,
+  colback=white, colframe=bordergray,
+  borderline west={3.2pt}{0pt}{tealaccent},
+  boxrule=0.5pt, arc=3pt,
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  before skip=6pt, after skip=2pt,
+  title={\sffamily\bfseries\small\color{navy}#1 \hfill {\scriptsize\colorbox{#3}{\textcolor{navy}{\,\MakeUppercase{#2}\,}}}},
+  colbacktitle=softgray, coltitle=navy,
+  attach title to upper=\par\vspace{3pt}
+}
+
+\newcommand{\code}[1]{\texttt{\small\color{navy}#1}}
+
+% =========================================================================
+\begin{document}
+\thispagestyle{firstpage}
+
+% -------------------- COVER BANNER --------------------
+\begin{tcolorbox}[
+  enhanced,
+  colback=navy, colframe=navy,
+  interior style={left color=navy, right color=deepblue},
+  arc=6pt, boxrule=0pt,
+  left=14pt, right=14pt, top=12pt, bottom=11pt
+]
+  {\sffamily\scriptsize\bfseries\color{lightblue} GRADUATION PROJECT TECHNICAL EVALUATION REPORT}\\[4pt]
+  {\sffamily\LARGE\bfseries\color{white} Vision Transformer (ViT-S/16) for Tomato Leaf Disease Classification}\\[4pt]
+  {\sffamily\small\color{lightblue} Model Architecture, Multi-Head Self-Attention Mechanics, Held-Out Field Evaluation on \textit{Plan-Doc}, Optimization Roadmap \& Targetable Research Gaps}\\[7pt]
+  \textcolor{primaryblue!40}{\rule{\linewidth}{0.6pt}}\\[4pt]
+  {\sffamily\scriptsize\color{white}
+    \textbf{Model:} \texttt{vit\_small\_patch16\_224.augreg\_in21k\_ft\_in1k} \quad$\cdot$\quad
+    \textbf{Params:} 21,669,129 (82.7 MB)\\
+    \textbf{Train Source:} \texttt{mohamedgwad/balanced-classifier-plantdoc} \quad$\cdot$\quad
+    \textbf{Held-Out Test:} \texttt{mohamedgwad/plan-doc} (743 images, 9 classes)
+  }
+\end{tcolorbox}
+
+% -------------------- KPI SUMMARY STRIP --------------------
+\vspace{2pt}
+\noindent
+\begin{minipage}[t]{0.24\textwidth}
+  \begin{tcolorbox}[enhanced, colback=softgray, colframe=bordergray, borderline north={2.5pt}{0pt}{primaryblue}, boxrule=0.4pt, arc=3pt, left=7pt, right=7pt, top=5pt, bottom=5pt]
+    {\sffamily\tiny\bfseries\color{muted} PLAN-DOC TOP-1 ACC}\\[1pt]
+    {\sffamily\Large\bfseries\color{navy} 80.48\%}\\[1pt]
+    {\sffamily\scriptsize\color{slate} 598 / 743 field images}
+  \end{tcolorbox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\textwidth}
+  \begin{tcolorbox}[enhanced, colback=softgray, colframe=bordergray, borderline north={2.5pt}{0pt}{tealaccent}, boxrule=0.4pt, arc=3pt, left=7pt, right=7pt, top=5pt, bottom=5pt]
+    {\sffamily\tiny\bfseries\color{muted} PLAN-DOC TOP-2 ACC}\\[1pt]
+    {\sffamily\Large\bfseries\color{navy} 88.69\%}\\[1pt]
+    {\sffamily\scriptsize\color{slate} +8.21 pts ranking lift}
+  \end{tcolorbox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\textwidth}
+  \begin{tcolorbox}[enhanced, colback=softgray, colframe=bordergray, borderline north={2.5pt}{0pt}{amberaccent}, boxrule=0.4pt, arc=3pt, left=7pt, right=7pt, top=5pt, bottom=5pt]
+    {\sffamily\tiny\bfseries\color{muted} WEIGHTED / 8-CLS F1}\\[1pt]
+    {\sffamily\Large\bfseries\color{navy} 0.800 / 0.803}\\[1pt]
+    {\sffamily\scriptsize\color{slate} 9-cls Macro F1: 0.7135}
+  \end{tcolorbox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\textwidth}
+  \begin{tcolorbox}[enhanced, colback=softgray, colframe=bordergray, borderline north={2.5pt}{0pt}{roseaccent}, boxrule=0.4pt, arc=3pt, left=7pt, right=7pt, top=5pt, bottom=5pt]
+    {\sffamily\tiny\bfseries\color{muted} VAL $\rightarrow$ TEST DROP}\\[1pt]
+    {\sffamily\Large\bfseries\color{navy} $-19.39$ pts}\\[1pt]
+    {\sffamily\scriptsize\color{slate} 99.87\% val vs 80.48\% test}
+  \end{tcolorbox}
+\end{minipage}
+
+\vspace{4pt}
+\textbf{Executive Summary.} A pretrained Vision Transformer Small (\code{ViT-S/16}) was fine-tuned for 12 epochs on 9 tomato leaf disease classes from \code{balanced-classifier-plantdoc} and evaluated zero-shot via Kaggle CLI on all \textbf{743} real-world field images of \code{mohamedgwad/plan-doc}. While in-domain validation reached \textbf{99.87\%}, out-of-domain field accuracy settled at \textbf{80.48\%} (\textbf{0.8002} weighted F1; \textbf{88.69\%} Top-2 accuracy). Architectural, error, and calibration analyses trace this gap to three root causes---\textit{train/val near-duplicate leakage}, \textit{coarse $16\times 16$ patch tokenization blurring fine micro-lesions}, and \textit{domain-shift overconfidence}---and motivate a prioritized improvement roadmap alongside seven concrete research gaps for the graduation project.
+
+% =========================================================================
+\section{Model Architecture}
+
+The classifier uses \code{timm}'s \code{vit\_small\_patch16\_224.augreg\_in21k\_ft\_in1k} backbone---pretrained on \textbf{ImageNet-21k} with AugReg regularization (Steiner et al., 2021), fine-tuned on \textbf{ImageNet-1k}, and adapted with a 9-class linear classification head. Unlike CNNs that extract hierarchical local feature maps, ViT converts the input leaf image into a flat sequence of 196 non-overlapping $16\times 16$ patch embeddings processed by 12 isotropic Pre-Norm Transformer encoder layers.
+
+\begin{figure}[H]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  node distance=4.5mm,
+  box/.style={rectangle, rounded corners=3pt, draw=#1, fill=#1!10, line width=0.8pt, align=center, minimum height=11.5mm, inner sep=3.5pt},
+  darkbox/.style={rectangle, rounded corners=4pt, draw=navy, fill=deepblue, text=white, line width=0.9pt, align=center, minimum height=13mm, inner sep=4pt},
+  sbox/.style={rectangle, rounded corners=3pt, draw=#1, fill=#1!12, line width=0.8pt, align=center, minimum height=9.5mm, inner sep=3pt},
+  arr/.style={-{Stealth[length=2mm]}, line width=0.8pt, color=slate},
+  res/.style={-{Stealth[length=1.8mm]}, line width=0.75pt, color=primaryblue}
+]
+  % Top Pipeline
+  \node[box=primaryblue, text width=20mm] (inp) {\textbf{Input Leaf}\\$3\times 224\times 224$\\{\tiny $\mu=0.5, \sigma=0.5$}};
+  \node[box=tealaccent, right=of inp, text width=27mm] (patch) {\textbf{Patch Embed}\\{\tiny Conv2d(3$\to$384, k=16, s=16)}\\{\tiny $14\times 14=196$ tokens}};
+  \node[box=amberaccent, right=of patch, text width=26mm] (pos) {\textbf{+[CLS] \& PosEmb}\\{\tiny Concat [CLS] + Add $P$}\\{\tiny $(B, 197, 384)$}};
+  \node[darkbox, right=of pos, text width=29mm] (enc) {\textbf{12$\times$ Transformer}\\\textbf{Encoder Blocks}\\{\tiny 21.29M params (98.3\%)}};
+  \node[box=slate, right=of enc, text width=19mm] (ln) {\textbf{LN + [CLS]}\\{\tiny LayerNorm(384)}\\{\tiny Token 0}};
+  \node[box=roseaccent, right=of ln, text width=20mm] (head) {\textbf{Head}\\{\tiny Linear(384$\to$9)}\\{\tiny 9 classes}};
+
+  \draw[arr] (inp) -- (patch);
+  \draw[arr] (patch) -- (pos);
+  \draw[arr] (pos) -- (enc);
+  \draw[arr] (enc) -- (ln);
+  \draw[arr] (ln) -- (head);
+
+  % Block Detail Inset
+  \node[sbox=slate, text width=12mm, below=14mm of inp, xshift=4mm] (xin) {\textbf{$x_{\text{in}}$}\\{\tiny 197$\times$384}};
+  \node[sbox=slate, right=4mm of xin, text width=13mm] (ln1) {\textbf{LN 1}\\{\tiny dim=384}};
+  \node[sbox=primaryblue, right=3.5mm of ln1, text width=31mm] (mhsa) {\textbf{Fused MHSA}\\{\tiny 6 heads $\times d_k=64$}\\{\tiny qkv(1152)$\to$SDPA$\to$proj}};
+  \node[circle, draw=primaryblue, fill=primaryblue, text=white, inner sep=1pt, font=\sffamily\bfseries\footnotesize, right=3.5mm of mhsa] (add1) {+};
+  \node[sbox=slate, right=4mm of add1, text width=13mm] (ln2) {\textbf{LN 2}\\{\tiny dim=384}};
+  \node[sbox=tealaccent, right=3.5mm of ln2, text width=32mm] (mlp) {\textbf{Feed-Forward MLP}\\{\tiny Linear(384$\to$1536)+GELU}\\{\tiny Linear(1536$\to$384) [4$\times$]}};
+  \node[circle, draw=tealaccent, fill=tealaccent, text=white, inner sep=1pt, font=\sffamily\bfseries\footnotesize, right=3.5mm of mlp] (add2) {+};
+  \node[sbox=slate, right=3.5mm of add2, text width=12mm] (xout) {\textbf{$x_{\text{out}}$}\\{\tiny 197$\times$384}};
+
+  \draw[arr] (xin) -- (ln1);
+  \draw[arr] (ln1) -- (mhsa);
+  \draw[arr] (mhsa) -- (add1);
+  \draw[arr] (add1) -- (ln2);
+  \draw[arr] (ln2) -- (mlp);
+  \draw[arr] (mlp) -- (add2);
+  \draw[arr] (add2) -- (xout);
+
+  % Residuals
+  \coordinate (r1s) at ($(xin.east)!0.4!(ln1.west)$);
+  \draw[res] (r1s) -- ++(0,8.2mm) -| (add1.north) node[pos=0.25, above, font=\sffamily\tiny\bfseries, color=primaryblue] {Residual + DropPath ($0\to 0.1$)};
+  \coordinate (r2s) at ($(add1.east)!0.4!(ln2.west)$);
+  \draw[res, color=tealaccent] (r2s) -- ++(0,8.2mm) -| (add2.north) node[pos=0.25, above, font=\sffamily\tiny\bfseries, color=tealaccent] {Residual + DropPath ($0\to 0.1$)};
+
+  % Title & Frame for Inset
+  \node[font=\sffamily\scriptsize\bfseries, color=deepblue, anchor=west] (btitle) at ($(xin.north west)+(0,11.5mm)$) {Inside Each Pre-Norm Transformer Block (Repeated $\times 12$, \texttt{blocks.0}--\texttt{blocks.11})};
+  \node[font=\sffamily\tiny, color=muted] (bfoot) at ($(add1.south)+(4mm,-4.5mm)$) {Per-block cost: LN (1,536) + MHSA (591,360) + MLP (1,181,568) = 1,774,464 params $\times$ 12 = 21,293,568 params};
+
+  \begin{scope}[on background layer]
+    \node[rectangle, rounded corners=5pt, draw=primaryblue, dashed, fill=softgray, inner sep=4pt, fit=(xin)(xout)(btitle)(bfoot)] (inset) {};
+  \end{scope}
+
+  % Zoom connectors
+  \draw[primaryblue, dashed, line width=0.6pt] (enc.south west) -- (inset.north west);
+  \draw[primaryblue, dashed, line width=0.6pt] (enc.south east) -- (inset.north east);
+\end{tikzpicture}%
+}
+\caption{End-to-end architecture of \code{ViT-S/16} verified directly from \code{best\_vit\_s16.pth} (152 float32 tensors). Input images are tokenized into 196 non-overlapping $16\times 16$ patches, prepended with a learnable \code{[CLS]} token, and processed through 12 Pre-Norm Transformer blocks.}
+\label{fig:arch}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\sffamily\footnotesize
+\begin{tabularx}{\textwidth}{l X c r r}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Layer / Module}} &
+\textcolor{white}{\textbf{Operation \& Verified Tensor Shape}} &
+\textcolor{white}{\textbf{Output Shape}} &
+\textcolor{white}{\textbf{Parameters}} &
+\textcolor{white}{\textbf{Share}} \\
+\midrule
+Patch Embedding & \code{Conv2d(3, 384, k=16, s=16)} + bias & \code{(B, 196, 384)} & 295,296 & 1.36\% \\
+\rowcolor{softgray}
+Class Token & \code{cls\_token (1, 1, 384)} & \code{(B, 197, 384)} & 384 & 0.00\% \\
+Positional Embedding & \code{pos\_embed (1, 197, 384)} & \code{(B, 197, 384)} & 75,648 & 0.35\% \\
+\rowcolor{softgray}
+12$\times$ Transformer Blocks & Per block: $2\times$LN + \code{qkv(384$\to$1152)} + \code{proj(384$\to$384)} + \code{MLP(384$\to$1536$\to$384)} & \code{(B, 197, 384)} & 21,293,568 & 98.27\% \\
+Final LayerNorm & \code{LayerNorm(384)} & \code{(B, 197, 384)} & 768 & 0.00\% \\
+\rowcolor{softgray}
+Classification Head & \code{Linear(384, 9)} applied to \code{[CLS]} & \code{(B, 9)} & 3,465 & 0.02\% \\
+\midrule
+\rowcolor{softblue}
+\textbf{Total Model} & \textbf{152 float32 parameter tensors (82.7 MB checkpoint)} & \textbf{9 tomato classes} & \textbf{21,669,129} & \textbf{100.00\%} \\
+\bottomrule
+\end{tabularx}
+\caption{Exact parameter breakdown extracted from the saved checkpoint \code{best\_vit\_s16.pth}.}
+\label{tab:params}
+\end{table}
+
+\textbf{Training \& Evaluation Recipe.} Trained with \code{AdamW} ($\text{lr}=10^{-4}$, weight decay $0.05$), 1-epoch linear warmup + cosine decay over 12 epochs, label smoothing $\varepsilon=0.1$, stochastic depth (\code{drop\_path\_rate=0.1}), gradient norm clipping ($1.0$), and \code{fp16} mixed precision via \code{DataParallel} on Kaggle T4$\times$2 (global batch size $128$). Training augmentations applied \code{RandomResizedCrop(224, scale=(0.6, 1.0))}, flips, and mild \code{ColorJitter(0.2, 0.2, 0.2, 0.02)}; evaluation used \code{Resize(255)} $\rightarrow$ \code{CenterCrop(224)}.
+
+% =========================================================================
+\section{Deep-Dive: Multi-Head Self-Attention \& Fused SDPA}
+
+Unlike CNNs, which build global receptive fields slowly through deep stacks of local $3\times 3$ convolutions, ViT's \textbf{Multi-Head Self-Attention (MHSA)} allows \textbf{direct pairwise communication across all 197 tokens starting in Layer 1}. Every $16\times 16$ leaf patch directly queries every other patch and feeds evidence into the global \code{[CLS]} token.
+
+\begin{figure}[H]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  box/.style={rectangle, rounded corners=3pt, draw=#1, fill=#1!12, line width=0.8pt, align=center, inner sep=4pt},
+  arr/.style={-{Stealth[length=2mm]}, line width=0.8pt, color=slate}
+]
+  \node[box=slate, text width=19mm, minimum height=12mm] (x) {\textbf{$X=\text{LN}(x)$}\\{\tiny $(197\times 384)$}};
+  \node[box=primaryblue, right=5mm of x, text width=25mm, minimum height=15mm] (qkv) {\textbf{Fused QKV}\\{\tiny Linear(384$\to$1152)}\\{\tiny Split $\to$ 6 heads}\\{\tiny $d_k = 384/6 = 64$}};
+
+  \node[box=primaryblue, right=7mm of qkv, yshift=11mm, text width=19mm] (q) {\textbf{$Q_h$ (Query)}\\{\tiny $6\times 197\times 64$}};
+  \node[box=tealaccent, right=7mm of qkv, text width=19mm] (k) {\textbf{$K_h$ (Key)}\\{\tiny $6\times 197\times 64$}};
+  \node[box=amberaccent, right=7mm of qkv, yshift=-11mm, text width=19mm] (v) {\textbf{$V_h$ (Value)}\\{\tiny $6\times 197\times 64$}};
+
+  % Fused SDPA Dark Box
+  \node[rectangle, rounded corners=3pt, draw=cyan!70, fill=navy!85, text=white, text width=45mm, align=center, right=8mm of q, yshift=-3mm, inner sep=3pt] (s1) {\tiny 1. Scores: $S = (Q_h K_h^\top) / \sqrt{64}$};
+  \node[rectangle, rounded corners=3pt, draw=tealaccent!70, fill=navy!85, text=white, text width=45mm, align=center, below=2.5mm of s1, inner sep=3pt] (s2) {\tiny 2. Weights: $A = \mathrm{softmax}(S)\;[197\times 197]$};
+  \node[rectangle, rounded corners=3pt, draw=amberaccent!80, fill=navy!85, text=white, text width=45mm, align=center, below=2.5mm of s2, inner sep=3pt] (s3) {\tiny 3. Context: $\mathrm{head}_h = A\,V_h\;[197\times 64]$};
+  \node[font=\sffamily\scriptsize\bfseries, color=lightblue, above=1.5mm of s1] (sdpatitle) {Fused SDPA (On-Chip SRAM Tiling)};
+
+  \begin{scope}[on background layer]
+    \node[rectangle, rounded corners=5pt, draw=primaryblue, fill=navy, line width=1pt, inner sep=5pt, fit=(sdpatitle)(s1)(s2)(s3)] (sdpa) {};
+  \end{scope}
+
+  \node[box=tealaccent, right=6mm of sdpa, text width=28mm, minimum height=15mm] (out) {\textbf{Concat + Proj}\\{\tiny Concat 6 heads $\to$ 384}\\{\tiny Linear $W^O$ (384$\to$384)}\\{\tiny Mixes all subspaces}};
+
+  \draw[arr] (x) -- (qkv);
+  \draw[arr, color=primaryblue] (qkv.east) -- (q.west);
+  \draw[arr, color=tealaccent] (qkv.east) -- (k.west);
+  \draw[arr, color=amberaccent] (qkv.east) -- (v.west);
+  \draw[arr, color=primaryblue] (q.east) -- (sdpa.west |- s1.west);
+  \draw[arr, color=tealaccent] (k.east) -- (sdpa.west |- s1.south west);
+  \draw[arr, color=amberaccent] (v.east) -- (sdpa.west |- s3.west);
+  \draw[arr] (sdpa.east) -- (out.west);
+\end{tikzpicture}%
+}
+\caption{Multi-Head Self-Attention dataflow inside each \code{ViT-S/16} block. PyTorch's memory-efficient fused SDPA kernel on Tesla T4 computes $\mathrm{softmax}(QK^\top/\sqrt{64})V$ inside on-chip SRAM tiles without materializing the full $(B, 6, 197, 197)$ matrix in GPU HBM.}
+\label{fig:attn}
+\end{figure}
+
+\subsection{Step-by-Step Mathematical Formulation}
+Given the LayerNorm-normalized token sequence $X \in \mathbb{R}^{197\times 384}$ entering block $l$:
+\begin{enumerate}[leftmargin=16pt, itemsep=3pt, topsep=2pt]
+  \item \textbf{Joint Q, K, V Projection (\code{qkv}):} Each token is linearly mapped into a \textit{Query} (``what visual cue am I searching for?''), a \textit{Key} (``what visual pattern do I contain?''), and a \textit{Value} (``what feature representation should I pass forward?''):
+  \begin{equation}
+    [Q, K, V] = X W_{qkv} + b_{qkv}, \qquad W_{qkv} \in \mathbb{R}^{384\times 1152}
+  \end{equation}
+  The output is split and reshaped into $H = 6$ parallel heads of dimension $d_k = 384 / 6 = 64$.
+
+  \item \textbf{Scaled Dot-Product Attention (per head $h \in \{1,\dots,6\}$):}
+  \begin{equation}
+    \mathrm{head}_h = \mathrm{softmax}\!\left(\frac{Q_h K_h^\top}{\sqrt{d_k}}\right) V_h, \qquad \sqrt{d_k} = \sqrt{64} = 8
+  \end{equation}
+  \textit{Why divide by $\sqrt{d_k} = 8$?} If entries of $Q_h, K_h$ have zero mean and unit variance, their dot product has variance $d_k = 64$. Without dividing by $8$, dot products grow large in magnitude and push softmax into flat saturated tails where gradients vanish. Scaling by $1/8$ stabilizes variance near $1$ and preserves clean gradient flow.
+
+  \item \textbf{Multi-Head Concatenation \& Output Projection (\code{proj}):}
+  \begin{equation}
+    \mathrm{MHSA}(X) = \mathrm{Concat}(\mathrm{head}_1, \dots, \mathrm{head}_6)\, W^O + b^O, \qquad W^O \in \mathbb{R}^{384\times 384}
+  \end{equation}
+  Six independent heads let the same layer simultaneously track necrotic lesion borders, yellow chlorosis gradients, leaf margin curling, and foreground-vs-background separation.
+
+  \item \textbf{Fused SDPA Kernel on Tesla T4:} With \code{timm.layers.use\_fused\_attn()} enabled, PyTorch executes its fused SDPA kernel (\code{scaled\_dot\_product\_attention}) via the memory-efficient backend on Turing GPUs (Tesla T4). By tiling softmax computation in SRAM instead of writing the $197\times 197$ attention weights to slow HBM, it achieves mathematically identical outputs with lower memory bandwidth and faster throughput.
+\end{enumerate}
+
+\noindent
+\begin{minipage}[t]{0.485\textwidth}
+  \begin{calloutbox}[Why Self-Attention Helps on Leaf Diseases]{softblue}{primaryblue}
+    \small Systemic and macro-scale conditions (\code{healthy}: F1 \textbf{0.881}, \code{late\_blight}: \textbf{0.880}, \code{yellow\_leaf\_curl}, \code{mosaic\_virus}) depend on leaf-wide chlorosis, curling geometry, and multi-spot spread. Global self-attention aggregates evidence across the entire leaf into \code{[CLS]} from Layer 1.
+  \end{calloutbox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+  \begin{calloutbox}[The $16\times 16$ Patch Blind Spot]{softamber}{amberaccent}
+    \small Each patch compresses a $16\times 16$ pixel block ($\approx 7.1\%$ of image width) into one token. Pinhead necrotic specks (\code{bacterial\_spot} vs.\ \code{septoria\_spot}) and tiny \code{spider\_mites} stippling lose fine edge detail, and lacking CNN local bias makes ViT more sensitive to cluttered field backgrounds.
+  \end{calloutbox}
+\end{minipage}
+
+% =========================================================================
+\section{Training \& Held-Out \textit{Plan-Doc} Evaluation Results}
+
+\subsection{Training Curves \& The Label-Smoothing Entropy Floor}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{../results/curves.png}
+\caption{12-epoch training history on \code{balanced-classifier-plantdoc} (80/20 stratified split). Validation accuracy starts at 97.62\% (Epoch 1) and reaches 99.87\% (Epoch 12), while validation loss flatlines at 0.4888.}
+\label{fig:curves}
+\end{figure}
+
+\begin{calloutbox}[Diagnostic Insight: Why Loss Flatlined at 0.4888 and Early Stopping Never Fired]{softamber}{amberaccent}
+  With \code{LABEL\_SMOOTH = 0.1} over $K=9$ classes, the smoothed target assigns $0.9 + 0.1/9 = \mathbf{0.9111}$ to the true class and $0.1/9 = \mathbf{0.0111}$ to each of the 8 other classes. Its theoretical minimum cross-entropy (Shannon entropy floor) is:
+  \[
+    H_{\min} = -0.9111 \ln(0.9111) - 8 \times 0.0111 \ln(0.0111) \approx \mathbf{0.4848}
+  \]
+  Reaching \code{val\_loss = 0.4888} (within $0.004$ of the mathematical floor) and 99.87\% val accuracy---yet dropping \textbf{$-19.39$ pts} to \textbf{80.48\%} on \code{plan-doc}---confirms that: (1) augmented near-duplicates leaked across the random 80/20 split of \code{balanced-classifier-plantdoc}, preventing early stopping from firing; and (2) continued training drove the model to memorize source-domain background and lighting shortcuts.
+\end{calloutbox}
+
+\subsection{Held-Out Performance on Full \texttt{mohamedgwad/plan-doc} (743 Images)}
+
+During original Kaggle training, cell 5 errored because \code{plan-doc} prefixes folder names (\code{tomato\_bacterial\_spot}, \code{tomato\_septoria\_leaf\_spot}, etc.) whereas the checkpoint saved short class labels (\code{bacterial\_spot}, \code{septoria\_spot}). Mapping all 9 \code{plan-doc} folders 1-to-1 to the checkpoint classes evaluated all \textbf{743} images cleanly (0 corrupt).
+
+\begin{table}[H]
+\centering
+\sffamily\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l r r r r r r r}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Class Label}} &
+\textcolor{white}{\textbf{Support}} &
+\textcolor{white}{\textbf{Precision}} &
+\textcolor{white}{\textbf{Top-1 Rec.}} &
+\textcolor{white}{\textbf{Top-2 Rec.}} &
+\textcolor{white}{\textbf{F1-Score}} &
+\textcolor{white}{\textbf{Conf (OK)}} &
+\textcolor{white}{\textbf{Conf (Err)}} \\
+\midrule
+\code{healthy} & 63 & 0.8310 & 0.9365 & 0.9365 & \textbf{0.8806} & 0.902 & 0.899 \\
+\rowcolor{softgray}
+\code{late\_blight} & 111 & 0.8374 & 0.9279 & 0.9820 & \textbf{0.8803} & 0.907 & 0.710 \\
+\code{septoria\_spot} & 149 & 0.8037 & 0.8792 & 0.9530 & \textbf{0.8397} & 0.881 & 0.704 \\
+\rowcolor{softgray}
+\code{leaf\_mold} & 91 & 0.9200 & 0.7582 & 0.8352 & \textbf{0.8313} & 0.886 & 0.833 \\
+\code{early\_blight} & 88 & 0.7524 & 0.8977 & 0.9886 & \textbf{0.8187} & 0.899 & 0.681 \\
+\rowcolor{softgray}
+\code{yellow\_leaf\_curl} & 75 & 0.9259 & 0.6667 & 0.8000 & \textbf{0.7752} & 0.901 & 0.765 \\
+\code{mosaic\_virus} & 54 & 0.7143 & 0.8333 & 0.8889 & \textbf{0.7692} & 0.882 & 0.714 \\
+\rowcolor{warnrow}
+\code{bacterial\_spot} & 110 & 0.7045 & \textbf{0.5636} & 0.7091 & \textbf{0.6263} & 0.850 & 0.786 \\
+\rowcolor{warnrow}
+\code{spider\_mites} & 2 & 0.0000 & 0.0000 & 0.0000 & \textbf{0.0000} & --- & 0.923 \\
+\midrule
+\rowcolor{softblue}
+\textbf{Overall / Weighted Avg} & \textbf{743} & \textbf{0.8082} & \textbf{0.8048} & \textbf{0.8869} & \textbf{0.8002} & \textbf{0.889} & \textbf{0.769} \\
+Macro Avg (9 cls / 8 cls excl.\ mites) & 743 / 741 & 0.7210 / 0.8112 & 0.7181 / 0.8079 & 0.7889 / 0.8875 & \textbf{0.7135 / 0.8027} & --- & --- \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Per-class test performance and confidence calibration on full \code{mohamedgwad/plan-doc} ($n=743$).}
+\label{tab:perclass}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar,
+  width=0.92\textwidth,
+  height=6.6cm,
+  bar width=5.5pt,
+  bar shift=0pt,
+  xmin=0, xmax=112,
+  xtick={0,25,50,75,100},
+  xticklabels={0\%,25\%,50\%,75\%,100\%},
+  symbolic y coords={spider\_mites,bacterial\_spot,yellow\_leaf\_curl,leaf\_mold,mosaic\_virus,septoria\_spot,early\_blight,late\_blight,healthy},
+  ytick=data,
+  y tick label style={font=\sffamily\scriptsize},
+  x tick label style={font=\sffamily\scriptsize, color=slate},
+  xmajorgrids=true,
+  grid style={color=bordergray!60},
+  axis lines*=left,
+  enlarge y limits=0.09,
+  legend style={at={(0.5,1.04)}, anchor=south, legend columns=2, draw=none, font=\sffamily\scriptsize, /tikz/every even column/.append style={column sep=12pt}},
+]
+  % Top-2 bar underneath
+  \addplot[fill=primaryblue!32, draw=none, nodes near coords={\pgfmathprintnumber[fixed,precision=1]{\pgfplotspointmeta}\%}, nodes near coords style={font=\sffamily\tiny\bfseries, color=deepblue, anchor=west}] coordinates {
+    (0.0,spider\_mites)
+    (70.9,bacterial\_spot)
+    (80.0,yellow\_leaf\_curl)
+    (83.5,leaf\_mold)
+    (88.9,mosaic\_virus)
+    (95.3,septoria\_spot)
+    (98.9,early\_blight)
+    (98.2,late\_blight)
+    (93.7,healthy)
+  };
+  % Top-1 bar overlaid
+  \addplot[fill=primaryblue, draw=none] coordinates {
+    (0.0,spider\_mites)
+    (56.4,bacterial\_spot)
+    (66.7,yellow\_leaf\_curl)
+    (75.8,leaf\_mold)
+    (83.3,mosaic\_virus)
+    (87.9,septoria\_spot)
+    (89.8,early\_blight)
+    (92.8,late\_blight)
+    (93.7,healthy)
+  };
+  \legend{{Top-2 Recall (Overall: 88.69\%, +8.21 pts)}, {Top-1 Recall (Overall: 80.48\%)}}
+\end{axis}
+\end{tikzpicture}
+\caption{Per-class Top-1 vs.\ Top-2 recall on \code{plan-doc}. Top-2 recall jumps to \textbf{88.69\%} overall (98.9\% on \code{early\_blight}, 98.2\% on \code{late\_blight}, 95.3\% on \code{septoria\_spot}), showing strong underlying feature ranking even on misclassified boundary cases.}
+\label{fig:top2}
+\end{figure}
+
+\subsection{Confusion Matrix \& Calibration Diagnosis}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{../results/confusion_matrix.png}
+\caption{Normalized confusion matrix with raw image counts across all 743 images of \code{mohamedgwad/plan-doc}.}
+\label{fig:cm}
+\end{figure}
+
+\noindent
+\begin{minipage}[t]{0.485\textwidth}
+  \begin{calloutbox}[Primary Confusion Clusters (145 Total Errors)]{softgray}{deepblue}
+    \footnotesize\raggedright
+    \begin{itemize}[leftmargin=11pt, itemsep=2pt, topsep=1pt]
+      \item \textbf{Necrotic Spot Triad (51 errors, 35.2\%):} \code{bacterial\_spot} $\to$ \code{septoria\_spot} (20), \code{septoria\_spot} $\to$ \code{bacterial\_spot} (12), \code{bacterial\_spot} $\to$ \code{early\_blight} (11), \code{bacterial\_spot} $\to$ \code{late\_blight} (7). \code{bacterial\_spot} alone accounts for \textbf{33.1\%} of all errors (48/145).
+      \item \textbf{Viral Overlap (12 errors):} 16\% of \code{yellow\_leaf\_curl} (precision 92.6\%, recall 66.7\%) is predicted as \code{mosaic\_virus}.
+      \item \textbf{Fungal Blotch Overlap (8 errors):} 9\% of \code{leaf\_mold} misclassified as \code{late\_blight}.
+      \item \textbf{Long-Tail Evaluation Gap:} \code{spider\_mites} has only \textbf{2} images (0/2 correct), pulling 9-class Macro F1 down by nearly 9 pts ($0.8027 \to 0.7135$).
+    \end{itemize}
+  \end{calloutbox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+  \begin{calloutbox}[Severe Domain-Shift Overconfidence]{softrose}{roseaccent}
+    \footnotesize\raggedright
+    \begin{itemize}[leftmargin=11pt, itemsep=2pt, topsep=1pt]
+      \item Under label smoothing $\varepsilon=0.1$, the theoretical ceiling for softmax confidence is \textbf{0.9111}.
+      \item \textbf{Correct predictions:} mean $0.889$, median \textbf{0.912} (pinned at the label-smoothing ceiling).
+      \item \textbf{Wrong predictions:} mean $0.769$, median \textbf{0.850} --- and \textbf{61.4\% of all errors (89 / 145)} have confidence $\ge 0.80$.
+      \item \textbf{Practical Implication:} Raw softmax probabilities are unreliable for automated farmer treatment alerts without post-hoc calibration or conformal prediction sets.
+    \end{itemize}
+  \end{calloutbox}
+\end{minipage}
+
+% =========================================================================
+\section{Evaluation of Room for Improvement}
+
+\textbf{Verdict: Clear, measurable room for improvement exists (realistic target: 85--90\%+ Top-1 on \code{plan-doc}).} Achieving 80.48\% zero-shot field transfer from a single $224\times 224$ ViT-S/16 is a strong baseline, but the \textbf{+8.21 pt Top-1$\to$Top-2 gap} and \textbf{$-19.39$ pt Val$\to$Test domain drop} point directly to high-leverage engineering upgrades:
+
+\begin{table}[H]
+\centering
+\sffamily\footnotesize
+\begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}p{4.6cm} c c X}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Pri.}} &
+\textcolor{white}{\textbf{Improvement Strategy}} &
+\textcolor{white}{\textbf{Effort}} &
+\textcolor{white}{\textbf{Est.\ Gain}} &
+\textcolor{white}{\textbf{Target Bottleneck}} \\
+\midrule
+\textbf{P1} & \textbf{Test-Time Augmentation (TTA)} (5-view flip + multi-scale crop averaging) & Very Low & +1.0--2.5\% & Off-center field leaf framing sensitivity (no retraining) \\
+\rowcolor{softgray}
+\textbf{P2} & \textbf{Temperature Scaling / Conformal Sets} on a small field calibration slice & Very Low & Major ECE & Fixes 61.4\% high-confidence errors ($\ge 0.80$) \\
+\textbf{P3} & \textbf{Higher Res ($384\times 384$) or Hybrid Backbone} (\code{DINOv2-S/14}, \code{Swin-B-384}, \code{ConvNeXt-S-384}) & Medium & +3.0--6.0\% & 576 patches (vs 196) preserves fine \code{bacterial\_spot} vs.\ \code{septoria\_spot} lesion edges \\
+\rowcolor{softgray}
+\textbf{P4} & \textbf{Leaf Detection Pre-Stage} (YOLO / SAM leaf crop before ViT classification) & Medium & +3.0--7.0\% & Removes cluttered soil, hands, and multi-leaf field backgrounds \\
+\textbf{P5} & \textbf{pHash Deduplicated Split + Strong Augs} (\code{RandAugment}, \code{Mixup/CutMix}, \code{RandomErasing}) & Low--Med & +2.0--4.0\% & Eliminates 99.87\% leaked validation; breaks background shortcuts \\
+\rowcolor{softgray}
+\textbf{P6} & \textbf{Two-Stage Fine-Tuning + LLRD + Model EMA} & Low & +1.0--2.0\% & Preserves generalizable ImageNet-21k features past Epoch 4 \\
+\textbf{P7} & \textbf{ViT + CNN Ensemble} (\code{ViT/DINOv2} + \code{ConvNeXt-Small}) & Medium & +2.0--3.5\% & Fuses global attention with local lesion texture; converts Top-2 hits into Top-1 \\
+\bottomrule
+\end{tabularx}
+\caption{Prioritized engineering and modeling roadmap to close the lab-to-field performance gap.}
+\label{tab:roadmap}
+\end{table}
+
+% =========================================================================
+\section{Potential Research Gaps to Target in This Field}
+
+Beyond incremental accuracy tuning, our empirical evaluation exposes \textbf{seven under-addressed research gaps} in Vision Transformer-based plant pathology that form strong, publishable contributions for the graduation project:
+
+\begin{gapcard}{Gap 1: Lab-to-Field Domain Generalization \& Benchmark Leakage Auditing}{High Publishability}{lightteal}
+  \small
+  \textbf{\color{tealaccent}The Gap:} Most plant-disease ViT studies report 98--99.9\% accuracy on randomly split PlantVillage or pre-augmented datasets, masking near-duplicate leakage and severe real-world transfer failure (our own 99.87\% $\to$ 80.48\% drop).\\
+  \textbf{\color{tealaccent}Research Direction:} Establish a \textit{leakage-free perceptual-hash (pHash) grouped split protocol} paired with cross-dataset evaluation (source $\to$ PlantDoc / FieldPlant) and benchmark \textbf{Source-Free Test-Time Adaptation (Tent / SAR)} that adapts ViT LayerNorm statistics on unlabeled farm images on-the-fly.
+\end{gapcard}
+
+\begin{gapcard}{Gap 2: Attention-Guided Multi-Scale Zoom-In for Fine-Grained Micro-Lesions}{Architectural Novelty}{lightblue}
+  \small
+  \textbf{\color{tealaccent}The Gap:} Standard $224\times 224$ ViT-S/16 blurs tiny lesion morphology (\code{bacterial\_spot} recall 56.4\%; 35\% of all errors in the necrotic spot triad), while full $448\times 448$ ViTs quadruple quadratic self-attention cost ($\mathcal{O}(N^2)$).\\
+  \textbf{\color{tealaccent}Research Direction:} Design a \textbf{two-glimpse Attention-Guided Recrop ViT}: Pass 1 runs a fast $224\times 224$ ViT to capture global leaf context (viral curling/chlorosis) and extract \code{[CLS]} attention peaks; Pass 2 crops only the top-$k$ salient lesion patches from the high-resolution image to distinguish fine bacterial vs.\ fungal spots at low compute overhead.
+\end{gapcard}
+
+\begin{gapcard}{Gap 3: Uncertainty Calibration, Conformal Prediction Sets \& OOD Rejection}{High Practical Impact}{lightteal}
+  \small
+  \textbf{\color{tealaccent}The Gap:} Agricultural vision papers rarely evaluate calibration or abstention, yet \textbf{61.4\% of our field errors had confidence $\ge 0.80$}. Confusing fungal blight with bacterial spot leads to wrong chemical treatment and crop loss.\\
+  \textbf{\color{tealaccent}Research Direction:} Pair ViT embeddings with \textbf{Split Conformal Prediction} and \textbf{Energy/Mahalanobis OOD detection}. Leveraging the \textbf{88.69\% Top-2 accuracy}, a conformal predictor outputs a single diagnosis when certain or a statistically guaranteed 2-class shortlist (e.g., $\{\text{bacterial\_spot}, \text{septoria\_spot}\}$ at 90\% coverage) plus an ``Unknown / Non-Tomato'' rejection gate.
+\end{gapcard}
+
+\begin{gapcard}{Gap 4: Long-Tail \& Emerging Pathogen Recognition via Vision-Language Models}{Emerging Frontier}{lightblue}
+  \small
+  \textbf{\color{tealaccent}The Gap:} Real field datasets are sharply long-tailed (only \textbf{2} \code{spider\_mites} images in \code{plan-doc}, 0\% recall), and newly emerging crop pathogens rarely have thousands of labeled field photos.\\
+  \textbf{\color{tealaccent}Research Direction:} Evaluate \textbf{symptom-prompted Vision-Language Models (BioCLIP / SigLIP + LoRA / Tip-Adapter)} that align patch embeddings with structured agronomic symptom text (chlorotic halo, greasy dark spot, underside mold, spider-mite stippling) for 1-shot to 5-shot rare disease generalization.
+\end{gapcard}
+
+\begin{gapcard}{Gap 5: Background-Shortcut Suppression via Lesion-Faithful Attention Regularization}{Explainable AI (XAI)}{softamber}
+  \small
+  \textbf{\color{tealaccent}The Gap:} Standard cross-entropy training allows ViT attention heads to rely on soil or lab-background shortcuts, and raw last-layer attention heatmaps often fail to highlight actual lesions.\\
+  \textbf{\color{tealaccent}Research Direction:} Quantify attention faithfulness via \textbf{Attention Rollout / Transformer Attribution} against zero-shot leaf masks (SAM / Grounded-SAM), and add a lightweight \textbf{Attention-Masking Loss} penalizing \code{[CLS]} attention placed on non-leaf background tokens---simultaneously improving explainability and domain robustness.
+\end{gapcard}
+
+\begin{gapcard}{Gap 6: Real-World Multi-Leaf, Co-Infection (Multi-Label) \& Severity Grading}{Deployment Gap}{softamber}
+  \small
+  \textbf{\color{tealaccent}The Gap:} Softmax assumes a single centered leaf with one disease, whereas field photos contain overlapping canopy, co-infections (e.g., early blight + septoria), and farmers require \textit{severity grading} (mild/moderate/severe) for treatment decisions.\\
+  \textbf{\color{tealaccent}Research Direction:} Build a unified \textbf{Detect--Segment--Diagnose pipeline} combining lightweight leaf detection, multi-label ViT classification, and patch-attribution-based infected-area severity estimation.
+\end{gapcard}
+
+\begin{gapcard}{Gap 7: Cross-Architecture Knowledge Distillation for Offline Edge Farming}{Systems \& Edge AI}{softamber}
+  \small
+  \textbf{\color{tealaccent}The Gap:} High-accuracy $384\times 384$ ViTs or ViT+CNN ensembles exceed latency and memory budgets on offline smartphones or low-power farm edge devices.\\
+  \textbf{\color{tealaccent}Research Direction:} Distill a high-accuracy \textbf{ViT-384 + ConvNeXt-384 teacher ensemble} (matching logits and spatial attention/feature maps) into an \textbf{INT8-quantized \code{MobileViT} / \code{FastViT} / \code{ViT-Tiny} student}, benchmarking the full Field-Accuracy vs.\ Latency (ms) vs.\ Model Size (MB) Pareto frontier.
+\end{gapcard}
+
+\vspace{3pt}
+\begin{calloutbox}[Recommended Graduation Project Positioning (Highest Impact-to-Effort Combination)]{softteal}{tealaccent}
+  \small For a standout thesis built directly on this verified baseline, combine \textbf{Gap 1 + Gap 2 + Gap 3}: (1) establish a clean \textit{leakage-free cross-domain evaluation protocol}, (2) upgrade the backbone with \textit{attention-guided multi-scale / hybrid local--global classification} to break the \code{bacterial\_spot} bottleneck, and (3) wrap deployment in \textit{calibrated Conformal Prediction + leaf-faithful attention attribution} so farmers receive trustworthy, explainable diagnoses.
+\end{calloutbox}
+
+\end{document}

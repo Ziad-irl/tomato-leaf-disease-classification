@@ -1,0 +1,53 @@
+[{"stream_name":"stdout","time":24.984309136,"data":"torch: 2.11.0+cu130 | timm: 1.0.30 | device: cuda\n"}
+,{"stream_name":"stdout","time":25.022983544,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":25.611326877,"data":"Checkpoint: /kaggle/input/datasets/ziadelkenawy/vit-s16-plantdoc-weights/best_vit_s16.pth\n"}
+,{"stream_name":"stdout","time":25.611430577,"data":"PlantDoc root: /kaggle/input/datasets/mohamedgwad/plan-doc/plantDoc\n"}
+,{"stream_name":"stdout","time":27.00671551,"data":"Loaded checkpoint metadata: model=vit_small_patch16_224.augreg_in21k_ft_in1k, num_classes=9\n"}
+,{"stream_name":"stdout","time":27.006760163,"data":"Classes: ['bacterial_spot', 'early_blight', 'healthy', 'late_blight', 'leaf_mold', 'mosaic_virus', 'septoria_spot', 'spider_mites', 'yellow_leaf_curl']\n"}
+,{"stream_name":"stdout","time":84.361637554,"data":"\n"}
+,{"stream_name":"stdout","time":84.361679076,"data":"Found 743 valid test images across 9 classes.\n"}
+,{"stream_name":"stdout","time":84.361697622,"data":"\n"}
+,{"stream_name":"stdout","time":84.36171097,"data":"Per-class image counts:\n"}
+,{"stream_name":"stdout","time":84.372461155,"data":"label\n"}
+,{"stream_name":"stdout","time":84.372486943,"data":"bacterial_spot      110\n"}
+,{"stream_name":"stdout","time":84.372493112,"data":"early_blight         88\n"}
+,{"stream_name":"stdout","time":84.372497845,"data":"healthy              63\n"}
+,{"stream_name":"stdout","time":84.37250294,"data":"late_blight         111\n"}
+,{"stream_name":"stdout","time":84.372507706,"data":"leaf_mold            91\n"}
+,{"stream_name":"stdout","time":84.372512784,"data":"mosaic_virus         54\n"}
+,{"stream_name":"stdout","time":84.372517629,"data":"septoria_spot       149\n"}
+,{"stream_name":"stdout","time":84.372522574,"data":"spider_mites          2\n"}
+,{"stream_name":"stdout","time":84.372527553,"data":"yellow_leaf_curl     75\n"}
+,{"stream_name":"stdout","time":84.798694991,"data":"\n"}
+,{"stream_name":"stdout","time":84.798733987,"data":"Eval normalization: mean=(0.5, 0.5, 0.5), std=(0.5, 0.5, 0.5), resize=255, crop=224\n"}
+,{"stream_name":"stdout","time":109.678842995,"data":"\n"}
+,{"stream_name":"stdout","time":109.678882878,"data":"================ PLAN-DOC TEST RESULTS ================\n"}
+,{"stream_name":"stdout","time":109.678901292,"data":"Total images    : 743\n"}
+,{"stream_name":"stdout","time":109.678957246,"data":"TEST accuracy   : 0.8048 (80.48%)\n"}
+,{"stream_name":"stdout","time":109.67910238,"data":"TEST macro-F1   : 0.7135\n"}
+,{"stream_name":"stdout","time":109.679128789,"data":"TEST weighted-F1: 0.8002\n"}
+,{"stream_name":"stdout","time":109.679155016,"data":"\n"}
+,{"stream_name":"stdout","time":109.679162458,"data":"                  precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":109.679169533,"data":"\n"}
+,{"stream_name":"stdout","time":109.679175782,"data":"  bacterial_spot     0.7045    0.5636    0.6263       110\n"}
+,{"stream_name":"stdout","time":109.679182718,"data":"    early_blight     0.7524    0.8977    0.8187        88\n"}
+,{"stream_name":"stdout","time":109.679188667,"data":"         healthy     0.8310    0.9365    0.8806        63\n"}
+,{"stream_name":"stdout","time":109.679194813,"data":"     late_blight     0.8374    0.9279    0.8803       111\n"}
+,{"stream_name":"stdout","time":109.679200936,"data":"       leaf_mold     0.9200    0.7582    0.8313        91\n"}
+,{"stream_name":"stdout","time":109.679206543,"data":"    mosaic_virus     0.7143    0.8333    0.7692        54\n"}
+,{"stream_name":"stdout","time":109.679212076,"data":"   septoria_spot     0.8037    0.8792    0.8397       149\n"}
+,{"stream_name":"stdout","time":109.67923545,"data":"    spider_mites     0.0000    0.0000    0.0000         2\n"}
+,{"stream_name":"stdout","time":109.6792413,"data":"yellow_leaf_curl     0.9259    0.6667    0.7752        75\n"}
+,{"stream_name":"stdout","time":109.679246021,"data":"\n"}
+,{"stream_name":"stdout","time":109.679250388,"data":"        accuracy                         0.8048       743\n"}
+,{"stream_name":"stdout","time":109.679255085,"data":"       macro avg     0.7210    0.7181    0.7135       743\n"}
+,{"stream_name":"stdout","time":109.679259773,"data":"    weighted avg     0.8082    0.8048    0.8002       743\n"}
+,{"stream_name":"stdout","time":109.679275871,"data":"\n"}
+,{"stream_name":"stdout","time":110.329368196,"data":"Saved outputs to /kaggle/working\n"}
+,{"stream_name":"stderr","time":119.631542332,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":119.631590696,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":119.897248829,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":119.897279606,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":120.762097762,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":121.884601951,"data":"[NbConvertApp] Writing 326147 bytes to __results__.html\n"}
+]
