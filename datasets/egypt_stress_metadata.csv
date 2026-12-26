@@ -1,0 +1,26 @@
+rel_path,group,source_video,track_id,robot_detector_pred,robot_detector_conf,smooth_Z_cm,track_status
+closeup_leaf/test_2_ID_0007_Early_Blight.png,closeup_leaf,test_2,ID_0007,Early Blight,0.7923,13.99,FROZEN_STABLE
+closeup_leaf/test_2_ID_0006_Late_Blight.png,closeup_leaf,test_2,ID_0006,Late Blight,0.8195,11.04,FROZEN_STABLE
+closeup_leaf/test_2_ID_0008_Early_Blight.png,closeup_leaf,test_2,ID_0008,Early Blight,0.8093,10.66,FROZEN_STABLE
+closeup_leaf/test_2_ID_0009_Early_Blight.png,closeup_leaf,test_2,ID_0009,Early Blight,0.7477,10.23,FROZEN_STABLE
+closeup_leaf/test_2_ID_0012_Early_Blight.png,closeup_leaf,test_2,ID_0012,Early Blight,0.8627,7.57,FROZEN_STABLE
+closeup_leaf/test_2_ID_0013_Early_Blight.png,closeup_leaf,test_2,ID_0013,Early Blight,0.7999,9.21,FROZEN_STABLE
+far_background_fp/test_2_ID_0001_Late_Blight.png,far_background_fp,test_2,ID_0001,Late Blight,0.7498,323.55,FROZEN_STABLE
+far_background_fp/test_2_ID_0003_Healthy.png,far_background_fp,test_2,ID_0003,Healthy,0.7553,17.4,TRACKING
+far_background_fp/test_2_ID_0005_Early_Blight.png,far_background_fp,test_2,ID_0005,Early Blight,0.7376,13.87,TRACKING
+far_background_fp/test_2_ID_0014_Early_Blight.png,far_background_fp,test_2,ID_0014,Early Blight,0.6929,8.9,TRACKING
+closeup_leaf/test_3_ID_0004_Early_Blight.png,closeup_leaf,test_3,ID_0004,Early Blight,0.8334,7.85,FROZEN_STABLE
+closeup_leaf/test_3_ID_0002_Late_Blight.png,closeup_leaf,test_3,ID_0002,Late Blight,0.7942,8.64,FROZEN_STABLE
+closeup_leaf/test_3_ID_0005_Early_Blight.png,closeup_leaf,test_3,ID_0005,Early Blight,0.8403,7.07,FROZEN_STABLE
+closeup_leaf/test_3_ID_0011_Late_Blight.png,closeup_leaf,test_3,ID_0011,Late Blight,0.7876,15.15,FROZEN_STABLE
+closeup_leaf/test_3_ID_0009_Early_Blight.png,closeup_leaf,test_3,ID_0009,Early Blight,0.6984,10.27,FROZEN_STABLE
+far_background_fp/test_3_ID_0008_Early_Blight.png,far_background_fp,test_3,ID_0008,Early Blight,0.6899,15.8,TRACKING
+far_background_fp/test_3_ID_0001_Healthy.png,far_background_fp,test_3,ID_0001,Healthy,0.5829,7.2,TRACKING
+closeup_leaf/test_4_ID_0001_Early_Blight.png,closeup_leaf,test_4,ID_0001,Early Blight,0.814,18.99,FROZEN_STABLE
+closeup_leaf/test_4_ID_0007_Late_Blight.png,closeup_leaf,test_4,ID_0007,Late Blight,0.5187,14.42,FROZEN_STABLE
+closeup_leaf/test_4_ID_0002_Early_Blight.png,closeup_leaf,test_4,ID_0002,Early Blight,0.7555,19.79,FROZEN_STABLE
+closeup_leaf/test_4_ID_0010_Late_Blight.png,closeup_leaf,test_4,ID_0010,Late Blight,0.6523,15.79,FROZEN_STABLE
+closeup_leaf/test_4_ID_0003_Early_Blight.png,closeup_leaf,test_4,ID_0003,Early Blight,0.561,29.44,FROZEN_STABLE
+closeup_leaf/test_4_ID_0011_Late_Blight.png,closeup_leaf,test_4,ID_0011,Late Blight,0.5533,16.28,FROZEN_STABLE
+closeup_leaf/test_4_ID_0014_Late_Blight.png,closeup_leaf,test_4,ID_0014,Late Blight,0.6156,14.11,FROZEN_STABLE
+far_background_fp/test_4_ID_0001_Septoria_ceiling_fp.png,far_background_fp,test_4,ID_0001_sep,Septoria,0.8600,999.0,FAR_BG_FP

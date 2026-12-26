@@ -35,8 +35,10 @@ All Phase III–IV models (`Stages M1–M4`) were trained strictly on `clean_mul
 
 ---
 
-## Technical Reports (Compiled LaTeX PDFs)
+## Documentation & Technical Reports
 
+- **Complete Chronological Timeline & Thinking Process (`Stages 0 → M4`):** [`docs/TIMELINE_AND_METHODOLOGY.md`](docs/TIMELINE_AND_METHODOLOGY.md)
+- **Full 10-Dataset Audit, Rejected Trap Datasets & Egyptian RGB-D Shortlist:** [`datasets/README.md`](datasets/README.md)
 - **Master Thesis Report (`v2.0`, Stages 0–M4):** [`report/general_field_tomato_dg_report.pdf`](report/general_field_tomato_dg_report.pdf) (source: [`report/general_field_tomato_dg_report.tex`](report/general_field_tomato_dg_report.tex))
 - **Stage 0 Baseline Report (`v1.0`, `ViT-S/16` & Research Gaps):** [`report/vit_s16_plantdoc_report.pdf`](report/vit_s16_plantdoc_report.pdf) (source: [`report/vit_s16_plantdoc_report.tex`](report/vit_s16_plantdoc_report.tex))
 
@@ -45,6 +47,8 @@ All Phase III–IV models (`Stages M1–M4`) were trained strictly on `clean_mul
 ## Repository Structure
 
 ```text
+├── docs/
+│   └── TIMELINE_AND_METHODOLOGY.md        # Full Stage 0 -> M4 chronological timeline & scientific reasoning
 ├── notebooks/                             # 19 self-contained, executed Kaggle GPU notebooks (Stage 1 -> M4)
 ├── scripts/                               # Exact Kaggle training, auditing & evaluation scripts + metadata
 │   ├── stage1_tta_calibration/ ... stage8_dg_swin_b224/
@@ -67,5 +71,8 @@ All Phase III–IV models (`Stages M1–M4`) were trained strictly on `clean_mul
 ## Pretrained Checkpoints (`v1.0` & `v2.0` Releases)
 
 Trained `.pth` checkpoints are distributed via GitHub Releases to keep Git cloning fast:
-- **GitHub Release `v2.0` (Zero-Leakage Multi-Continent Champions):** `best_stage_m3b_dg_bioclip.pth`, `best_stage_m3_dg_dinov2_b14.pth`, `best_stage_m1_deconfounded_dg_swin.pth`, `best_stage_m2_mixstyle_supcon_swad_swin.pth`, plus compiled `general_field_tomato_dg_report.pdf`.
-- **GitHub Release `v1.0` (Stage 0 Baseline):** [`best_vit_s16.pth`](https://github.com/Ziad-irl/tomato-leaf-disease-classification-vit/releases/tag/v1.0).
+- **GitHub Release [`v2.0`](https://github.com/Ziad-irl/tomato-leaf-disease-classification/releases/tag/v2.0) (All Phase I–IV Champions + Thesis PDF):**
+  - Zero-Leakage Multi-Continent Champions: `best_stage_m3b_dg_bioclip.pth`, `best_stage_m3_dg_dinov2_b14.pth`, `best_stage_m1_deconfounded_dg_swin.pth`, `best_stage_m2_mixstyle_supcon_swad_swin.pth`
+  - Phase I–II Native-224px & LOCO Champions: `best_stage5b_swin_b_224.pth`, `best_stage6_convnext_b_224.pth`, `best_stage8_dg_swin_b_224.pth`
+  - Compiled 8-page Master Report: `general_field_tomato_dg_report.pdf`
+- **GitHub Release [`v1.0`](https://github.com/Ziad-irl/tomato-leaf-disease-classification/releases/tag/v1.0) (Stage 0 Baseline):** `best_vit_s16.pth`.
