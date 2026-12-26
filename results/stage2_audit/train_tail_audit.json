@@ -1,0 +1,755 @@
+{
+  "train_root": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only",
+  "siblings": [
+    "matching classes only"
+  ],
+  "classes": {
+    "bacterial_spot": {
+      "total": 17877,
+      "first_5": [
+        "bacterial_spot_aug_006450.jpg",
+        "bacterial_spot_aug_006451.jpg",
+        "bacterial_spot_aug_006452.jpg",
+        "bacterial_spot_aug_006453.jpg",
+        "bacterial_spot_aug_006454.jpg"
+      ],
+      "mid_5": [
+        "bacterial_spot_aug_015427.jpg",
+        "bacterial_spot_aug_015428.jpg",
+        "bacterial_spot_aug_015429.jpg",
+        "bacterial_spot_aug_015430.jpg",
+        "bacterial_spot_aug_015431.jpg"
+      ],
+      "last_10": [
+        "bacterial_spot_v64_006440.jpg",
+        "bacterial_spot_v64_006441.jpg",
+        "bacterial_spot_v64_006442.jpg",
+        "bacterial_spot_v64_006443.jpg",
+        "bacterial_spot_v64_006444.jpg",
+        "bacterial_spot_v64_006445.jpg",
+        "bacterial_spot_v64_006446.jpg",
+        "bacterial_spot_v64_006447.jpg",
+        "bacterial_spot_v64_006448.jpg",
+        "bacterial_spot_v64_006449.jpg"
+      ],
+      "patterns_all": [
+        [
+          "bacterial_spot_aug_N",
+          11504
+        ],
+        [
+          "bacterial_spot_vN_N",
+          6373
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "bacterial_spot_aug_N",
+          11504
+        ],
+        [
+          "bacterial_spot_vN_N",
+          3691
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "bacterial_spot_vN_N",
+          2682
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.364,
+          0.394,
+          0.318
+        ],
+        "rgb_std": [
+          0.19,
+          0.174,
+          0.174
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.359,
+          0.387,
+          0.313
+        ],
+        "rgb_std": [
+          0.2,
+          0.189,
+          0.186
+        ]
+      }
+    },
+    "early_blight": {
+      "total": 17840,
+      "first_5": [
+        "early_blight_aug_004956.jpg",
+        "early_blight_aug_004957.jpg",
+        "early_blight_aug_004958.jpg",
+        "early_blight_aug_004959.jpg",
+        "early_blight_aug_004960.jpg"
+      ],
+      "mid_5": [
+        "early_blight_aug_013924.jpg",
+        "early_blight_aug_013925.jpg",
+        "early_blight_aug_013926.jpg",
+        "early_blight_aug_013927.jpg",
+        "early_blight_aug_013928.jpg"
+      ],
+      "last_10": [
+        "early_blight_v64_004946.jpg",
+        "early_blight_v64_004947.jpg",
+        "early_blight_v64_004948.jpg",
+        "early_blight_v64_004949.jpg",
+        "early_blight_v64_004950.jpg",
+        "early_blight_v64_004951.jpg",
+        "early_blight_v64_004952.jpg",
+        "early_blight_v64_004953.jpg",
+        "early_blight_v64_004954.jpg",
+        "early_blight_v64_004955.jpg"
+      ],
+      "patterns_all": [
+        [
+          "early_blight_aug_N",
+          12976
+        ],
+        [
+          "early_blight_vN_N",
+          4864
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "early_blight_aug_N",
+          12976
+        ],
+        [
+          "early_blight_vN_N",
+          2188
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "early_blight_vN_N",
+          2676
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.404,
+          0.424,
+          0.376
+        ],
+        "rgb_std": [
+          0.196,
+          0.18,
+          0.208
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.406,
+          0.42,
+          0.371
+        ],
+        "rgb_std": [
+          0.198,
+          0.183,
+          0.213
+        ]
+      }
+    },
+    "healthy": {
+      "total": 17907,
+      "first_5": [
+        "healthy_aug_005410.jpg",
+        "healthy_aug_005411.jpg",
+        "healthy_aug_005412.jpg",
+        "healthy_aug_005413.jpg",
+        "healthy_aug_005414.jpg"
+      ],
+      "mid_5": [
+        "healthy_aug_014396.jpg",
+        "healthy_aug_014397.jpg",
+        "healthy_aug_014398.jpg",
+        "healthy_aug_014399.jpg",
+        "healthy_aug_014400.jpg"
+      ],
+      "last_10": [
+        "healthy_v64_005400.jpg",
+        "healthy_v64_005401.jpg",
+        "healthy_v64_005402.jpg",
+        "healthy_v64_005403.jpg",
+        "healthy_v64_005404.jpg",
+        "healthy_v64_005405.jpg",
+        "healthy_v64_005406.jpg",
+        "healthy_v64_005407.jpg",
+        "healthy_v64_005408.jpg",
+        "healthy_v64_005409.jpg"
+      ],
+      "patterns_all": [
+        [
+          "healthy_aug_N",
+          12550
+        ],
+        [
+          "healthy_vN_N",
+          5357
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "healthy_aug_N",
+          12550
+        ],
+        [
+          "healthy_vN_N",
+          2670
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "healthy_vN_N",
+          2687
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.448,
+          0.476,
+          0.423
+        ],
+        "rgb_std": [
+          0.171,
+          0.174,
+          0.185
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.446,
+          0.472,
+          0.424
+        ],
+        "rgb_std": [
+          0.192,
+          0.197,
+          0.207
+        ]
+      }
+    },
+    "late_blight": {
+      "total": 17744,
+      "first_5": [
+        "late_blight_aug_006756.jpg",
+        "late_blight_aug_006757.jpg",
+        "late_blight_aug_006758.jpg",
+        "late_blight_aug_006759.jpg",
+        "late_blight_aug_006760.jpg"
+      ],
+      "mid_5": [
+        "late_blight_aug_015712.jpg",
+        "late_blight_aug_015713.jpg",
+        "late_blight_aug_015714.jpg",
+        "late_blight_aug_015715.jpg",
+        "late_blight_aug_015716.jpg"
+      ],
+      "last_10": [
+        "late_blight_v64_006746.jpg",
+        "late_blight_v64_006747.jpg",
+        "late_blight_v64_006748.jpg",
+        "late_blight_v64_006749.jpg",
+        "late_blight_v64_006750.jpg",
+        "late_blight_v64_006751.jpg",
+        "late_blight_v64_006752.jpg",
+        "late_blight_v64_006753.jpg",
+        "late_blight_v64_006754.jpg",
+        "late_blight_v64_006755.jpg"
+      ],
+      "patterns_all": [
+        [
+          "late_blight_aug_N",
+          11141
+        ],
+        [
+          "late_blight_vN_N",
+          6603
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "late_blight_aug_N",
+          11141
+        ],
+        [
+          "late_blight_vN_N",
+          3941
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "late_blight_vN_N",
+          2662
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.384,
+          0.398,
+          0.344
+        ],
+        "rgb_std": [
+          0.185,
+          0.182,
+          0.185
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.399,
+          0.418,
+          0.352
+        ],
+        "rgb_std": [
+          0.2,
+          0.196,
+          0.201
+        ]
+      }
+    },
+    "leaf_mold": {
+      "total": 17868,
+      "first_5": [
+        "leaf_mold_aug_005038.jpg",
+        "leaf_mold_aug_005039.jpg",
+        "leaf_mold_aug_005040.jpg",
+        "leaf_mold_aug_005041.jpg",
+        "leaf_mold_aug_005042.jpg"
+      ],
+      "mid_5": [
+        "leaf_mold_aug_014015.jpg",
+        "leaf_mold_aug_014016.jpg",
+        "leaf_mold_aug_014017.jpg",
+        "leaf_mold_aug_014018.jpg",
+        "leaf_mold_aug_014019.jpg"
+      ],
+      "last_10": [
+        "leaf_mold_v64_005028.jpg",
+        "leaf_mold_v64_005029.jpg",
+        "leaf_mold_v64_005030.jpg",
+        "leaf_mold_v64_005031.jpg",
+        "leaf_mold_v64_005032.jpg",
+        "leaf_mold_v64_005033.jpg",
+        "leaf_mold_v64_005034.jpg",
+        "leaf_mold_v64_005035.jpg",
+        "leaf_mold_v64_005036.jpg",
+        "leaf_mold_v64_005037.jpg"
+      ],
+      "patterns_all": [
+        [
+          "leaf_mold_aug_N",
+          12898
+        ],
+        [
+          "leaf_mold_vN_N",
+          4970
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "leaf_mold_aug_N",
+          12898
+        ],
+        [
+          "leaf_mold_vN_N",
+          2289
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "leaf_mold_vN_N",
+          2681
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.389,
+          0.414,
+          0.379
+        ],
+        "rgb_std": [
+          0.175,
+          0.161,
+          0.189
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.399,
+          0.421,
+          0.394
+        ],
+        "rgb_std": [
+          0.182,
+          0.171,
+          0.201
+        ]
+      }
+    },
+    "mosaic_virus": {
+      "total": 17899,
+      "first_5": [
+        "mosaic_virus_aug_003913.jpg",
+        "mosaic_virus_aug_003914.jpg",
+        "mosaic_virus_aug_003915.jpg",
+        "mosaic_virus_aug_003916.jpg",
+        "mosaic_virus_aug_003917.jpg"
+      ],
+      "mid_5": [
+        "mosaic_virus_aug_012906.jpg",
+        "mosaic_virus_aug_012907.jpg",
+        "mosaic_virus_aug_012908.jpg",
+        "mosaic_virus_aug_012909.jpg",
+        "mosaic_virus_aug_012910.jpg"
+      ],
+      "last_10": [
+        "mosaic_virus_v64_003903.jpg",
+        "mosaic_virus_v64_003904.jpg",
+        "mosaic_virus_v64_003905.jpg",
+        "mosaic_virus_v64_003906.jpg",
+        "mosaic_virus_v64_003907.jpg",
+        "mosaic_virus_v64_003908.jpg",
+        "mosaic_virus_v64_003909.jpg",
+        "mosaic_virus_v64_003910.jpg",
+        "mosaic_virus_v64_003911.jpg",
+        "mosaic_virus_v64_003912.jpg"
+      ],
+      "patterns_all": [
+        [
+          "mosaic_virus_aug_N",
+          14025
+        ],
+        [
+          "mosaic_virus_vN_N",
+          3874
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "mosaic_virus_aug_N",
+          14025
+        ],
+        [
+          "mosaic_virus_vN_N",
+          1189
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "mosaic_virus_vN_N",
+          2685
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.425,
+          0.462,
+          0.35
+        ],
+        "rgb_std": [
+          0.201,
+          0.209,
+          0.167
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.442,
+          0.477,
+          0.374
+        ],
+        "rgb_std": [
+          0.215,
+          0.219,
+          0.19
+        ]
+      }
+    },
+    "septoria_spot": {
+      "total": 17722,
+      "first_5": [
+        "septoria_spot_aug_005205.jpg",
+        "septoria_spot_aug_005206.jpg",
+        "septoria_spot_aug_005207.jpg",
+        "septoria_spot_aug_005208.jpg",
+        "septoria_spot_aug_005209.jpg"
+      ],
+      "mid_5": [
+        "septoria_spot_aug_014154.jpg",
+        "septoria_spot_aug_014155.jpg",
+        "septoria_spot_aug_014156.jpg",
+        "septoria_spot_aug_014157.jpg",
+        "septoria_spot_aug_014158.jpg"
+      ],
+      "last_10": [
+        "septoria_spot_v64_005195.jpg",
+        "septoria_spot_v64_005196.jpg",
+        "septoria_spot_v64_005197.jpg",
+        "septoria_spot_v64_005198.jpg",
+        "septoria_spot_v64_005199.jpg",
+        "septoria_spot_v64_005200.jpg",
+        "septoria_spot_v64_005201.jpg",
+        "septoria_spot_v64_005202.jpg",
+        "septoria_spot_v64_005203.jpg",
+        "septoria_spot_v64_005204.jpg"
+      ],
+      "patterns_all": [
+        [
+          "septoria_spot_aug_N",
+          12677
+        ],
+        [
+          "septoria_spot_vN_N",
+          5045
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "septoria_spot_aug_N",
+          12677
+        ],
+        [
+          "septoria_spot_vN_N",
+          2386
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "septoria_spot_vN_N",
+          2659
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.462,
+          0.486,
+          0.399
+        ],
+        "rgb_std": [
+          0.186,
+          0.174,
+          0.199
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.458,
+          0.479,
+          0.402
+        ],
+        "rgb_std": [
+          0.192,
+          0.179,
+          0.21
+        ]
+      }
+    },
+    "spider_mites": {
+      "total": 17995,
+      "first_5": [
+        "spider_mites_aug_004279.jpg",
+        "spider_mites_aug_004280.jpg",
+        "spider_mites_aug_004281.jpg",
+        "spider_mites_aug_004282.jpg",
+        "spider_mites_aug_004283.jpg"
+      ],
+      "mid_5": [
+        "spider_mites_aug_013277.jpg",
+        "spider_mites_aug_013278.jpg",
+        "spider_mites_aug_013279.jpg",
+        "spider_mites_aug_013280.jpg",
+        "spider_mites_aug_013281.jpg"
+      ],
+      "last_10": [
+        "spider_mites_v64_004269.jpg",
+        "spider_mites_v64_004270.jpg",
+        "spider_mites_v64_004271.jpg",
+        "spider_mites_v64_004272.jpg",
+        "spider_mites_v64_004273.jpg",
+        "spider_mites_v64_004274.jpg",
+        "spider_mites_v64_004275.jpg",
+        "spider_mites_v64_004276.jpg",
+        "spider_mites_v64_004277.jpg",
+        "spider_mites_v64_004278.jpg"
+      ],
+      "patterns_all": [
+        [
+          "spider_mites_aug_N",
+          13720
+        ],
+        [
+          "spider_mites_vN_N",
+          4275
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "spider_mites_aug_N",
+          13720
+        ],
+        [
+          "spider_mites_vN_N",
+          1575
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "spider_mites_vN_N",
+          2700
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.393,
+          0.393,
+          0.34
+        ],
+        "rgb_std": [
+          0.204,
+          0.185,
+          0.196
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.406,
+          0.405,
+          0.353
+        ],
+        "rgb_std": [
+          0.212,
+          0.193,
+          0.208
+        ]
+      }
+    },
+    "yellow_leaf_curl": {
+      "total": 17941,
+      "first_5": [
+        "yellow_leaf_curl_aug_007348.jpg",
+        "yellow_leaf_curl_aug_007349.jpg",
+        "yellow_leaf_curl_aug_007350.jpg",
+        "yellow_leaf_curl_aug_007351.jpg",
+        "yellow_leaf_curl_aug_007352.jpg"
+      ],
+      "mid_5": [
+        "yellow_leaf_curl_aug_016339.jpg",
+        "yellow_leaf_curl_aug_016340.jpg",
+        "yellow_leaf_curl_aug_016341.jpg",
+        "yellow_leaf_curl_aug_016342.jpg",
+        "yellow_leaf_curl_aug_016343.jpg"
+      ],
+      "last_10": [
+        "yellow_leaf_curl_v64_007338.jpg",
+        "yellow_leaf_curl_v64_007339.jpg",
+        "yellow_leaf_curl_v64_007340.jpg",
+        "yellow_leaf_curl_v64_007341.jpg",
+        "yellow_leaf_curl_v64_007342.jpg",
+        "yellow_leaf_curl_v64_007343.jpg",
+        "yellow_leaf_curl_v64_007344.jpg",
+        "yellow_leaf_curl_v64_007345.jpg",
+        "yellow_leaf_curl_v64_007346.jpg",
+        "yellow_leaf_curl_v64_007347.jpg"
+      ],
+      "patterns_all": [
+        [
+          "yellow_leaf_curl_aug_N",
+          10629
+        ],
+        [
+          "yellow_leaf_curl_vN_N",
+          7312
+        ]
+      ],
+      "patterns_first85": [
+        [
+          "yellow_leaf_curl_aug_N",
+          10629
+        ],
+        [
+          "yellow_leaf_curl_vN_N",
+          4620
+        ]
+      ],
+      "patterns_last15": [
+        [
+          "yellow_leaf_curl_vN_N",
+          2692
+        ]
+      ],
+      "head85_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.425,
+          0.454,
+          0.337
+        ],
+        "rgb_std": [
+          0.163,
+          0.145,
+          0.177
+        ]
+      },
+      "tail15_stats": {
+        "n_sampled": 150,
+        "plan_doc_dhash_hits": 0,
+        "rgb_mean": [
+          0.415,
+          0.45,
+          0.33
+        ],
+        "rgb_std": [
+          0.171,
+          0.154,
+          0.186
+        ]
+      }
+    }
+  }
+}

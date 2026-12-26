@@ -1,0 +1,18 @@
+{
+  "id": "ziadelkenawy/stage-4b-vit-b16-384-plantdoc",
+  "title": "Stage 4b ViT B16 384 PlantDoc",
+  "code_file": "train_stage4b_vitb384.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "mohamedgwad/plan-doc",
+    "mamtag/tomato-village"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

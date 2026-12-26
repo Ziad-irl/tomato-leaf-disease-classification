@@ -1,0 +1,121 @@
+[{"stream_name":"stdout","time":21.020522831,"data":"Device: cuda (GPUs=2) | PyTorch 2.11.0+cu130 | timm 1.0.30\n"}
+,{"stream_name":"stdout","time":21.020590398,"data":"\n"}
+,{"stream_name":"stdout","time":21.020597656,"data":"=== /kaggle/input directory inventory ===\n"}
+,{"stream_name":"stdout","time":21.123358228,"data":"  /kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision       -\u003e ['README.dataset.txt', 'README.roboflow.txt', 'data.yaml', 'test', 'train', 'valid']\n"}
+,{"stream_name":"stdout","time":21.215639324,"data":"  /kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code -\u003e ['README.md', 'aggregate_results.csv', 'cross-dataset-tomato-disease-transfer.ipynb', 'image_manifest.csv', 'images_e1_part1', 'images_e1_part2']\n"}
+,{"stream_name":"stdout","time":21.286976239,"data":"  /kaggle/input/datasets/manhhoangvan/fieldplant                                        -\u003e ['data.yaml', 'train']\n"}
+,{"stream_name":"stdout","time":21.350321063,"data":"  /kaggle/input/datasets/mariaboukhelf/plantwild                                        -\u003e ['plantwild']\n"}
+,{"stream_name":"stdout","time":21.425813047,"data":"  /kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc                       -\u003e ['matching classes only']\n"}
+,{"stream_name":"stdout","time":21.498095173,"data":"  /kaggle/input/datasets/mohamedgwad/plan-doc                                           -\u003e ['plantDoc']\n"}
+,{"stream_name":"stdout","time":21.632624339,"data":"  /kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection                -\u003e ['Cashew anthracnose', 'Cashew gumosis', 'Cashew healthy', 'Cashew leaf miner', 'Cashew red rust', 'Cassava bacterial blight']\n"}
+,{"stream_name":"stdout","time":21.702748842,"data":"  /kaggle/input/datasets/nirmalsankalana/taiwan-tomato-leaves-dataset                   -\u003e ['data']\n"}
+,{"stream_name":"stdout","time":21.794402757,"data":"  /kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset                              -\u003e ['Detection_Dataset', 'Phase_I-Dataset', 'Phase_II-Dataset', 'Raw_Dataset']\n"}
+,{"stream_name":"stdout","time":21.926007173,"data":"  /kaggle/input/datasets/ziadelkenawy/vit-s16-plantdoc-weights                          -\u003e ['best_vit_s16.pth']\n"}
+,{"stream_name":"stdout","time":21.991506404,"data":"  /kaggle/input/notebooks/ziadelkenawy/stage-5b-swin-base-224-plantdoc                  -\u003e ['__huggingface_repos__.json', '__output__.json', '__results__.html', '__script__.ipynb', '__script__.py', 'best_stage5b_swin_b_224.pth']\n"}
+,{"stream_name":"stdout","time":22.055663909,"data":"  /kaggle/input/notebooks/ziadelkenawy/stage-6-convnext-base-224-plantdoc               -\u003e ['__huggingface_repos__.json', '__output__.json', '__results__.html', '__script__.ipynb', '__script__.py', 'best_stage6_convnext_b_224.pth']\n"}
+,{"stream_name":"stdout","time":22.119597597,"data":"  /kaggle/input/notebooks/ziadelkenawy/stage-8-dg-cosine-swin-b224-loco                 -\u003e ['__huggingface_repos__.json', '__output__.json', '__results__.html', '__script__.ipynb', '__script__.py', 'best_stage8_dg_swin_b_224.pth']\n"}
+,{"stream_name":"stdout","time":22.119678736,"data":"\n"}
+,{"stream_name":"stdout","time":22.119686967,"data":"=== [STAGE D2] Loading all candidate Train \u0026 Holdout datasets ===\n"}
+,{"stream_name":"stdout","time":29.321392653,"data":"  balanced-classifier-plantdoc: kept 48673 originals; skipped 112120 _aug_ copies\n"}
+,{"stream_name":"stdout","time":30.697624657,"data":"  CCMT Ghana folders: {('Tomato healthy', 2): 470, ('Tomato leaf blight', -1): 1301, ('Tomato leaf curl', 8): 518, ('Tomato septoria leaf spot', 6): 2743, ('Tomato verticulium wilt', -2): 773}\n"}
+,{"stream_name":"stdout","time":55.380735892,"data":"  Eng-2026: train=2201, holdout_E2=1326\n"}
+,{"stream_name":"stdout","time":55.630100731,"data":"  SLIF-Tomato Raw_Dataset folders: {('Bacterial_Spot', 0): 21, ('Early_Blight', 1): 513, ('Healthy', 2): 44, ('Late_Blight', 3): 34, ('Mosaic', 5): 198, ('Powdery_Mildew', -2): 23, ('Septoria', 6): 12, ('Wilt', -2): 45}\n"}
+,{"stream_name":"stdout","time":55.903494898,"data":"  plan-doc folders: {('tomato_bacterial_spot', 0): 110, ('tomato_early_blight', 1): 88, ('tomato_healthy', 2): 63, ('tomato_late_blight', 3): 111, ('tomato_leaf_mold', 4): 91, ('tomato_septoria_leaf_spot', 6): 149, ('tomato_spider_mites_two_spotted_spider_mite', 7): 2, ('tomato_tomato_mosaic_virus', 5): 54, ('tomato_tomato_yellow_leaf_curl_virus', 8): 75}\n"}
+,{"stream_name":"stdout","time":279.552645837,"data":"  FieldPlant Cameroon unique tomato images: 1403\n"}
+,{"stream_name":"stdout","time":282.221346688,"data":"  PlantWild folders: {('tomato bacterial leaf spot', 0): 280, ('tomato early blight', 1): 346, ('tomato late blight', 3): 295, ('tomato leaf', 2): 226, ('tomato leaf mold', 4): 239, ('tomato mosaic virus', 5): 189, ('tomato septoria leaf spot', 6): 220, ('tomato yellow leaf curl virus', 8): 171}\n"}
+,{"stream_name":"stdout","time":282.624392124,"data":"  Taiwan folders: {('Bacterial spot', 0): 110, ('Black mold', -2): 67, ('Gray spot', -2): 84, ('Late blight', 3): 98, ('health', 2): 106, ('powdery mildew', -2): 157}\n"}
+,{"stream_name":"stdout","time":282.630207477,"data":"  TRAIN_balanced_orig       : raw= 48673 | labels={0: 6373, 1: 4864, 2: 5357, 3: 6603, 4: 4970, 5: 3874, 6: 5045, 7: 4275, 8: 7312}\n"}
+,{"stream_name":"stdout","time":282.631666566,"data":"  TRAIN_CCMT_Ghana          : raw=  5805 | labels={-2: 773, -1: 1301, 2: 470, 6: 2743, 8: 518}\n"}
+,{"stream_name":"stdout","time":282.631951223,"data":"  TRAIN_Sylhet_BD_Full      : raw=   516 | labels={-2: 38, 0: 25, 1: 168, 2: 188, 3: 97}\n"}
+,{"stream_name":"stdout","time":282.632257443,"data":"  TRAIN_Sylhet_BD_Crop      : raw=  1093 | labels={-2: 142, 0: 49, 1: 431, 2: 188, 3: 248, 4: 35}\n"}
+,{"stream_name":"stdout","time":282.632796238,"data":"  TRAIN_Eng2026_E1_Target   : raw=  2201 | labels={0: 488, 1: 724, 2: 483, 3: 272, 8: 234}\n"}
+,{"stream_name":"stdout","time":282.633086932,"data":"  TRAIN_SLIF_SriLanka       : raw=   890 | labels={-2: 68, 0: 21, 1: 513, 2: 44, 3: 34, 5: 198, 6: 12}\n"}
+,{"stream_name":"stdout","time":282.633312339,"data":"  HOLDOUT_plan_doc          : raw=   743 | labels={0: 110, 1: 88, 2: 63, 3: 111, 4: 91, 5: 54, 6: 149, 7: 2, 8: 75}\n"}
+,{"stream_name":"stdout","time":282.633881247,"data":"  HOLDOUT_FieldPlant_CM     : raw=  1403 | labels={-2: 953, -1: 357, 2: 14, 5: 13, 8: 66}\n"}
+,{"stream_name":"stdout","time":282.63430622,"data":"  HOLDOUT_PlantWild         : raw=  1966 | labels={0: 280, 1: 346, 2: 226, 3: 295, 4: 239, 5: 189, 6: 220, 8: 171}\n"}
+,{"stream_name":"stdout","time":282.634761917,"data":"  HOLDOUT_Eng2026_E2        : raw=  1326 | labels={1: 419, 2: 464, 3: 443}\n"}
+,{"stream_name":"stdout","time":282.635022768,"data":"  HOLDOUT_Taiwan            : raw=   622 | labels={-2: 308, 0: 110, 2: 106, 3: 98}\n"}
+,{"stream_name":"stdout","time":282.635091199,"data":"\n"}
+,{"stream_name":"stdout","time":282.635100329,"data":"=== Hashing \u0026 quality-checking all images (ThreadPool) ===\n"}
+,{"stream_name":"stdout","time":560.175344157,"data":"  TRAIN_balanced_orig       : ok= 48673 corrupt=0 tiny=  0 aspect\u003e4=0 med=256x256 (277.5s)\n"}
+,{"stream_name":"stdout","time":593.936151012,"data":"  TRAIN_CCMT_Ghana          : ok=  5792 corrupt=13 tiny=  0 aspect\u003e4=0 med=400x400 (33.8s)\n"}
+,{"stream_name":"stdout","time":597.366560902,"data":"  TRAIN_Sylhet_BD_Full      : ok=   516 corrupt=0 tiny=  0 aspect\u003e4=0 med=640x640 (3.4s)\n"}
+,{"stream_name":"stdout","time":600.254654028,"data":"  TRAIN_Sylhet_BD_Crop      : ok=  1093 corrupt=0 tiny=757 aspect\u003e4=0 med=61x40 (2.9s)\n"}
+,{"stream_name":"stdout","time":621.620492112,"data":"  TRAIN_Eng2026_E1_Target   : ok=  2201 corrupt=0 tiny=  0 aspect\u003e4=0 med=640x640 (21.4s)\n"}
+,{"stream_name":"stdout","time":647.391153891,"data":"  TRAIN_SLIF_SriLanka       : ok=   890 corrupt=0 tiny=  0 aspect\u003e4=2 med=4608x3456 (25.8s)\n"}
+,{"stream_name":"stdout","time":653.713122775,"data":"  HOLDOUT_plan_doc          : ok=   743 corrupt=0 tiny=  0 aspect\u003e4=0 med=640x563 (6.3s)\n"}
+,{"stream_name":"stdout","time":675.645590276,"data":"  HOLDOUT_FieldPlant_CM     : ok=  1403 corrupt=0 tiny=  0 aspect\u003e4=0 med=3120x4032 (21.9s)\n"}
+,{"stream_name":"stdout","time":689.870273837,"data":"  HOLDOUT_PlantWild         : ok=  1966 corrupt=0 tiny=  2 aspect\u003e4=0 med=640x500 (14.2s)\n"}
+,{"stream_name":"stdout","time":702.197888343,"data":"  HOLDOUT_Eng2026_E2        : ok=  1326 corrupt=0 tiny=  0 aspect\u003e4=0 med=512x512 (12.3s)\n"}
+,{"stream_name":"stdout","time":707.293696297,"data":"  HOLDOUT_Taiwan            : ok=   622 corrupt=0 tiny=  0 aspect\u003e4=0 med=227x227 (5.1s)\n"}
+,{"stream_name":"stdout","time":707.293733413,"data":"\n"}
+,{"stream_name":"stdout","time":707.293743001,"data":"=== [STAGE D2] Exact MD5 + Tight dHash \u003c= 2 Leakage \u0026 Dedup Audit ===\n"}
+,{"stream_name":"stdout","time":734.73565697,"data":"  TRAIN_balanced_orig       : 48673 -\u003e within(-0 md5, -4017 dH0)=44656 -\u003e holdout_hash_blocked=751 -\u003e kept=43905\n"}
+,{"stream_name":"stdout","time":737.977524747,"data":"  TRAIN_CCMT_Ghana          :  5792 -\u003e within(-454 md5, -25 dH0)= 5313 -\u003e holdout_hash_blocked= 19 -\u003e kept= 5294\n"}
+,{"stream_name":"stdout","time":738.199650372,"data":"  TRAIN_Sylhet_BD_Full      :   516 -\u003e within(-11 md5, -178 dH0)=  327 -\u003e holdout_hash_blocked=  0 -\u003e kept=  327\n"}
+,{"stream_name":"stdout","time":738.719369112,"data":"  TRAIN_Sylhet_BD_Crop      :  1093 -\u003e within(-19 md5, -246 dH0)=  828 -\u003e holdout_hash_blocked=  0 -\u003e kept=  828\n"}
+,{"stream_name":"stdout","time":740.054831494,"data":"  TRAIN_Eng2026_E1_Target   :  2201 -\u003e within(-0 md5, -50 dH0)= 2151 -\u003e holdout_hash_blocked= 72 -\u003e kept= 2079\n"}
+,{"stream_name":"stdout","time":740.601067254,"data":"  TRAIN_SLIF_SriLanka       :   890 -\u003e within(-0 md5, -0 dH0)=  890 -\u003e holdout_hash_blocked=  0 -\u003e kept=  890\n"}
+,{"stream_name":"stdout","time":740.602105941,"data":"  HOLDOUT_plan_doc          :   743 -\u003e within(-1 md5, -17 dH0)=  725 (HOLDOUT)\n"}
+,{"stream_name":"stdout","time":740.603738751,"data":"  HOLDOUT_FieldPlant_CM     :  1403 -\u003e within(-193 md5, -0 dH0)= 1210 (HOLDOUT)\n"}
+,{"stream_name":"stdout","time":740.606112875,"data":"  HOLDOUT_PlantWild         :  1966 -\u003e within(-61 md5, -22 dH0)= 1883 (HOLDOUT)\n"}
+,{"stream_name":"stdout","time":740.608211563,"data":"  HOLDOUT_Eng2026_E2        :  1326 -\u003e within(-0 md5, -1 dH0)= 1325 (HOLDOUT)\n"}
+,{"stream_name":"stdout","time":740.609348776,"data":"  HOLDOUT_Taiwan            :   622 -\u003e within(-0 md5, -0 dH0)=  622 (HOLDOUT)\n"}
+,{"stream_name":"stdout","time":740.609437968,"data":"\n"}
+,{"stream_name":"stdout","time":740.609448176,"data":"=== [STAGE D2] Frozen DINOv2-B/14 Embedding Extraction \u0026 Near-Dup Audit (GPU) ===\n"}
+,{"stream_name":"stderr","time":742.295569682,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":759.457863951,"data":"  DINOv2 emb HOLDOUT_plan_doc          : shape=(725, 768) (13.2s)\n"}
+,{"stream_name":"stdout","time":780.331174923,"data":"  DINOv2 emb HOLDOUT_FieldPlant_CM     : shape=(1210, 768) (20.9s)\n"}
+,{"stream_name":"stdout","time":792.488996087,"data":"  DINOv2 emb HOLDOUT_PlantWild         : shape=(1883, 768) (12.2s)\n"}
+,{"stream_name":"stdout","time":803.075347782,"data":"  DINOv2 emb HOLDOUT_Eng2026_E2        : shape=(1325, 768) (10.6s)\n"}
+,{"stream_name":"stdout","time":805.842941558,"data":"  DINOv2 emb HOLDOUT_Taiwan            : shape=(622, 768) (2.8s)\n"}
+,{"stream_name":"stdout","time":895.091562455,"data":"  DINOv2 emb TRAIN_balanced_orig       : shape=(43905, 768) (89.2s)\n"}
+,{"stream_name":"stdout","time":911.519572138,"data":"  DINOv2 emb TRAIN_CCMT_Ghana          : shape=(5294, 768) (16.4s)\n"}
+,{"stream_name":"stdout","time":915.161108891,"data":"  DINOv2 emb TRAIN_Sylhet_BD_Full      : shape=(327, 768) (3.6s)\n"}
+,{"stream_name":"stdout","time":919.280260171,"data":"  DINOv2 emb TRAIN_Sylhet_BD_Crop      : shape=(828, 768) (4.1s)\n"}
+,{"stream_name":"stdout","time":935.018249063,"data":"  DINOv2 emb TRAIN_Eng2026_E1_Target   : shape=(2079, 768) (15.7s)\n"}
+,{"stream_name":"stdout","time":961.262753024,"data":"  DINOv2 emb TRAIN_SLIF_SriLanka       : shape=(890, 768) (26.2s)\n"}
+,{"stream_name":"stdout","time":961.557002725,"data":"  DINOv2 vs Holdouts | TRAIN_balanced_orig     : total_blocked=408 | {'HOLDOUT_plan_doc': 188, 'HOLDOUT_FieldPlant_CM': 0, 'HOLDOUT_PlantWild': 88, 'HOLDOUT_Eng2026_E2': 0, 'HOLDOUT_Taiwan': 184}\n"}
+,{"stream_name":"stdout","time":961.58259151,"data":"  DINOv2 vs Holdouts | TRAIN_CCMT_Ghana        : total_blocked=  0 | {'HOLDOUT_plan_doc': 0, 'HOLDOUT_FieldPlant_CM': 0, 'HOLDOUT_PlantWild': 0, 'HOLDOUT_Eng2026_E2': 0, 'HOLDOUT_Taiwan': 0}\n"}
+,{"stream_name":"stdout","time":961.590653183,"data":"  DINOv2 vs Holdouts | TRAIN_Sylhet_BD_Full    : total_blocked=  0 | {'HOLDOUT_plan_doc': 0, 'HOLDOUT_FieldPlant_CM': 0, 'HOLDOUT_PlantWild': 0, 'HOLDOUT_Eng2026_E2': 0, 'HOLDOUT_Taiwan': 0}\n"}
+,{"stream_name":"stdout","time":961.597847755,"data":"  DINOv2 vs Holdouts | TRAIN_Sylhet_BD_Crop    : total_blocked=  0 | {'HOLDOUT_plan_doc': 0, 'HOLDOUT_FieldPlant_CM': 0, 'HOLDOUT_PlantWild': 0, 'HOLDOUT_Eng2026_E2': 0, 'HOLDOUT_Taiwan': 0}\n"}
+,{"stream_name":"stdout","time":961.635583498,"data":"  DINOv2 vs Holdouts | TRAIN_Eng2026_E1_Target : total_blocked=  0 | {'HOLDOUT_plan_doc': 0, 'HOLDOUT_FieldPlant_CM': 0, 'HOLDOUT_PlantWild': 0, 'HOLDOUT_Eng2026_E2': 0, 'HOLDOUT_Taiwan': 0}\n"}
+,{"stream_name":"stdout","time":961.643986075,"data":"  DINOv2 vs Holdouts | TRAIN_SLIF_SriLanka     : total_blocked=  0 | {'HOLDOUT_plan_doc': 0, 'HOLDOUT_FieldPlant_CM': 0, 'HOLDOUT_PlantWild': 0, 'HOLDOUT_Eng2026_E2': 0, 'HOLDOUT_Taiwan': 0}\n"}
+,{"stream_name":"stdout","time":961.752806976,"data":"  Within DINOv2 clusters | TRAIN_CCMT_Ghana        :  5294 items -\u003e  4475 clusters (524 multi-item, 1129 pairs\u003e=0.96)\n"}
+,{"stream_name":"stdout","time":961.756878504,"data":"  Within DINOv2 clusters | TRAIN_Sylhet_BD_Full    :   327 items -\u003e    92 clusters ( 64 multi-item,  667 pairs\u003e=0.96)\n"}
+,{"stream_name":"stdout","time":961.765789899,"data":"  Within DINOv2 clusters | TRAIN_Sylhet_BD_Crop    :   828 items -\u003e   565 clusters (134 multi-item,  499 pairs\u003e=0.96)\n"}
+,{"stream_name":"stdout","time":961.794374519,"data":"  Within DINOv2 clusters | TRAIN_Eng2026_E1_Target :  2079 items -\u003e  1535 clusters (140 multi-item, 1025 pairs\u003e=0.96)\n"}
+,{"stream_name":"stdout","time":961.804453411,"data":"  Within DINOv2 clusters | TRAIN_SLIF_SriLanka     :   890 items -\u003e   848 clusters ( 29 multi-item,   56 pairs\u003e=0.96)\n"}
+,{"stream_name":"stdout","time":961.804469361,"data":"\n"}
+,{"stream_name":"stdout","time":961.80447459,"data":"=== [STAGE D3] Loading 4 Diverse Trained Classifiers for Label-Noise Forensics ===\n"}
+,{"stream_name":"stdout","time":976.047537923,"data":"  Loaded all 4 models cleanly: ['ViT_S16', 'Swin_B224', 'ConvNeXt_B224', 'DG_Swin_B224']\n"}
+,{"stream_name":"stdout","time":1045.717277243,"data":"  D3 TRAIN_balanced_sample4500: n_id= 4500 | 4M-hard=   0 ( 0.00%) | DINO-kNN= 217 ( 4.82%) | BOTH=  0 (0.00%) | Top1={'ViT_S16': 0.9591, 'Swin_B224': 0.9989, 'ConvNeXt_B224': 0.9987, 'DG_Swin_B224': 0.9944} (69.6s)\n"}
+,{"stream_name":"stdout","time":1124.912451975,"data":"  D3 TRAIN_CCMT_Ghana        : n_id= 4526 | 4M-hard=  16 ( 0.35%) | DINO-kNN= 171 ( 3.78%) | BOTH=  9 (0.20%) | Top1={'ViT_S16': 0.41, 'Swin_B224': 0.3694, 'ConvNeXt_B224': 0.3872, 'DG_Swin_B224': 0.959} (79.2s)\n"}
+,{"stream_name":"stdout","time":1131.880602711,"data":"  D3 TRAIN_Sylhet_BD_Full    : n_id=  299 | 4M-hard=  11 ( 3.68%) | DINO-kNN=   4 ( 1.34%) | BOTH=  0 (0.00%) | Top1={'ViT_S16': 0.495, 'Swin_B224': 0.5518, 'ConvNeXt_B224': 0.4214, 'DG_Swin_B224': 0.8863} (7.0s)\n"}
+,{"stream_name":"stdout","time":1147.208153648,"data":"  D3 TRAIN_Sylhet_BD_Crop    : n_id=  708 | 4M-hard=   5 ( 0.71%) | DINO-kNN=  27 ( 3.81%) | BOTH=  0 (0.00%) | Top1={'ViT_S16': 0.2924, 'Swin_B224': 0.2698, 'ConvNeXt_B224': 0.3178, 'DG_Swin_B224': 0.9237} (15.3s)\n"}
+,{"stream_name":"stdout","time":1182.120802612,"data":"  D3 TRAIN_Eng2026_E1_Target : n_id= 2079 | 4M-hard=  80 ( 3.85%) | DINO-kNN= 141 ( 6.78%) | BOTH= 21 (1.01%) | Top1={'ViT_S16': 0.3709, 'Swin_B224': 0.4805, 'ConvNeXt_B224': 0.4315, 'DG_Swin_B224': 0.4377} (34.9s)\n"}
+,{"stream_name":"stdout","time":1216.995394134,"data":"  D3 TRAIN_SLIF_SriLanka     : n_id=  822 | 4M-hard=  51 ( 6.20%) | DINO-kNN=  20 ( 2.43%) | BOTH=  0 (0.00%) | Top1={'ViT_S16': 0.3224, 'Swin_B224': 0.3467, 'ConvNeXt_B224': 0.2981, 'DG_Swin_B224': 0.3577} (34.9s)\n"}
+,{"stream_name":"stdout","time":1239.427981298,"data":"  D3 HOLDOUT_Eng2026_E2      : n_id= 1325 | 4M-hard=  37 ( 2.79%) | DINO-kNN=   2 ( 0.15%) | BOTH=  1 (0.08%) | Top1={'ViT_S16': 0.6649, 'Swin_B224': 0.8687, 'ConvNeXt_B224': 0.7177, 'DG_Swin_B224': 0.5864} (22.4s)\n"}
+,{"stream_name":"stdout","time":1250.527667415,"data":"  D3 HOLDOUT_Taiwan          : n_id=  314 | 4M-hard=   0 ( 0.00%) | DINO-kNN=   6 ( 1.91%) | BOTH=  0 (0.00%) | Top1={'ViT_S16': 0.9936, 'Swin_B224': 1.0, 'ConvNeXt_B224': 1.0, 'DG_Swin_B224': 0.9968} (11.1s)\n"}
+,{"stream_name":"stdout","time":1253.487494087,"data":"\n"}
+,{"stream_name":"stdout","time":1253.487519724,"data":"=== FINAL CLEAN MANIFEST v1 SUMMARY ===\n"}
+,{"stream_name":"stdout","time":1253.487525376,"data":"  TRAIN_balanced_orig       : clean=43497 | quarantined=  0 | usable=43497 | by_lbl={0: 5860, 1: 4009, 2: 4603, 3: 5690, 4: 3952, 5: 3817, 6: 4447, 7: 3915, 8: 7204}\n"}
+,{"stream_name":"stdout","time":1253.487566663,"data":"  TRAIN_CCMT_Ghana          : clean= 5294 | quarantined=  9 | usable= 5285 | by_lbl={-2: 768, -1: 1279, 2: 461, 6: 2272, 8: 505}\n"}
+,{"stream_name":"stdout","time":1253.487574596,"data":"  TRAIN_Sylhet_BD_Full      : clean=  327 | quarantined=  0 | usable=  327 | by_lbl={-2: 28, 0: 17, 1: 103, 2: 114, 3: 65}\n"}
+,{"stream_name":"stdout","time":1253.48766807,"data":"  TRAIN_Sylhet_BD_Crop      : clean=  220 | quarantined=  0 | usable=  220 | by_lbl={-2: 6, 0: 7, 1: 21, 2: 120, 3: 62, 4: 4}\n"}
+,{"stream_name":"stdout","time":1253.487705107,"data":"  TRAIN_Eng2026_E1_Target   : clean= 2079 | quarantined= 21 | usable= 2058 | by_lbl={0: 468, 1: 681, 2: 439, 3: 256, 8: 214}\n"}
+,{"stream_name":"stdout","time":1253.487828276,"data":"  TRAIN_SLIF_SriLanka       : clean=  888 | quarantined=  0 | usable=  888 | by_lbl={-2: 67, 0: 21, 1: 512, 2: 44, 3: 34, 5: 198, 6: 12}\n"}
+,{"stream_name":"stdout","time":1253.487852196,"data":"  HOLDOUT_plan_doc          : clean=  725 | quarantined=  0 | usable=  725 | by_lbl={0: 108, 1: 86, 2: 63, 3: 106, 4: 91, 5: 54, 6: 141, 7: 2, 8: 74}\n"}
+,{"stream_name":"stdout","time":1253.488711896,"data":"  HOLDOUT_FieldPlant_CM     : clean= 1210 | quarantined=  0 | usable= 1210 | by_lbl={-2: 762, -1: 355, 2: 14, 5: 13, 8: 66}\n"}
+,{"stream_name":"stdout","time":1253.488737337,"data":"  HOLDOUT_PlantWild         : clean= 1881 | quarantined=  0 | usable= 1881 | by_lbl={0: 279, 1: 339, 2: 225, 3: 275, 4: 227, 5: 188, 6: 190, 8: 158}\n"}
+,{"stream_name":"stdout","time":1253.488741776,"data":"  HOLDOUT_Eng2026_E2        : clean= 1325 | quarantined=  1 | usable= 1324 | by_lbl={1: 419, 2: 463, 3: 442}\n"}
+,{"stream_name":"stdout","time":1253.488750045,"data":"  HOLDOUT_Taiwan            : clean=  622 | quarantined=  0 | usable=  622 | by_lbl={-2: 308, 0: 110, 2: 106, 3: 98}\n"}
+,{"stream_name":"stdout","time":1253.488753518,"data":"\n"}
+,{"stream_name":"stdout","time":1253.488755722,"data":"DONE in 1232.7s!\n"}
+,{"stream_name":"stderr","time":1262.868895066,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1262.868953536,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1263.150239879,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1263.150288529,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1264.012436656,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1265.320646867,"data":"[NbConvertApp] Writing 521041 bytes to __results__.html\n"}
+]

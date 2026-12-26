@@ -1,0 +1,19 @@
+{
+  "id": "ziadelkenawy/vit-s16-stage-1-tta-calibration-audit",
+  "title": "ViT-S16 Stage 1 TTA Calibration Audit",
+  "code_file": "eval_stage1_tta.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "mohamedgwad/plan-doc",
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "ziadelkenawy/vit-s16-plantdoc-weights"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

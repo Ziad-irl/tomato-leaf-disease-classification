@@ -1,0 +1,43 @@
+[{"stream_name":"stdout","time":23.98854737,"data":"Stage M3 (DG-Cosine-DINOv2-B/14, freeze\u003c6) | Device=cuda (GPUs=2) | Batch=128 | Epochs=10\n"}
+,{"stream_name":"stdout","time":741.330866615,"data":"  Applied Soft-Viral [0.5 mosaic, 0.5 YLCV] fix to 169 SLIF-Tomato viral canopy train images!\n"}
+,{"stream_name":"stderr","time":742.866970261,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":747.177546778,"data":"  DINOv2-B/14 params: total=85.74M, trainable=42.55M (blocks 0..5 frozen!)\n"}
+,{"stream_name":"stdout","time":1077.055116783,"data":"Ep 01/10 | ce=1.8449 sc=5.5500 s=16.62 | RAW=59.83% (lab= 88.6 gh= 64.7 eng= 61.2 slif= 28.5 syl= 56.2) | SWAD=  n/a  | best=ep1_raw (330s)\n"}
+,{"stream_name":"stdout","time":1294.280829041,"data":"Ep 02/10 | ce=1.0176 sc=4.3128 s=17.01 | RAW=74.82% (lab= 93.5 gh= 68.2 eng= 74.3 slif= 56.9 syl= 81.2) | SWAD=  n/a  | best=ep2_raw (217s)\n"}
+,{"stream_name":"stdout","time":1493.773609922,"data":"Ep 03/10 | ce=0.8396 sc=3.9171 s=16.90 | RAW=81.31% (lab= 95.6 gh= 71.1 eng= 78.0 slif= 72.4 syl= 89.6) | SWAD=  n/a  | best=ep3_raw (200s)\n"}
+,{"stream_name":"stdout","time":1685.713255112,"data":"Ep 04/10 | ce=0.7589 sc=3.6997 s=16.83 | RAW=81.11% (lab= 96.1 gh= 72.2 eng= 77.6 slif= 65.8 syl= 93.8) | SWAD=  n/a  | best=ep3_raw (192s)\n"}
+,{"stream_name":"stdout","time":1864.74588662,"data":"Ep 05/10 | ce=0.7145 sc=3.5713 s=16.83 | RAW=82.34% (lab= 96.4 gh= 75.1 eng= 77.6 slif= 66.7 syl= 95.8) | SWAD=  n/a  | best=ep5_raw (179s)\n"}
+,{"stream_name":"stdout","time":2036.745964475,"data":"Ep 06/10 | ce=0.6887 sc=3.4978 s=16.87 | RAW=83.09% (lab= 97.0 gh= 76.3 eng= 77.6 slif= 70.7 syl= 93.8) | SWAD=  n/a  | best=ep6_raw (172s)\n"}
+,{"stream_name":"stdout","time":2231.406359402,"data":"Ep 07/10 | ce=0.6672 sc=3.4410 s=16.92 | RAW=83.99% (lab= 97.4 gh= 77.6 eng= 82.6 slif= 70.7 syl= 91.7) | SWAD=82.68% | best=ep7_raw (195s)\n"}
+,{"stream_name":"stdout","time":2425.510181796,"data":"Ep 08/10 | ce=0.6526 sc=3.3969 s=16.94 | RAW=84.09% (lab= 97.2 gh= 77.6 eng= 82.9 slif= 73.2 syl= 89.6) | SWAD=83.37% | best=ep8_raw (194s)\n"}
+,{"stream_name":"stdout","time":2617.180667784,"data":"Ep 09/10 | ce=0.6522 sc=3.4015 s=16.95 | RAW=84.18% (lab= 97.4 gh= 77.3 eng= 82.6 slif= 69.9 syl= 93.8) | SWAD=83.61% | best=ep9_raw (192s)\n"}
+,{"stream_name":"stdout","time":2808.491825652,"data":"Ep 10/10 | ce=0.6478 sc=3.3803 s=16.96 | RAW=83.59% (lab= 97.4 gh= 76.6 eng= 81.6 slif= 70.7 syl= 91.7) | SWAD=83.59% | best=ep9_raw (191s)\n"}
+,{"stream_name":"stdout","time":2818.588696756,"data":"\n"}
+,{"stream_name":"stdout","time":2818.588740982,"data":"=== Running Universal 5-Region Strict Unseen Holdout Evaluation (Stage M3 DINOv2-B/14) ===\n"}
+,{"stream_name":"stdout","time":3386.469068404,"data":"\n"}
+,{"stream_name":"stdout","time":3386.469196523,"data":"========================================================================================\n"}
+,{"stream_name":"stdout","time":3386.469358993,"data":"STAGE M3 (Partial-Freeze DG-Cosine-DINOv2-B/14 + Soft-Viral) — 5-REGION SCOREBOARD\n"}
+,{"stream_name":"stdout","time":3386.469441712,"data":"========================================================================================\n"}
+,{"stream_name":"stdout","time":3386.469571496,"data":"  HOLDOUT_plan_doc_raw743_1view   : Top1= 60.43% | Top2= 80.35% | MF1=0.5062 | ECE=0.1497 | Sel80= 66.84%\n"}
+,{"stream_name":"stdout","time":3386.469661699,"data":"  HOLDOUT_plan_doc_raw743_TTA8    : Top1= 61.78% | Top2= 81.02% | MF1=0.5180 | ECE=0.1393 | Sel80= 67.68%\n"}
+,{"stream_name":"stdout","time":3386.46976108,"data":"  HOLDOUT_FieldPlant_CM_Crop      : Top1= 60.29% | Top2= 74.09% | MF1=0.4191 | ECE=0.1355 | Sel80= 68.79% | +Blight=72.34%\n"}
+,{"stream_name":"stdout","time":3386.469860027,"data":"  HOLDOUT_FieldPlant_CM_Full      : Top1= 32.97% | Top2= 62.64% | MF1=0.4274 | ECE=0.3337 | Sel80= 37.50% | +Blight=66.77%\n"}
+,{"stream_name":"stdout","time":3386.469963435,"data":"  HOLDOUT_PlantWild_Global        : Top1= 50.72% | Top2= 75.17% | MF1=0.4954 | ECE=0.2083 | Sel80= 55.19%\n"}
+,{"stream_name":"stdout","time":3386.470079067,"data":"  HOLDOUT_Eng2026_E2              : Top1= 63.44% | Top2= 90.18% | MF1=0.6922 | ECE=0.1462 | Sel80= 69.59%\n"}
+,{"stream_name":"stdout","time":3386.470293354,"data":"  HOLDOUT_Taiwan_ID               : Top1= 83.12% | Top2= 92.68% | MF1=0.8963 | ECE=0.0505 | Sel80= 92.43%\n"}
+,{"stream_name":"stdout","time":3386.470362804,"data":"\n"}
+,{"stream_name":"stdout","time":3386.470393564,"data":"  \u003e\u003e\u003e 5-REGION UNSEEN MEAN: Top1=63.87% | MF1=0.6042\n"}
+,{"stream_name":"stdout","time":3386.470529598,"data":"  OOD OOD_CCMT_Ghana_Verticillium   : MSP=0.6234 | Energy=0.4954 | Cos=0.5614 | Mahal=0.5767\n"}
+,{"stream_name":"stdout","time":3386.470614384,"data":"  OOD OOD_SLIF_SriLanka_WiltMildew  : MSP=0.6837 | Energy=0.7833 | Cos=0.7573 | Mahal=0.6844\n"}
+,{"stream_name":"stdout","time":3386.470739561,"data":"  OOD OOD_Sylhet_BD_TargetBlack     : MSP=0.6652 | Energy=0.6927 | Cos=0.6622 | Mahal=0.7478\n"}
+,{"stream_name":"stdout","time":3386.470849935,"data":"  OOD OOD_UNSEEN_Taiwan_3Diseases   : MSP=0.7218 | Energy=0.6971 | Cos=0.6959 | Mahal=0.7252\n"}
+,{"stream_name":"stdout","time":3386.471041746,"data":"  OOD OOD_UNSEEN_FieldPlant_CM      : MSP=0.7631 | Energy=0.7216 | Cos=0.7400 | Mahal=0.7201\n"}
+,{"stream_name":"stdout","time":3386.472607306,"data":"\n"}
+,{"stream_name":"stdout","time":3386.472614176,"data":"DONE in 3362.8s!\n"}
+,{"stream_name":"stderr","time":3395.919075583,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3395.919106176,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3396.191250156,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3396.191274687,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3397.049821056,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3398.33789341,"data":"[NbConvertApp] Writing 528344 bytes to __results__.html\n"}
+]

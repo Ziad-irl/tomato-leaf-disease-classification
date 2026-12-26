@@ -1,0 +1,21 @@
+{
+  "id": "ziadelkenawy/stage-8-dg-cosine-swin-b224-loco",
+  "title": "Stage 8 DG Cosine Swin B224 LOCO",
+  "code_file": "train_stage8_dg_swin.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "mohamedgwad/plan-doc",
+    "nirmalsankalana/crop-pest-and-disease-detection",
+    "farukalam/tomato-leaf-diseases-detection-computer-vision",
+    "manhhoangvan/fieldplant",
+    "mariaboukhelf/plantwild"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

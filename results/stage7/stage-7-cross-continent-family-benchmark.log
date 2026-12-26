@@ -1,0 +1,121 @@
+[{"stream_name":"stdout","time":23.689490808,"data":"torch 2.11.0+cu130 | timm 1.0.30 | GPUs: 2 ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":23.689703387,"data":"Mounted /kaggle/input: ['datasets', 'notebooks']\n"}
+,{"stream_name":"stdout","time":26.361637556,"data":"  CKPT [ViT_S16_224       ]: /kaggle/input/datasets/ziadelkenawy/vit-s16-plantdoc-weights/best_vit_s16.pth\n"}
+,{"stream_name":"stdout","time":36.240591142,"data":"  CKPT [Swin_Base_224     ]: /kaggle/input/notebooks/ziadelkenawy/stage-5b-swin-base-224-plantdoc/best_stage5b_swin_b_224.pth\n"}
+,{"stream_name":"stdout","time":36.400358885,"data":"  CKPT [ConvNeXt_Base_224 ]: /kaggle/input/notebooks/ziadelkenawy/stage-6-convnext-base-224-plantdoc/best_stage6_convnext_b_224.pth\n"}
+,{"stream_name":"stdout","time":36.648745193,"data":"  CKPT [ViT_B16_384       ]: /kaggle/input/notebooks/ziadelkenawy/stage-4b-vit-b16-384-plantdoc/best_stage4b_vit_b16_384.pth\n"}
+,{"stream_name":"stdout","time":36.732816797,"data":"  CKPT [DINOv2_B14_252    ]: /kaggle/input/notebooks/ziadelkenawy/stage-2b-dinov2-b14-reg4-fixed-plantdoc/best_stage2b_dinov2.pth\n"}
+,{"stream_name":"stdout","time":84.632798106,"data":"Indexed 742 plan-doc images for dedup/leakage check (61.2s)\n"}
+,{"stream_name":"stdout","time":84.648256262,"data":"\n"}
+,{"stream_name":"stdout","time":84.648324783,"data":"Located CCMT Ghana (4 hits): /kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection\n"}
+,{"stream_name":"stdout","time":102.02218791,"data":"  CCMT Ghana counts: {'healthy': 470, 'blight_merged': 1301, 'yellow_leaf_curl': 518, 'septoria_spot': 2743, 'OOD_verticillium_wilt': 773} | plan-doc dHash hits (sample 200): 27\n"}
+,{"stream_name":"stdout","time":102.044432624,"data":"\n"}
+,{"stream_name":"stdout","time":102.04446257,"data":"Located Sylhet Bangladesh: /kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision\n"}
+,{"stream_name":"stdout","time":191.737977038,"data":"  Sylhet counts: leaf_crops=701 {'bacterial_spot': 43, 'early_blight': 229, 'healthy': 188, 'late_blight': 213, 'leaf_mold': 28}, full_single_cls=434, ood_crops=91\n"}
+,{"stream_name":"stdout","time":191.738573652,"data":"\n"}
+,{"stream_name":"stdout","time":191.738677009,"data":"Located FieldPlant Cameroon: /kaggle/input/datasets/manhhoangvan/fieldplant\n"}
+,{"stream_name":"stdout","time":1094.626200282,"data":"  FieldPlant counts: leaf_crops=817 {'blight_merged': 404, 'healthy': 279, 'mosaic_virus': 19, 'yellow_leaf_curl': 115}, full_single_cls=322, ood_crops=2\n"}
+,{"stream_name":"stdout","time":1094.659050169,"data":"\n"}
+,{"stream_name":"stdout","time":1094.659078303,"data":"Located PlantWild Global (8 hits): /kaggle/input/datasets/mariaboukhelf/plantwild/plantwild/images\n"}
+,{"stream_name":"stdout","time":1362.016690775,"data":"  PlantWild Global clean: n=1768 (dropped 198 plan-doc MD5/dHash\u003c=8 matches) | {'bacterial_spot': 250, 'early_blight': 306, 'late_blight': 278, 'healthy': 202, 'leaf_mold': 224, 'mosaic_virus': 178, 'septoria_spot': 176, 'yellow_leaf_curl': 154}\n"}
+,{"stream_name":"stdout","time":1362.016747057,"data":"\n"}
+,{"stream_name":"stdout","time":1362.01675676,"data":"Dataset preparation finished in 1338.6s across 6 unseen benchmarks!\n"}
+,{"stream_name":"stdout","time":1362.016870682,"data":"\n"}
+,{"stream_name":"stdout","time":1362.016905016,"data":"==================== EVALUATING ViT_S16_224 (Global ViT (224px)) ====================\n"}
+,{"stream_name":"stdout","time":1469.563832121,"data":"  [CCMT_Ghana        ] ExactTop1= 33.53% | Top2= 49.91% | MF1=0.4265 | ECE=0.4162 | Sel80=34.97% | All+Blight=42.25%\n"}
+,{"stream_name":"stdout","time":1492.272649909,"data":"    -\u003e OOD (CCMT_Ghana): n_ood=773, MSP-AUROC=0.4323, Energy-AUROC=0.4037, ID_conf=0.753 vs OOD_conf=0.793\n"}
+,{"stream_name":"stdout","time":1502.013113895,"data":"  [Sylhet_BD_Crop    ] ExactTop1= 37.80% | Top2= 57.77% | MF1=0.2517 | ECE=0.4236 | Sel80=39.75%\n"}
+,{"stream_name":"stdout","time":1503.905733779,"data":"    -\u003e OOD (Sylhet_BD_Crop): n_ood=91, MSP-AUROC=0.4168, Energy-AUROC=0.4252, ID_conf=0.799 vs OOD_conf=0.830\n"}
+,{"stream_name":"stdout","time":1509.110530488,"data":"  [Sylhet_BD_Full    ] ExactTop1= 55.99% | Top2= 70.05% | MF1=0.3311 | ECE=0.2355 | Sel80=59.08%\n"}
+,{"stream_name":"stdout","time":1544.392186143,"data":"  [FieldPlant_CM_Crop] ExactTop1= 14.04% | Top2= 27.36% | MF1=0.1295 | ECE=0.5793 | Sel80=14.85% | All+Blight=45.17%\n"}
+,{"stream_name":"stdout","time":1544.94064253,"data":"    -\u003e OOD (FieldPlant_CM_Crop): n_ood=2, MSP-AUROC=0.6450, Energy-AUROC=0.7540, ID_conf=0.770 vs OOD_conf=0.754\n"}
+,{"stream_name":"stdout","time":1569.629522434,"data":"  [FieldPlant_CM_Full] ExactTop1= 15.38% | Top2= 17.58% | MF1=0.2489 | ECE=0.5193 | Sel80=19.18% | All+Blight=47.20%\n"}
+,{"stream_name":"stdout","time":1583.422130181,"data":"  [PlantWild_Global  ] ExactTop1= 53.68% | Top2= 72.12% | MF1=0.5407 | ECE=0.2595 | Sel80=58.63%\n"}
+,{"stream_name":"stdout","time":1583.745772587,"data":"  Finished ViT_S16_224 in 221.7s\n"}
+,{"stream_name":"stdout","time":1583.745810646,"data":"\n"}
+,{"stream_name":"stdout","time":1583.745816505,"data":"==================== EVALUATING Swin_Base_224 (Window ViT (224px)) ====================\n"}
+,{"stream_name":"stdout","time":1619.179778117,"data":"  [CCMT_Ghana        ] ExactTop1= 35.62% | Top2= 56.93% | MF1=0.4405 | ECE=0.4244 | Sel80=36.88% | All+Blight=45.41%\n"}
+,{"stream_name":"stdout","time":1626.340293253,"data":"    -\u003e OOD (CCMT_Ghana): n_ood=773, MSP-AUROC=0.4186, Energy-AUROC=0.4138, ID_conf=0.784 vs OOD_conf=0.822\n"}
+,{"stream_name":"stdout","time":1632.783138986,"data":"  [Sylhet_BD_Crop    ] ExactTop1= 36.52% | Top2= 52.50% | MF1=0.2478 | ECE=0.3858 | Sel80=40.46%\n"}
+,{"stream_name":"stdout","time":1634.174832781,"data":"    -\u003e OOD (Sylhet_BD_Crop): n_ood=91, MSP-AUROC=0.5805, Energy-AUROC=0.5307, ID_conf=0.751 vs OOD_conf=0.696\n"}
+,{"stream_name":"stdout","time":1639.481458979,"data":"  [Sylhet_BD_Full    ] ExactTop1= 56.68% | Top2= 78.34% | MF1=0.3843 | ECE=0.2060 | Sel80=57.35%\n"}
+,{"stream_name":"stdout","time":1673.724519301,"data":"  [FieldPlant_CM_Crop] ExactTop1= 14.77% | Top2= 24.94% | MF1=0.1384 | ECE=0.5001 | Sel80=15.76% | All+Blight=50.06%\n"}
+,{"stream_name":"stdout","time":1674.303942548,"data":"    -\u003e OOD (FieldPlant_CM_Crop): n_ood=2, MSP-AUROC=0.7564, Energy-AUROC=0.7362, ID_conf=0.742 vs OOD_conf=0.573\n"}
+,{"stream_name":"stdout","time":1700.495416917,"data":"  [FieldPlant_CM_Full] ExactTop1= 15.38% | Top2= 18.68% | MF1=0.2514 | ECE=0.5245 | Sel80=17.81% | All+Blight=57.45%\n"}
+,{"stream_name":"stdout","time":1717.991400705,"data":"  [PlantWild_Global  ] ExactTop1= 57.01% | Top2= 75.96% | MF1=0.5672 | ECE=0.2396 | Sel80=62.52%\n"}
+,{"stream_name":"stdout","time":1718.396915877,"data":"  Finished Swin_Base_224 in 134.7s\n"}
+,{"stream_name":"stdout","time":1718.396950076,"data":"\n"}
+,{"stream_name":"stdout","time":1718.39695536,"data":"==================== EVALUATING ConvNeXt_Base_224 (Modern CNN (224px)) ====================\n"}
+,{"stream_name":"stdout","time":1752.24446848,"data":"  [CCMT_Ghana        ] ExactTop1= 35.65% | Top2= 50.17% | MF1=0.4311 | ECE=0.4555 | Sel80=37.69% | All+Blight=41.85%\n"}
+,{"stream_name":"stdout","time":1759.30145946,"data":"    -\u003e OOD (CCMT_Ghana): n_ood=773, MSP-AUROC=0.4408, Energy-AUROC=0.4084, ID_conf=0.807 vs OOD_conf=0.831\n"}
+,{"stream_name":"stdout","time":1765.391349978,"data":"  [Sylhet_BD_Crop    ] ExactTop1= 28.53% | Top2= 53.35% | MF1=0.2046 | ECE=0.4882 | Sel80=28.34%\n"}
+,{"stream_name":"stdout","time":1766.686484626,"data":"    -\u003e OOD (Sylhet_BD_Crop): n_ood=91, MSP-AUROC=0.6307, Energy-AUROC=0.6508, ID_conf=0.772 vs OOD_conf=0.662\n"}
+,{"stream_name":"stdout","time":1771.630208311,"data":"  [Sylhet_BD_Full    ] ExactTop1= 38.25% | Top2= 72.12% | MF1=0.2465 | ECE=0.3916 | Sel80=41.50%\n"}
+,{"stream_name":"stdout","time":1804.286796358,"data":"  [FieldPlant_CM_Crop] ExactTop1= 11.14% | Top2= 22.03% | MF1=0.1194 | ECE=0.6186 | Sel80=11.21% | All+Blight=49.08%\n"}
+,{"stream_name":"stdout","time":1804.885018379,"data":"    -\u003e OOD (FieldPlant_CM_Crop): n_ood=2, MSP-AUROC=0.5961, Energy-AUROC=0.5006, ID_conf=0.804 vs OOD_conf=0.770\n"}
+,{"stream_name":"stdout","time":1831.229326814,"data":"  [FieldPlant_CM_Full] ExactTop1= 14.29% | Top2= 16.48% | MF1=0.3085 | ECE=0.6242 | Sel80=15.07% | All+Blight=58.70%\n"}
+,{"stream_name":"stdout","time":1847.156706578,"data":"  [PlantWild_Global  ] ExactTop1= 55.71% | Top2= 75.62% | MF1=0.5578 | ECE=0.2655 | Sel80=60.61%\n"}
+,{"stream_name":"stdout","time":1847.53965113,"data":"  Finished ConvNeXt_Base_224 in 129.1s\n"}
+,{"stream_name":"stdout","time":1847.539708775,"data":"\n"}
+,{"stream_name":"stdout","time":1847.539819436,"data":"==================== EVALUATING ViT_B16_384 (Global ViT (384px)) ====================\n"}
+,{"stream_name":"stdout","time":1909.408287989,"data":"  [CCMT_Ghana        ] ExactTop1= 23.21% | Top2= 38.76% | MF1=0.3709 | ECE=0.5118 | Sel80=23.42% | All+Blight=37.04%\n"}
+,{"stream_name":"stdout","time":1920.253335282,"data":"    -\u003e OOD (CCMT_Ghana): n_ood=773, MSP-AUROC=0.4214, Energy-AUROC=0.4066, ID_conf=0.754 vs OOD_conf=0.799\n"}
+,{"stream_name":"stdout","time":1930.470805888,"data":"  [Sylhet_BD_Crop    ] ExactTop1= 27.96% | Top2= 50.50% | MF1=0.1880 | ECE=0.5101 | Sel80=29.59%\n"}
+,{"stream_name":"stdout","time":1933.1053211,"data":"    -\u003e OOD (Sylhet_BD_Crop): n_ood=91, MSP-AUROC=0.5162, Energy-AUROC=0.5263, ID_conf=0.790 vs OOD_conf=0.768\n"}
+,{"stream_name":"stdout","time":1941.065900419,"data":"  [Sylhet_BD_Full    ] ExactTop1= 41.94% | Top2= 64.06% | MF1=0.2818 | ECE=0.3352 | Sel80=44.38%\n"}
+,{"stream_name":"stdout","time":1974.909413377,"data":"  [FieldPlant_CM_Crop] ExactTop1=  9.69% | Top2= 22.28% | MF1=0.1087 | ECE=0.6235 | Sel80= 8.18% | All+Blight=41.25%\n"}
+,{"stream_name":"stdout","time":1975.480397867,"data":"    -\u003e OOD (FieldPlant_CM_Crop): n_ood=2, MSP-AUROC=0.4737, Energy-AUROC=0.4816, ID_conf=0.761 vs OOD_conf=0.670\n"}
+,{"stream_name":"stdout","time":1994.72833918,"data":"  [FieldPlant_CM_Full] ExactTop1= 12.09% | Top2= 14.29% | MF1=0.2700 | ECE=0.6248 | Sel80=13.70% | All+Blight=52.17%\n"}
+,{"stream_name":"stdout","time":2021.092123998,"data":"  [PlantWild_Global  ] ExactTop1= 51.92% | Top2= 71.21% | MF1=0.5212 | ECE=0.2796 | Sel80=57.43%\n"}
+,{"stream_name":"stdout","time":2021.436634532,"data":"  Finished ViT_B16_384 in 173.9s\n"}
+,{"stream_name":"stdout","time":2021.436693862,"data":"\n"}
+,{"stream_name":"stdout","time":2021.436699974,"data":"==================== EVALUATING DINOv2_B14_252 (Self-Sup ViT (252px)) ====================\n"}
+,{"stream_name":"stdout","time":2058.878865153,"data":"  [CCMT_Ghana        ] ExactTop1= 39.00% | Top2= 61.59% | MF1=0.4637 | ECE=0.2694 | Sel80=39.97% | All+Blight=49.94%\n"}
+,{"stream_name":"stdout","time":2065.725873929,"data":"    -\u003e OOD (CCMT_Ghana): n_ood=773, MSP-AUROC=0.4880, Energy-AUROC=0.4125, ID_conf=0.652 vs OOD_conf=0.659\n"}
+,{"stream_name":"stdout","time":2071.838725608,"data":"  [Sylhet_BD_Crop    ] ExactTop1= 29.81% | Top2= 42.80% | MF1=0.2079 | ECE=0.3321 | Sel80=32.98%\n"}
+,{"stream_name":"stdout","time":2073.385004522,"data":"    -\u003e OOD (Sylhet_BD_Crop): n_ood=91, MSP-AUROC=0.5621, Energy-AUROC=0.5570, ID_conf=0.630 vs OOD_conf=0.586\n"}
+,{"stream_name":"stdout","time":2078.065668065,"data":"  [Sylhet_BD_Full    ] ExactTop1= 48.62% | Top2= 66.36% | MF1=0.3106 | ECE=0.1348 | Sel80=50.72%\n"}
+,{"stream_name":"stdout","time":2110.904230903,"data":"  [FieldPlant_CM_Crop] ExactTop1= 21.55% | Top2= 33.17% | MF1=0.1823 | ECE=0.3001 | Sel80=22.42% | All+Blight=54.22%\n"}
+,{"stream_name":"stdout","time":2111.519421659,"data":"    -\u003e OOD (FieldPlant_CM_Crop): n_ood=2, MSP-AUROC=0.6279, Energy-AUROC=0.6493, ID_conf=0.659 vs OOD_conf=0.590\n"}
+,{"stream_name":"stdout","time":2130.551250976,"data":"  [FieldPlant_CM_Full] ExactTop1= 13.19% | Top2= 14.29% | MF1=0.2737 | ECE=0.3476 | Sel80=16.44% | All+Blight=60.87%\n"}
+,{"stream_name":"stdout","time":2148.989508397,"data":"  [PlantWild_Global  ] ExactTop1= 52.66% | Top2= 78.28% | MF1=0.5037 | ECE=0.1790 | Sel80=57.00%\n"}
+,{"stream_name":"stdout","time":2149.323620256,"data":"  Finished DINOv2_B14_252 in 127.9s\n"}
+,{"stream_name":"stdout","time":2149.323660508,"data":"\n"}
+,{"stream_name":"stdout","time":2149.323664469,"data":"==================== CROSS-FAMILY ENSEMBLES (ZERO TUNING) ====================\n"}
+,{"stream_name":"stdout","time":2149.35076821,"data":"  [Ens3_Native224   | CCMT_Ghana        ] ExactTop1= 36.24% | Top2= 54.06% | MF1=0.4416 | ECE=0.3319 | Sel80=38.09% | All+Blight=44.71%\n"}
+,{"stream_name":"stdout","time":2149.358572628,"data":"    -\u003e OOD (CCMT_Ghana): MSP-AUROC=0.4264, Energy-AUROC=0.3945\n"}
+,{"stream_name":"stdout","time":2149.365319551,"data":"  [Ens3_Native224   | Sylhet_BD_Crop    ] ExactTop1= 34.95% | Top2= 56.49% | MF1=0.2296 | ECE=0.3377 | Sel80=38.50%\n"}
+,{"stream_name":"stdout","time":2149.369034562,"data":"    -\u003e OOD (Sylhet_BD_Crop): MSP-AUROC=0.5583, Energy-AUROC=0.5629\n"}
+,{"stream_name":"stdout","time":2149.374147935,"data":"  [Ens3_Native224   | Sylhet_BD_Full    ] ExactTop1= 54.15% | Top2= 76.27% | MF1=0.3217 | ECE=0.1508 | Sel80=61.10%\n"}
+,{"stream_name":"stdout","time":2149.380240743,"data":"  [Ens3_Native224   | FieldPlant_CM_Crop] ExactTop1= 13.56% | Top2= 25.67% | MF1=0.1343 | ECE=0.4411 | Sel80=13.03% | All+Blight=49.94%\n"}
+,{"stream_name":"stdout","time":2149.384073319,"data":"    -\u003e OOD (FieldPlant_CM_Crop): MSP-AUROC=0.6561, Energy-AUROC=0.6659\n"}
+,{"stream_name":"stdout","time":2149.387441763,"data":"  [Ens3_Native224   | FieldPlant_CM_Full] ExactTop1= 15.38% | Top2= 19.78% | MF1=0.2840 | ECE=0.4270 | Sel80=17.81% | All+Blight=59.01%\n"}
+,{"stream_name":"stdout","time":2149.399483632,"data":"  [Ens3_Native224   | PlantWild_Global  ] ExactTop1= 56.62% | Top2= 76.58% | MF1=0.5688 | ECE=0.1831 | Sel80=62.09%\n"}
+,{"stream_name":"stdout","time":2149.428153906,"data":"  [Ens4_Supervised  | CCMT_Ghana        ] ExactTop1= 33.32% | Top2= 52.18% | MF1=0.4276 | ECE=0.3320 | Sel80=34.54% | All+Blight=43.34%\n"}
+,{"stream_name":"stdout","time":2149.435553109,"data":"    -\u003e OOD (CCMT_Ghana): MSP-AUROC=0.4199, Energy-AUROC=0.3951\n"}
+,{"stream_name":"stdout","time":2149.4420901,"data":"  [Ens4_Supervised  | Sylhet_BD_Crop    ] ExactTop1= 34.66% | Top2= 53.07% | MF1=0.2283 | ECE=0.3044 | Sel80=38.15%\n"}
+,{"stream_name":"stdout","time":2149.445918717,"data":"    -\u003e OOD (Sylhet_BD_Crop): MSP-AUROC=0.6056, Energy-AUROC=0.6198\n"}
+,{"stream_name":"stdout","time":2149.450711151,"data":"  [Ens4_Supervised  | Sylhet_BD_Full    ] ExactTop1= 51.61% | Top2= 75.12% | MF1=0.3085 | ECE=0.1315 | Sel80=56.77%\n"}
+,{"stream_name":"stdout","time":2149.456527645,"data":"  [Ens4_Supervised  | FieldPlant_CM_Crop] ExactTop1= 12.35% | Top2= 26.88% | MF1=0.1279 | ECE=0.4276 | Sel80=11.82% | All+Blight=48.71%\n"}
+,{"stream_name":"stdout","time":2149.459946469,"data":"    -\u003e OOD (FieldPlant_CM_Crop): MSP-AUROC=0.6200, Energy-AUROC=0.6255\n"}
+,{"stream_name":"stdout","time":2149.463744712,"data":"  [Ens4_Supervised  | FieldPlant_CM_Full] ExactTop1= 15.38% | Top2= 18.68% | MF1=0.2951 | ECE=0.4206 | Sel80=17.81% | All+Blight=57.14%\n"}
+,{"stream_name":"stdout","time":2149.476054468,"data":"  [Ens4_Supervised  | PlantWild_Global  ] ExactTop1= 56.62% | Top2= 76.75% | MF1=0.5663 | ECE=0.1705 | Sel80=61.95%\n"}
+,{"stream_name":"stdout","time":2149.493215321,"data":"\n"}
+,{"stream_name":"stdout","time":2149.493233876,"data":"==================== FINAL CROSS-CONTINENT GENERALIZATION LEADERBOARD ====================\n"}
+,{"stream_name":"stdout","time":2149.522150893,"data":"            model  CCMT_Ghana_top1  Sylhet_BD_Crop_top1  Sylhet_BD_Full_top1  FieldPlant_CM_Crop_top1  FieldPlant_CM_Full_top1  PlantWild_Global_top1  mean_unseen_top1  mean_unseen_mf1\n"}
+,{"stream_name":"stdout","time":2149.522187211,"data":"      ViT_S16_224           0.3353               0.3780               0.5599                   0.1404                   0.1538                 0.5368            0.3507           0.3214\n"}
+,{"stream_name":"stdout","time":2149.522192784,"data":"    Swin_Base_224           0.3562               0.3652               0.5668                   0.1477                   0.1538                 0.5701            0.3600           0.3383\n"}
+,{"stream_name":"stdout","time":2149.522197125,"data":"ConvNeXt_Base_224           0.3565               0.2853               0.3825                   0.1114                   0.1429                 0.5571            0.3059           0.3113\n"}
+,{"stream_name":"stdout","time":2149.522201185,"data":"      ViT_B16_384           0.2321               0.2796               0.4194                   0.0969                   0.1209                 0.5192            0.2780           0.2901\n"}
+,{"stream_name":"stdout","time":2149.52220563,"data":"   DINOv2_B14_252           0.3900               0.2981               0.4862                   0.2155                   0.1319                 0.5266            0.3414           0.3236\n"}
+,{"stream_name":"stdout","time":2149.522209989,"data":"   Ens3_Native224           0.3624               0.3495               0.5415                   0.1356                   0.1538                 0.5662            0.3515           0.3300\n"}
+,{"stream_name":"stdout","time":2149.522214811,"data":"  Ens4_Supervised           0.3332               0.3466               0.5161                   0.1235                   0.1538                 0.5662            0.3399           0.3256\n"}
+,{"stream_name":"stdout","time":2150.074151064,"data":"\n"}
+,{"stream_name":"stdout","time":2150.074180798,"data":"Stage 7 finished completely in 35.4 min!\n"}
+,{"stream_name":"stderr","time":2160.006148121,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2160.006194957,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2160.277084082,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2160.277116696,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2161.197993302,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2162.393845216,"data":"[NbConvertApp] Writing 456146 bytes to __results__.html\n"}
+]

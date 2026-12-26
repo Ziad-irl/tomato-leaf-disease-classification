@@ -1,0 +1,834 @@
+{
+  "stage": "stage_m2_mixstyle_supcon_swad_swin",
+  "model_name": "swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+  "n_params": 86754489,
+  "best_tag": "ep12_raw",
+  "best_mean_val_acc": 0.9096,
+  "runtime_sec": 5135.4,
+  "universal_5region_unseen_mean_top1": 0.643,
+  "universal_5region_unseen_mean_mf1": 0.6118,
+  "mean_ood_msp_auroc": 0.73,
+  "mean_ood_energy_auroc": 0.6394,
+  "mean_ood_mahalanobis_auroc": 0.7017,
+  "unseen_holdout_results": {
+    "HOLDOUT_plan_doc_raw743_1view": {
+      "n_total": 743,
+      "n_exact": 743,
+      "n_blight_merged": 0,
+      "exact_top1": 0.6124,
+      "exact_top2": 0.817,
+      "exact_macro_f1": 0.5111,
+      "exact_weighted_f1": 0.5832,
+      "exact_ece": 0.2213,
+      "exact_nll": 1.4288,
+      "exact_err_ge_80": 0.5833,
+      "exact_sel80_top1": 0.6582,
+      "per_class": {
+        "bacterial_spot": {
+          "n": 110,
+          "recall": 0.1545,
+          "precision": 0.5152,
+          "f1": 0.2378
+        },
+        "early_blight": {
+          "n": 88,
+          "recall": 0.7273,
+          "precision": 0.4812,
+          "f1": 0.5792
+        },
+        "healthy": {
+          "n": 63,
+          "recall": 0.7778,
+          "precision": 0.8909,
+          "f1": 0.8305
+        },
+        "late_blight": {
+          "n": 111,
+          "recall": 0.9009,
+          "precision": 0.7812,
+          "f1": 0.8368
+        },
+        "leaf_mold": {
+          "n": 91,
+          "recall": 0.5824,
+          "precision": 0.9636,
+          "f1": 0.726
+        },
+        "mosaic_virus": {
+          "n": 54,
+          "recall": 0.8148,
+          "precision": 0.3333,
+          "f1": 0.4731
+        },
+        "septoria_spot": {
+          "n": 149,
+          "recall": 0.7919,
+          "precision": 0.602,
+          "f1": 0.6841
+        },
+        "spider_mites": {
+          "n": 2,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "yellow_leaf_curl": {
+          "n": 75,
+          "recall": 0.1333,
+          "precision": 0.9091,
+          "f1": 0.2326
+        }
+      }
+    },
+    "HOLDOUT_plan_doc_raw743_TTA8": {
+      "n_total": 743,
+      "n_exact": 743,
+      "n_blight_merged": 0,
+      "exact_top1": 0.6245,
+      "exact_top2": 0.8183,
+      "exact_macro_f1": 0.5188,
+      "exact_weighted_f1": 0.5936,
+      "exact_ece": 0.2043,
+      "exact_nll": 1.3784,
+      "exact_err_ge_80": 0.5842,
+      "exact_sel80_top1": 0.6684,
+      "per_class": {
+        "bacterial_spot": {
+          "n": 110,
+          "recall": 0.1727,
+          "precision": 0.5429,
+          "f1": 0.2621
+        },
+        "early_blight": {
+          "n": 88,
+          "recall": 0.7841,
+          "precision": 0.4929,
+          "f1": 0.6053
+        },
+        "healthy": {
+          "n": 63,
+          "recall": 0.8095,
+          "precision": 0.8644,
+          "f1": 0.8361
+        },
+        "late_blight": {
+          "n": 111,
+          "recall": 0.9189,
+          "precision": 0.7907,
+          "f1": 0.85
+        },
+        "leaf_mold": {
+          "n": 91,
+          "recall": 0.5714,
+          "precision": 0.963,
+          "f1": 0.7172
+        },
+        "mosaic_virus": {
+          "n": 54,
+          "recall": 0.8333,
+          "precision": 0.3435,
+          "f1": 0.4865
+        },
+        "septoria_spot": {
+          "n": 149,
+          "recall": 0.7852,
+          "precision": 0.6359,
+          "f1": 0.7027
+        },
+        "spider_mites": {
+          "n": 2,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "yellow_leaf_curl": {
+          "n": 75,
+          "recall": 0.12,
+          "precision": 0.8182,
+          "f1": 0.2093
+        }
+      }
+    },
+    "HOLDOUT_FieldPlant_CM_Crop": {
+      "n_total": 817,
+      "n_exact": 413,
+      "n_blight_merged": 404,
+      "exact_top1": 0.4964,
+      "exact_top2": 0.632,
+      "exact_macro_f1": 0.3872,
+      "exact_weighted_f1": 0.5952,
+      "exact_ece": 0.3063,
+      "exact_nll": 2.0069,
+      "exact_err_ge_80": 0.5096,
+      "exact_sel80_top1": 0.5424,
+      "per_class": {
+        "healthy": {
+          "n": 279,
+          "recall": 0.6631,
+          "precision": 0.9635,
+          "f1": 0.7856
+        },
+        "mosaic_virus": {
+          "n": 19,
+          "recall": 0.3684,
+          "precision": 0.1129,
+          "f1": 0.1728
+        },
+        "yellow_leaf_curl": {
+          "n": 115,
+          "recall": 0.113,
+          "precision": 1.0,
+          "f1": 0.2031
+        }
+      },
+      "blight_merged_recall": 0.8317,
+      "all_with_blight_top1": 0.6622
+    },
+    "HOLDOUT_FieldPlant_CM_Full": {
+      "n_total": 322,
+      "n_exact": 91,
+      "n_blight_merged": 231,
+      "exact_top1": 0.1868,
+      "exact_top2": 0.2857,
+      "exact_macro_f1": 0.3196,
+      "exact_weighted_f1": 0.1874,
+      "exact_ece": 0.5823,
+      "exact_nll": 3.6856,
+      "exact_err_ge_80": 0.5,
+      "exact_sel80_top1": 0.1944,
+      "per_class": {
+        "healthy": {
+          "n": 13,
+          "recall": 0.6154,
+          "precision": 0.381,
+          "f1": 0.4706
+        },
+        "mosaic_virus": {
+          "n": 13,
+          "recall": 0.4615,
+          "precision": 0.3529,
+          "f1": 0.4
+        },
+        "yellow_leaf_curl": {
+          "n": 65,
+          "recall": 0.0462,
+          "precision": 1.0,
+          "f1": 0.0882
+        }
+      },
+      "blight_merged_recall": 0.7749,
+      "all_with_blight_top1": 0.6087
+    },
+    "HOLDOUT_PlantWild_Global": {
+      "n_total": 1881,
+      "n_exact": 1881,
+      "n_blight_merged": 0,
+      "exact_top1": 0.5136,
+      "exact_top2": 0.7517,
+      "exact_macro_f1": 0.497,
+      "exact_weighted_f1": 0.5044,
+      "exact_ece": 0.2987,
+      "exact_nll": 1.7297,
+      "exact_err_ge_80": 0.5475,
+      "exact_sel80_top1": 0.5578,
+      "per_class": {
+        "bacterial_spot": {
+          "n": 279,
+          "recall": 0.1828,
+          "precision": 0.3269,
+          "f1": 0.2345
+        },
+        "early_blight": {
+          "n": 339,
+          "recall": 0.5103,
+          "precision": 0.5423,
+          "f1": 0.5258
+        },
+        "healthy": {
+          "n": 225,
+          "recall": 0.5333,
+          "precision": 0.8571,
+          "f1": 0.6575
+        },
+        "late_blight": {
+          "n": 275,
+          "recall": 0.6655,
+          "precision": 0.5512,
+          "f1": 0.603
+        },
+        "leaf_mold": {
+          "n": 227,
+          "recall": 0.6608,
+          "precision": 0.8721,
+          "f1": 0.7519
+        },
+        "mosaic_virus": {
+          "n": 188,
+          "recall": 0.6702,
+          "precision": 0.3975,
+          "f1": 0.499
+        },
+        "septoria_spot": {
+          "n": 190,
+          "recall": 0.7316,
+          "precision": 0.362,
+          "f1": 0.4843
+        },
+        "yellow_leaf_curl": {
+          "n": 158,
+          "recall": 0.1519,
+          "precision": 0.4,
+          "f1": 0.2202
+        }
+      }
+    },
+    "HOLDOUT_Eng2026_E2": {
+      "n_total": 1324,
+      "n_exact": 1324,
+      "n_blight_merged": 0,
+      "exact_top1": 0.6443,
+      "exact_top2": 0.8195,
+      "exact_macro_f1": 0.6958,
+      "exact_weighted_f1": 0.7074,
+      "exact_ece": 0.2262,
+      "exact_nll": 1.2756,
+      "exact_err_ge_80": 0.5987,
+      "exact_sel80_top1": 0.7205,
+      "per_class": {
+        "early_blight": {
+          "n": 419,
+          "recall": 0.1981,
+          "precision": 0.4743,
+          "f1": 0.2795
+        },
+        "healthy": {
+          "n": 463,
+          "recall": 0.9503,
+          "precision": 0.9977,
+          "f1": 0.9735
+        },
+        "late_blight": {
+          "n": 442,
+          "recall": 0.7466,
+          "precision": 0.9456,
+          "f1": 0.8344
+        }
+      }
+    },
+    "HOLDOUT_Taiwan_ID": {
+      "n_total": 314,
+      "n_exact": 314,
+      "n_blight_merged": 0,
+      "exact_top1": 0.9363,
+      "exact_top2": 0.9841,
+      "exact_macro_f1": 0.9601,
+      "exact_weighted_f1": 0.9604,
+      "exact_ece": 0.0354,
+      "exact_nll": 0.2062,
+      "exact_err_ge_80": 0.4,
+      "exact_sel80_top1": 0.9841,
+      "per_class": {
+        "bacterial_spot": {
+          "n": 110,
+          "recall": 0.9273,
+          "precision": 0.9623,
+          "f1": 0.9444
+        },
+        "healthy": {
+          "n": 106,
+          "recall": 0.9906,
+          "precision": 1.0,
+          "f1": 0.9953
+        },
+        "late_blight": {
+          "n": 98,
+          "recall": 0.8878,
+          "precision": 1.0,
+          "f1": 0.9405
+        }
+      }
+    }
+  },
+  "seen_val_results": {
+    "val_lab": {
+      "n_total": 2610,
+      "n_exact": 2610,
+      "n_blight_merged": 0,
+      "exact_top1": 0.9893,
+      "exact_top2": 0.9977,
+      "exact_macro_f1": 0.9893,
+      "exact_weighted_f1": 0.9893,
+      "exact_ece": 0.0319,
+      "exact_nll": 0.0589,
+      "exact_err_ge_80": 0.2143,
+      "exact_sel80_top1": 0.9995,
+      "per_class": {
+        "bacterial_spot": {
+          "n": 352,
+          "recall": 0.9801,
+          "precision": 0.9829,
+          "f1": 0.9815
+        },
+        "early_blight": {
+          "n": 241,
+          "recall": 0.9876,
+          "precision": 0.9754,
+          "f1": 0.9814
+        },
+        "healthy": {
+          "n": 276,
+          "recall": 0.9964,
+          "precision": 0.9928,
+          "f1": 0.9946
+        },
+        "late_blight": {
+          "n": 341,
+          "recall": 0.9795,
+          "precision": 0.9911,
+          "f1": 0.9853
+        },
+        "leaf_mold": {
+          "n": 237,
+          "recall": 0.9958,
+          "precision": 0.9916,
+          "f1": 0.9937
+        },
+        "mosaic_virus": {
+          "n": 229,
+          "recall": 0.9869,
+          "precision": 0.9912,
+          "f1": 0.9891
+        },
+        "septoria_spot": {
+          "n": 267,
+          "recall": 0.9813,
+          "precision": 0.985,
+          "f1": 0.9831
+        },
+        "spider_mites": {
+          "n": 235,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "yellow_leaf_curl": {
+          "n": 432,
+          "recall": 0.9977,
+          "precision": 0.9931,
+          "f1": 0.9954
+        }
+      }
+    },
+    "val_ghana": {
+      "n_total": 688,
+      "n_exact": 500,
+      "n_blight_merged": 188,
+      "exact_top1": 0.882,
+      "exact_top2": 0.942,
+      "exact_macro_f1": 0.8988,
+      "exact_weighted_f1": 0.9044,
+      "exact_ece": 0.1025,
+      "exact_nll": 0.4067,
+      "exact_err_ge_80": 0.1356,
+      "exact_sel80_top1": 0.955,
+      "per_class": {
+        "healthy": {
+          "n": 69,
+          "recall": 0.971,
+          "precision": 0.971,
+          "f1": 0.971
+        },
+        "septoria_spot": {
+          "n": 346,
+          "recall": 0.8757,
+          "precision": 0.9558,
+          "f1": 0.914
+        },
+        "yellow_leaf_curl": {
+          "n": 85,
+          "recall": 0.8353,
+          "precision": 0.7889,
+          "f1": 0.8114
+        }
+      },
+      "blight_merged_recall": 0.5851,
+      "all_with_blight_top1": 0.8009
+    },
+    "val_eng": {
+      "n_total": 304,
+      "n_exact": 304,
+      "n_blight_merged": 0,
+      "exact_top1": 0.852,
+      "exact_top2": 0.9737,
+      "exact_macro_f1": 0.8485,
+      "exact_weighted_f1": 0.855,
+      "exact_ece": 0.0718,
+      "exact_nll": 0.4888,
+      "exact_err_ge_80": 0.5778,
+      "exact_sel80_top1": 0.9136,
+      "per_class": {
+        "bacterial_spot": {
+          "n": 52,
+          "recall": 0.9038,
+          "precision": 0.7344,
+          "f1": 0.8103
+        },
+        "early_blight": {
+          "n": 113,
+          "recall": 0.7257,
+          "precision": 0.9535,
+          "f1": 0.8241
+        },
+        "healthy": {
+          "n": 82,
+          "recall": 0.9512,
+          "precision": 0.9398,
+          "f1": 0.9455
+        },
+        "late_blight": {
+          "n": 25,
+          "recall": 0.92,
+          "precision": 0.8214,
+          "f1": 0.8679
+        },
+        "yellow_leaf_curl": {
+          "n": 32,
+          "recall": 0.9062,
+          "precision": 0.7073,
+          "f1": 0.7945
+        }
+      }
+    },
+    "val_slif": {
+      "n_total": 123,
+      "n_exact": 123,
+      "n_blight_merged": 0,
+      "exact_top1": 0.9268,
+      "exact_top2": 0.9837,
+      "exact_macro_f1": 0.8745,
+      "exact_weighted_f1": 0.9288,
+      "exact_ece": 0.027,
+      "exact_nll": 0.2557,
+      "exact_err_ge_80": 0.4444,
+      "exact_sel80_top1": 0.9694,
+      "per_class": {
+        "bacterial_spot": {
+          "n": 3,
+          "recall": 1.0,
+          "precision": 0.75,
+          "f1": 0.8571
+        },
+        "early_blight": {
+          "n": 78,
+          "recall": 0.9231,
+          "precision": 0.973,
+          "f1": 0.9474
+        },
+        "healthy": {
+          "n": 6,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "late_blight": {
+          "n": 5,
+          "recall": 0.8,
+          "precision": 0.6667,
+          "f1": 0.7273
+        },
+        "mosaic_virus": {
+          "n": 29,
+          "recall": 0.931,
+          "precision": 0.9,
+          "f1": 0.9153
+        },
+        "septoria_spot": {
+          "n": 2,
+          "recall": 1.0,
+          "precision": 0.6667,
+          "f1": 0.8
+        }
+      }
+    },
+    "val_sylhet": {
+      "n_total": 48,
+      "n_exact": 48,
+      "n_blight_merged": 0,
+      "exact_top1": 0.9792,
+      "exact_top2": 0.9792,
+      "exact_macro_f1": 0.9616,
+      "exact_weighted_f1": 0.9785,
+      "exact_ece": 0.0908,
+      "exact_nll": 0.1467,
+      "exact_err_ge_80": 0.0,
+      "exact_sel80_top1": 1.0,
+      "per_class": {
+        "early_blight": {
+          "n": 20,
+          "recall": 1.0,
+          "precision": 0.9524,
+          "f1": 0.9756
+        },
+        "healthy": {
+          "n": 22,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "late_blight": {
+          "n": 6,
+          "recall": 0.8333,
+          "precision": 1.0,
+          "f1": 0.9091
+        }
+      }
+    }
+  },
+  "ood_results": {
+    "OOD_CCMT_Ghana_Verticillium": {
+      "n_id": 688,
+      "n_ood": 768,
+      "id_mean_conf": 0.7199,
+      "ood_mean_conf": 0.5917,
+      "msp_auroc": 0.6802,
+      "energy_auroc": 0.5787,
+      "cosine_proto_auroc": 0.6435,
+      "mahalanobis_auroc": 0.5893
+    },
+    "OOD_SLIF_SriLanka_WiltMildew": {
+      "n_id": 123,
+      "n_ood": 67,
+      "id_mean_conf": 0.9389,
+      "ood_mean_conf": 0.8347,
+      "msp_auroc": 0.7917,
+      "energy_auroc": 0.7469,
+      "cosine_proto_auroc": 0.7521,
+      "mahalanobis_auroc": 0.8515
+    },
+    "OOD_Sylhet_BD_TargetBlack": {
+      "n_id": 48,
+      "n_ood": 28,
+      "id_mean_conf": 0.9182,
+      "ood_mean_conf": 0.8983,
+      "msp_auroc": 0.7612,
+      "energy_auroc": 0.6317,
+      "cosine_proto_auroc": 0.6376,
+      "mahalanobis_auroc": 0.692
+    },
+    "OOD_UNSEEN_Taiwan_3Diseases": {
+      "n_id": 314,
+      "n_ood": 308,
+      "id_mean_conf": 0.9258,
+      "ood_mean_conf": 0.8293,
+      "msp_auroc": 0.7357,
+      "energy_auroc": 0.6324,
+      "cosine_proto_auroc": 0.6372,
+      "mahalanobis_auroc": 0.7254
+    },
+    "OOD_UNSEEN_FieldPlant_CM": {
+      "n_id": 817,
+      "n_ood": 400,
+      "id_mean_conf": 0.8464,
+      "ood_mean_conf": 0.7574,
+      "msp_auroc": 0.6812,
+      "energy_auroc": 0.6075,
+      "cosine_proto_auroc": 0.6273,
+      "mahalanobis_auroc": 0.6504
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "ce_loss": 1.3589,
+      "supcon_loss": 4.4226,
+      "cosine_scale": 16.42,
+      "raw_val_lab_acc": 0.9368,
+      "raw_val_ghana_acc": 0.6773,
+      "raw_val_eng_acc": 0.6678,
+      "raw_val_slif_acc": 0.6098,
+      "raw_val_sylhet_acc": 0.9167,
+      "raw_mean_val_acc": 0.7617,
+      "swad_mean_val_acc": null,
+      "sec": 572.6
+    },
+    {
+      "epoch": 2,
+      "ce_loss": 0.6777,
+      "supcon_loss": 3.5376,
+      "cosine_scale": 16.37,
+      "raw_val_lab_acc": 0.9632,
+      "raw_val_ghana_acc": 0.6875,
+      "raw_val_eng_acc": 0.7763,
+      "raw_val_slif_acc": 0.8374,
+      "raw_val_sylhet_acc": 0.8958,
+      "raw_mean_val_acc": 0.8321,
+      "swad_mean_val_acc": null,
+      "sec": 322.6
+    },
+    {
+      "epoch": 3,
+      "ce_loss": 0.5995,
+      "supcon_loss": 3.2511,
+      "cosine_scale": 16.29,
+      "raw_val_lab_acc": 0.9732,
+      "raw_val_ghana_acc": 0.7689,
+      "raw_val_eng_acc": 0.8257,
+      "raw_val_slif_acc": 0.9024,
+      "raw_val_sylhet_acc": 0.9375,
+      "raw_mean_val_acc": 0.8815,
+      "swad_mean_val_acc": null,
+      "sec": 272.4
+    },
+    {
+      "epoch": 4,
+      "ce_loss": 0.5705,
+      "supcon_loss": 3.1163,
+      "cosine_scale": 16.22,
+      "raw_val_lab_acc": 0.9766,
+      "raw_val_ghana_acc": 0.7369,
+      "raw_val_eng_acc": 0.75,
+      "raw_val_slif_acc": 0.9024,
+      "raw_val_sylhet_acc": 0.9375,
+      "raw_mean_val_acc": 0.8607,
+      "swad_mean_val_acc": null,
+      "sec": 244.7
+    },
+    {
+      "epoch": 5,
+      "ce_loss": 0.5456,
+      "supcon_loss": 3.0349,
+      "cosine_scale": 16.2,
+      "raw_val_lab_acc": 0.9797,
+      "raw_val_ghana_acc": 0.7834,
+      "raw_val_eng_acc": 0.8421,
+      "raw_val_slif_acc": 0.9024,
+      "raw_val_sylhet_acc": 0.9792,
+      "raw_mean_val_acc": 0.8974,
+      "swad_mean_val_acc": null,
+      "sec": 242.5
+    },
+    {
+      "epoch": 6,
+      "ce_loss": 0.5326,
+      "supcon_loss": 2.9753,
+      "cosine_scale": 16.17,
+      "raw_val_lab_acc": 0.9812,
+      "raw_val_ghana_acc": 0.7863,
+      "raw_val_eng_acc": 0.8487,
+      "raw_val_slif_acc": 0.9431,
+      "raw_val_sylhet_acc": 0.9792,
+      "raw_mean_val_acc": 0.9077,
+      "swad_mean_val_acc": null,
+      "sec": 242.2
+    },
+    {
+      "epoch": 7,
+      "ce_loss": 0.5171,
+      "supcon_loss": 2.9256,
+      "cosine_scale": 16.17,
+      "raw_val_lab_acc": 0.9831,
+      "raw_val_ghana_acc": 0.8023,
+      "raw_val_eng_acc": 0.8816,
+      "raw_val_slif_acc": 0.935,
+      "raw_val_sylhet_acc": 0.875,
+      "raw_mean_val_acc": 0.8954,
+      "swad_mean_val_acc": null,
+      "sec": 241.0
+    },
+    {
+      "epoch": 8,
+      "ce_loss": 0.5109,
+      "supcon_loss": 2.9009,
+      "cosine_scale": 16.16,
+      "raw_val_lab_acc": 0.9858,
+      "raw_val_ghana_acc": 0.7965,
+      "raw_val_eng_acc": 0.8421,
+      "raw_val_slif_acc": 0.9106,
+      "raw_val_sylhet_acc": 0.9583,
+      "raw_mean_val_acc": 0.8987,
+      "swad_mean_val_acc": 0.9062,
+      "swad_val_lab_acc": 0.9854,
+      "swad_val_ghana_acc": 0.811,
+      "swad_val_eng_acc": 0.8618,
+      "swad_val_slif_acc": 0.935,
+      "swad_val_sylhet_acc": 0.9375,
+      "sec": 271.7
+    },
+    {
+      "epoch": 9,
+      "ce_loss": 0.5019,
+      "supcon_loss": 2.8711,
+      "cosine_scale": 16.17,
+      "raw_val_lab_acc": 0.9874,
+      "raw_val_ghana_acc": 0.7994,
+      "raw_val_eng_acc": 0.8487,
+      "raw_val_slif_acc": 0.9268,
+      "raw_val_sylhet_acc": 0.9583,
+      "raw_mean_val_acc": 0.9041,
+      "swad_mean_val_acc": 0.9038,
+      "swad_val_lab_acc": 0.9866,
+      "swad_val_ghana_acc": 0.8096,
+      "swad_val_eng_acc": 0.8586,
+      "swad_val_slif_acc": 0.9268,
+      "swad_val_sylhet_acc": 0.9375,
+      "sec": 271.5
+    },
+    {
+      "epoch": 10,
+      "ce_loss": 0.4984,
+      "supcon_loss": 2.862,
+      "cosine_scale": 16.18,
+      "raw_val_lab_acc": 0.9893,
+      "raw_val_ghana_acc": 0.8096,
+      "raw_val_eng_acc": 0.8618,
+      "raw_val_slif_acc": 0.9268,
+      "raw_val_sylhet_acc": 0.8958,
+      "raw_mean_val_acc": 0.8967,
+      "swad_mean_val_acc": 0.9087,
+      "swad_val_lab_acc": 0.987,
+      "swad_val_ghana_acc": 0.8081,
+      "swad_val_eng_acc": 0.8553,
+      "swad_val_slif_acc": 0.935,
+      "swad_val_sylhet_acc": 0.9583,
+      "sec": 272.4
+    },
+    {
+      "epoch": 11,
+      "ce_loss": 0.4939,
+      "supcon_loss": 2.8473,
+      "cosine_scale": 16.18,
+      "raw_val_lab_acc": 0.9889,
+      "raw_val_ghana_acc": 0.8067,
+      "raw_val_eng_acc": 0.852,
+      "raw_val_slif_acc": 0.9268,
+      "raw_val_sylhet_acc": 0.8958,
+      "raw_mean_val_acc": 0.894,
+      "swad_mean_val_acc": 0.9078,
+      "swad_val_lab_acc": 0.9874,
+      "swad_val_ghana_acc": 0.8081,
+      "swad_val_eng_acc": 0.8586,
+      "swad_val_slif_acc": 0.9268,
+      "swad_val_sylhet_acc": 0.9583,
+      "sec": 271.1
+    },
+    {
+      "epoch": 12,
+      "ce_loss": 0.4943,
+      "supcon_loss": 2.8496,
+      "cosine_scale": 16.18,
+      "raw_val_lab_acc": 0.9893,
+      "raw_val_ghana_acc": 0.8009,
+      "raw_val_eng_acc": 0.852,
+      "raw_val_slif_acc": 0.9268,
+      "raw_val_sylhet_acc": 0.9792,
+      "raw_mean_val_acc": 0.9096,
+      "swad_mean_val_acc": 0.9075,
+      "swad_val_lab_acc": 0.987,
+      "swad_val_ghana_acc": 0.8067,
+      "swad_val_eng_acc": 0.8586,
+      "swad_val_slif_acc": 0.9268,
+      "swad_val_sylhet_acc": 0.9583,
+      "sec": 270.4
+    }
+  ]
+}

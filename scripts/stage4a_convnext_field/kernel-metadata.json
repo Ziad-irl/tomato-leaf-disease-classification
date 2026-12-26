@@ -1,0 +1,19 @@
+{
+  "id": "ziadelkenawy/stage-4a-convnext-s-384-field-plantdoc",
+  "title": "Stage 4a ConvNeXt S 384 Field PlantDoc",
+  "code_file": "train_stage4a_convnext_field.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "mohamedgwad/plan-doc",
+    "mariaboukhelf/plantwild",
+    "mamtag/tomato-village"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

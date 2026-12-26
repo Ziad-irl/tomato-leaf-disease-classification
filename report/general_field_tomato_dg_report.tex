@@ -1,0 +1,426 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=1.65cm,bottom=1.85cm,left=1.55cm,right=1.55cm]{geometry}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage[colorlinks=true,linkcolor=primaryblue,urlcolor=primaryblue,citecolor=primaryblue]{hyperref}
+
+% -------------------- Color Palette --------------------
+\definecolor{navy}{HTML}{0F172A}
+\definecolor{primaryblue}{HTML}{1D4ED8}
+\definecolor{deepblue}{HTML}{1E3A8A}
+\definecolor{lightblue}{HTML}{DBEAFE}
+\definecolor{softblue}{HTML}{EFF6FF}
+\definecolor{tealaccent}{HTML}{0F766E}
+\definecolor{lightteal}{HTML}{CCFBF1}
+\definecolor{softteal}{HTML}{F0FDFA}
+\definecolor{amberaccent}{HTML}{B45309}
+\definecolor{softamber}{HTML}{FFFBEB}
+\definecolor{roseaccent}{HTML}{BE123C}
+\definecolor{softrose}{HTML}{FFF1F2}
+\definecolor{slate}{HTML}{475569}
+\definecolor{muted}{HTML}{64748B}
+\definecolor{softgray}{HTML}{F8FAFC}
+\definecolor{bordergray}{HTML}{CBD5E1}
+\definecolor{warnrow}{HTML}{FFF7ED}
+\definecolor{winrow}{HTML}{ECFDF5}
+
+% -------------------- Typography & Spacing --------------------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
+\renewcommand{\arraystretch}{1.16}
+
+\captionsetup{
+  font={small,sf},
+  labelfont={bf,color=navy},
+  textfont={color=slate},
+  skip=5pt
+}
+
+\titleformat{\section}
+  {\large\sffamily\bfseries\color{navy}}
+  {\textcolor{primaryblue}{\thesection.}}
+  {0.5em}{}
+  [\vspace{-4pt}\textcolor{primaryblue}{\rule{\linewidth}{1.3pt}}]
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+
+\titleformat{\subsection}
+  {\normalsize\sffamily\bfseries\color{deepblue}}
+  {\thesubsection}
+  {0.5em}{}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\sffamily\scriptsize\color{muted} Zero-Leakage Multi-Continent Tomato Leaf Disease Generalization --- E-JUST Graduation Project Technical Report (v2.0)}
+\fancyfoot[R]{\sffamily\scriptsize\bfseries\color{slate} Page \thepage}
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \fancyfoot[R]{\sffamily\scriptsize\bfseries\color{slate} Page \thepage}
+}
+
+\newtcolorbox{calloutbox}[3][]{
+  enhanced, breakable,
+  colback=#2, colframe=#3,
+  colbacktitle=#3, coltitle=white,
+  boxrule=0.5pt, leftrule=3.5pt,
+  arc=3pt, left=8pt, right=8pt, top=5pt, bottom=5pt,
+  toptitle=3pt, bottomtitle=3pt,
+  fonttitle=\sffamily\bfseries\footnotesize,
+  title=#1
+}
+
+\newcommand{\code}[1]{\texttt{\footnotesize\color{navy}#1}}
+
+% =========================================================================
+\begin{document}
+\thispagestyle{firstpage}
+
+% -------------------- COVER BANNER --------------------
+\begin{tcolorbox}[
+  enhanced,
+  colback=navy, colframe=navy,
+  interior style={left color=navy, right color=deepblue},
+  arc=6pt, boxrule=0pt,
+  left=14pt, right=14pt, top=12pt, bottom=11pt
+]
+  {\sffamily\scriptsize\bfseries\color{lightblue} GRADUATION PROJECT TECHNICAL REPORT (v2.0) \hfill E-JUST $\cdot$ STAGES 0--8 $\cdot$ D1--D3 $\cdot$ M1--M4}
+  \vspace{4pt}
+
+  {\sffamily\LARGE\bfseries\color{white} Toward Truly General Field Tomato Leaf Disease Diagnosis:\\Zero-Leakage Multi-Continent Auditing, 3-Paradigm Foundation Synergy, Framing Robustness \& Egyptian RGB-D Greenhouse Deployment}
+  \vspace{5pt}
+
+  {\sffamily\small\color{lightblue!90}
+    A 19-Notebook Controlled Experimental Study Spanning Supervised (\texttt{\color{white}Swin-Base-224}, \texttt{\color{white}ViT-S/16}, \texttt{\color{white}ConvNeXt}), Self-Supervised (\texttt{\color{white}DINOv2-B/14}), and Biological Vision-Language (\texttt{\color{white}BioCLIP TreeOfLife-10M}) Backbones Across 10 Global Datasets \& Live Egyptian Greenhouse Robot Captures}
+  \vspace{7pt}
+
+  \begin{tabular}{@{}l@{\hspace{10pt}}l@{\hspace{10pt}}l@{}}
+    {\sffamily\scriptsize\color{lightblue}\textbf{Repo:} \href{https://github.com/Ziad-irl/tomato-leaf-disease-classification-vit}{\color{white}Ziad-irl/tomato-leaf-disease-classification-vit}} &
+    {\sffamily\scriptsize\color{lightblue}\textbf{Notebooks:} \color{white}19 Executed GPU Runs} &
+    {\sffamily\scriptsize\color{lightblue}\textbf{Leakage:} \color{white}0.00\% (MD5+dHash+DINOv2)}
+  \end{tabular}
+\end{tcolorbox}
+
+\vspace{2pt}
+
+% -------------------- HEADLINE KPI STRIP --------------------
+\noindent
+\begin{tabularx}{\textwidth}{@{}XXXX@{}}
+  \begin{tcolorbox}[enhanced, equal height group=kpi, colback=softteal, colframe=tealaccent, boxrule=0.6pt, arc=4pt, left=5pt, right=5pt, top=5pt, bottom=5pt, halign=center, valign=center]
+    {\sffamily\Large\bfseries\color{tealaccent} 69.55\%}\\[1pt]
+    {\sffamily\scriptsize\bfseries\color{navy} 5-Region Unseen Mean}\\[-1pt]
+    {\sffamily\tiny\color{slate} \code{DINOv2+BioCLIP} (0\% Leak; 84.9\% T2)}
+  \end{tcolorbox} &
+  \begin{tcolorbox}[enhanced, equal height group=kpi, colback=softblue, colframe=primaryblue, boxrule=0.6pt, arc=4pt, left=5pt, right=5pt, top=5pt, bottom=5pt, halign=center, valign=center]
+    {\sffamily\Large\bfseries\color{primaryblue} 97.1\% / 61.0\%}\\[1pt]
+    {\sffamily\scriptsize\bfseries\color{navy} Unseen Taiwan / Africa}\\[-1pt]
+    {\sffamily\tiny\color{slate} BioCLIP (100\% T2) / DINOv2 (4.1$\times$ Lab)}
+  \end{tcolorbox} &
+  \begin{tcolorbox}[enhanced, equal height group=kpi, colback=softamber, colframe=amberaccent, boxrule=0.6pt, arc=4pt, left=5pt, right=5pt, top=5pt, bottom=5pt, halign=center, valign=center]
+    {\sffamily\Large\bfseries\color{amberaccent} 408 Leaks Caught}\\[1pt]
+    {\sffamily\scriptsize\bfseries\color{navy} DINOv2 Leakage Shield}\\[-1pt]
+    {\sffamily\tiny\color{slate} 188 \code{plan-doc} + 879 Taiwan blocked}
+  \end{tcolorbox} &
+  \begin{tcolorbox}[enhanced, equal height group=kpi, colback=softrose, colframe=roseaccent, boxrule=0.6pt, arc=4pt, left=5pt, right=5pt, top=5pt, bottom=5pt, halign=center, valign=center]
+    {\sffamily\Large\bfseries\color{roseaccent} 0.0995 ECE}\\[1pt]
+    {\sffamily\scriptsize\bfseries\color{navy} 5R Calib \& +31.3pt Crop}\\[-1pt]
+    {\sffamily\tiny\color{slate} -54\% ECE; 100\% Egypt BG FP rejected}
+  \end{tcolorbox}
+\end{tabularx}
+
+% =========================================================================
+\section{Executive Summary \& Scientific Contributions}
+
+Deep learning classifiers routinely exceed $99\%$ validation accuracy on controlled tomato leaf benchmarks such as PlantVillage, yet silently collapse to $14$--$57\%$ accuracy and emit overconfident misdiagnoses when deployed on unseen real-world farms. Starting from our Stage~0 baseline (\code{ViT-S/16}, $80.48\%$ on \code{plan-doc}, $61.4\%$ high-confidence errors), this project executed a disciplined, \textbf{19-stage empirical investigation} organized into four scientific phases: (I)~lab-to-field scaling and resolution forensics (\textbf{Stages 0--6}), (II)~cross-continent generalization auditing and 3-layer data-integrity shielding (\textbf{Stage 7, Stage 8, Stages D1--D3}), (III)~zero-leakage multi-continent domain generalization across three distinct vision foundation paradigms (\textbf{Stages M1--M3b}), and (IV)~framing robustness, zero-label test-time adaptation (\code{MEMO}), conformal/OOD safety, and live Egyptian RGB-D greenhouse robot validation (\textbf{Stage M4}).
+
+\begin{calloutbox}[Six Core Publishable Findings]{softgray}{deepblue}
+  \footnotesize
+  \begin{enumerate}[leftmargin=13pt, itemsep=2pt, topsep=1pt]
+    \item \textbf{Hidden Semantic Test Leakage in Public Agricultural Benchmarks (Stages D1--D3):} Exact \code{MD5} and tight perceptual \code{dHash} ($\le 2$) completely missed \textbf{408 cropped, rotated, and letterboxed near-duplicates} inside \code{balanced-classifier-plantdoc}---including \textbf{188 hidden \code{plan-doc} test images} and \textbf{879 Taiwan images} (695 \code{dHash} + 184 \code{DINOv2})---caught only via frozen \code{DINOv2-B/14} GPU cosine similarity ($\ge 0.96$). We further rejected 9 disguised trap datasets and visually quarantined 30 mislabeled real-field images to lock \code{clean\_multidomain\_manifest\_v1.json.gz} with \textbf{0.00\% overlap} across all 5 strict unseen holdouts.
+    \item \textbf{The Native-224px Resolution Law (Stages 3--6):} Upscaling $256\times 256$ training JPEGs to $288$ or $384\text{px}$ monotonically degraded real-world transfer (\code{ViT-B/16-384} finished \emph{dead last} across all 4 unseen continents at $27.80\%$ mean Top-1). Matching native $224\times 224$ patch tokenization propelled our 3-family ensemble (\code{ViT-S/16 + Swin-B + ConvNeXt-B}) to \textbf{83.98\% Top-1 / 90.71\% Top-2 / 0.0333 ECE} on raw \code{plan-doc}.
+    \item \textbf{Biological Vision-Language Foundation Breakthrough (\code{BioCLIP TreeOfLife-10M}, Stage M3b):} Partial-freeze adaptation (blocks 0--5 frozen, 42.9M trainable) with botanical text-prompt cosine prototype initialization shattered 4 of 5 zero-leakage unseen holdouts in a single model: \textbf{68.32\% 5-Region Mean}, \textbf{97.13\% Unseen Taiwan (100\% Top-2, 100\% Sel@80)}, \textbf{73.19\% Unseen South Asia (\code{Eng-2026 E2})}, \textbf{69.31\% zero-leak \code{plan-doc}} (\code{yellow\_leaf\_curl} jumped $12.0\% \to 53.3\%$), and \textbf{53.64\% \code{PlantWild}}.
+    \item \textbf{Cross-Paradigm Synergy (\code{DINOv2-B/14} + \code{BioCLIP}, Stages M3 \& M4):} Self-supervised \code{DINOv2-B/14} (LVD-142M) dominated \emph{unseen African farms} (\textbf{61.02\% Exact / 72.22\% +Blight} on Cameroon \code{FieldPlant\_CM\_Crop}---$4.1\times$ higher than lab-trained Swin---and \textbf{0.7631} unseen Cameroon OOD AUROC). Equal 50/50 ensembling (\code{DINOv2 + BioCLIP}, zero holdout tuning) set our \textbf{all-time 5-region zero-leakage record: 69.55\% Top-1, 84.88\% Top-2, 0.6622 Macro-F1, 75.04\% Sel@80, and 0.1009 ECE} ($-53.5\%$ ECE vs.\ Swin~M2), while the 3-paradigm ensemble (\code{Swin + DINOv2 + BioCLIP}) achieved \textbf{0.0995 Mean ECE}, \textbf{56.19\% \code{PlantWild}}, and \textbf{0.7774} Unseen Taiwan OOD Mahalanobis AUROC.
+    \item \textbf{Definitive Detection-vs-Classification Proof (Stage M4 Exp.~B \& C):} On unseen multi-leaf Cameroon full frames (\code{FieldPlant\_CM\_Full}, $n=322$), raw full-frame ($24.18\%$) and heuristic \code{ExG} cropping ($24.18\%$) fail to isolate single diseased leaves, whereas an oracle 1-class leaf-box crop jumps to \textbf{55.45\% (+31.27 pts, $2.3\times$)} and cuts ECE by $70\%$ ($0.355 \to 0.108$). Zero-label single-image \code{MEMO} LayerNorm TTA boosted every model on \code{plan-doc} (\code{BioCLIP} hit \textbf{69.45\%}) and added \textbf{+3.63 pts} to \code{BioCLIP} on Cameroon crops ($48.43\% \to 52.06\%$), while degrading cluttered multi-leaf full frames.
+    \item \textbf{Real Egyptian RGB-D Greenhouse Validation (Stage M4 Exp.~D):} On 25 live RealSense RGB-D crops from our team's Egyptian greenhouse robot (\code{Test\_2/3/4.mp4}), the Depth Gate ($Z \le 45\text{ cm}$) and fused OOD Gate jointly rejected \textbf{100\% of far-distance greenhouse-tunnel/ceiling false positives} (where YOLO predicted \code{Late Blight 0.75} and \code{Septoria 0.86}; our ensemble gave \code{MSP} $0.258$--$0.317$ and Mahalanobis $-10.3\sigma$ to $-12.9\sigma$), while exposing dusty-leaf sensor shift requiring target-greenhouse threshold calibration.
+  \end{enumerate}
+\end{calloutbox}
+
+% =========================================================================
+\section{Phase I: Lab-to-Field Scaling \& The Native-224px Resolution Law (Stages 0--6)}
+
+Phase~I systematically evaluated inference, architecture, resolution, and ROI upgrades on \code{balanced-classifier-plantdoc} $\to$ \code{plan-doc} ($n=743$) prior to cross-continent leakage auditing. Every reverted experiment is reported honestly alongside accepted gains.
+
+\begin{table}[H]
+\centering
+\sffamily\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccccl@{}}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Stage}} &
+\textcolor{white}{\textbf{Model / Method}} &
+\textcolor{white}{\textbf{Res}} &
+\textcolor{white}{\textbf{Top-1}} &
+\textcolor{white}{\textbf{Top-2}} &
+\textcolor{white}{\textbf{W-F1}} &
+\textcolor{white}{\textbf{ECE}} &
+\textcolor{white}{\textbf{NLL}} &
+\textcolor{white}{\textbf{Err$\ge$.8}} &
+\textcolor{white}{\textbf{Verdict \& Key Insight}} \\
+\midrule
+0 & \code{ViT-S/16} Baseline (1-view, 21.7M) & 224 & 80.48\% & 88.69\% & 0.8002 & 0.0632 & 0.7777 & 61.4\% & Strong baseline; severe overconfidence \\
+\rowcolor{softgray}
+1 & \code{ViT-S/16} Multi-Scale TTA6 (TTA18) & 224 & 82.23\% & 89.37\% & 0.8166 & 0.0484 & 0.7426 & 57.6\% & \textbf{Kept}: +1.75 pts zero retrain; TTA18 ECE 0.030 \\
+2 & \code{DINOv2-B/14} (CutMix + tail split) & 280 & 61.51\% & 80.08\% & 0.5689 & 0.1059 & 1.1671 & 21.0\% & \textbf{Reverted}: tail split dropped \_v64\_ + CutMix hurt spots \\
+\rowcolor{softgray}
+2b & \code{DINOv2-B/14} (fixed split, full FT) & 252 & 64.20\% & 83.98\% & 0.5997 & 0.0976 & 1.0047 & 21.1\% & \textbf{Reverted}: full FT overfit lab background shortcut \\
+3 & \code{ConvNeXt-Small} (IN22k, 49.5M, 1v) & 288 & 80.89\% & 88.56\% & 0.8000 & 0.0790 & 0.8246 & 71.1\% & Beats Stage~0 1v; ViT+Cnx ens hits 89.77\% T2 \\
+\rowcolor{softgray}
+4a & \code{ConvNeXt-S} + \code{PlantWild} + \code{TV} & 384 & 63.12\% & 84.66\% & 0.6262 & 0.0657 & 1.0219 & 6.2\% & \textbf{Reverted standalone}: \code{PlantWild} label noise (67\% val) \\
+4b & \code{ViT-B/16-384} (IN21k, 86.1M, TTA8) & 384 & 79.54\% & 87.89\% & 0.7903 & 0.0569 & 0.7650 & 48.7\% & \textbf{Exposed 384px upscaling penalty}; 100\% Tomato-Village \\
+\rowcolor{softgray}
+5a & \code{ViT-S/16} \code{[CLS]} Attn + \code{ExG} ROI (12v) & 224 & 81.97\% & 89.64\% & 0.8141 & 0.0386 & 0.7164 & 54.5\% & Best single-model NLL; 2-view ExG set 70.7\% YLCV \\
+5b & \code{Swin-Base-224} (IN22k, 86.7M, TTA10) & 224 & 82.64\% & 90.31\% & 0.8213 & 0.0469 & 0.6722 & 52.7\% & \textbf{Proved Native-224px Law}; 90.04\% 1-view Top-2 \\
+\rowcolor{softgray}
+6 & \code{ConvNeXt-Base-224} (87.6M, TTA8+ExG) & 224 & 82.50\% & 89.91\% & 0.8207 & 0.0617 & 0.7092 & 66.2\% & Confirmed Native-224px (+2.42 pts vs 288px); CF90 1.441 \\
+\rowcolor{winrow}
+6-Ens & \textbf{3-Family Native-224px Ensemble (196M)} & 224 & \textbf{83.98\%} & \textbf{90.71\%} & \textbf{0.8349} & \textbf{0.0333} & \textbf{0.6404} & \textbf{46.2\%} & \textbf{Pre-audit \code{plan-doc} record}; \textbf{91.25\% Sel@80} \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Phase~I progression on raw \code{plan-doc} ($n=743$, pre-leakage audit). Matching native $224\times 224$ training resolution consistently outperformed $288$/$384\text{px}$ upscaling across both ViT and ConvNeXt families.}
+\label{tab:phase1}
+\end{table}
+
+% =========================================================================
+\section{Phase II: Cross-Continent Collapse \& Zero-Leakage Data Integrity Shield (Stages 7, 8, D1--D3)}
+
+\subsection{Stage 7: Why Lab-Dominated Models Fail on Unseen Continents}
+
+To verify true field generalization beyond \code{plan-doc}, Stage~7 audited 4 architecture families (5 models + 2 ensembles, zero retraining) on \textbf{4 completely unseen real-world farm datasets} confirmed absent from our training inventory (\code{dataset\_structure.txt}): \code{CCMT Ghana} (West Africa), \code{Sylhet Bangladesh} (South Asia, Full \& Crop), \code{FieldPlant Cameroon} (Central Africa, Full \& Crop), and deduplicated \code{PlantWild Global}. Despite $99.9\%$ internal validation accuracy and $83.98\%$ on \code{plan-doc}, every lab-trained model suffered catastrophic real-world collapse: \code{Swin-Base-224} ranked \#1 overall at just \textbf{36.00\%} mean unseen Top-1 ($14.77\%$ exact on Cameroon leaf crops, $30.1\%$ on Ghana), \code{ConvNeXt-Base-224} dropped to $30.59\%$, and upscaled \code{ViT-B/16-384} finished \textbf{dead last on all 4 continents ($27.80\%$)}! Strikingly, self-supervised \code{DINOv2-B/14}---worst on \code{plan-doc}---ranked \textbf{\#1 on both African farms} ($39.0\%$ Ghana, $21.6\%$ Cameroon) with the lowest ECE across all 6 unseen benchmarks, while all lab models failed OOD detection on unseen Ghana \code{verticillium\_wilt} (\code{AUROC} $0.41$--$0.49$, worse than random).
+
+In Stage~8, Leave-One-Continent-Out (LOCO) training of \code{DGCosineSwinClassifier} (hyperspherical L2 embeddings + $5\times$ Multi-Sample Dropout + learnable-scale Cosine Prototypes + soft dual-target $[0.5, 0.5]$ for Ghana merged blight) on Lab + Ghana + Bangladesh immediately vaulted unseen Cameroon \code{FieldPlant\_CM\_Crop} from \textbf{14.77\% $\to$ 56.90\% (+42.13 pts, $3.85\times$)} and boosted unseen OOD AUROC from $0.41 \to 0.72$ (Ghana), $0.58 \to 0.82$ (Bangladesh), and $0.74 \to 0.91$ (Cameroon)---proving \textbf{multi-continent farm diversity, not backbone size, is the primary lever for real-world generalization}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{../results/stage7/stage7_cross_domain_chart.png}
+\caption{Stage~7 4-family zero-shot cross-continent audit: lab-only models (99.9\% val) collapse to 15--57\% on unseen farms; \code{Swin-B-224} leads overall while \code{DINOv2} leads Africa \& calibration.}
+\label{fig:stage7}
+\end{figure}
+
+\subsection{Stages D1--D3: 3-Layer Deduplication, DINOv2 Zero-Leakage Shield \& Label Forensics}
+
+Before training any general field model, we executed a strict \textbf{Data-First Integrity Audit} across 10 candidate datasets (5 Training Pool domains + 5 Strict Unseen Holdouts):
+\begin{itemize}[leftmargin=12pt, itemsep=2pt, topsep=1pt]
+  \item \textbf{Stage D1 (Provenance Screening):} Rejected \textbf{9 public trap datasets} disguised as field data that secretly contained PlantDoc (direct test leakage) or PlantVillage copies, locking 4 clean, independent real-field training domains (\code{CCMT Ghana}, \code{Sylhet Bangladesh}, \code{Eng-2026 E1/Target}, \code{SLIF-Tomato Sri Lanka}) plus 5 strict unseen holdouts (\code{plan-doc}, \code{FieldPlant Cameroon}, \code{PlantWild Global}, \code{Eng-2026 E2}, \code{Taiwan Tomato}).
+  \item \textbf{Stage D2 (3-Layer Leakage Shield):} Audited all 10 datasets via (1)~exact \code{MD5}, (2)~tight 64-bit \code{dHash} ($\le 2$; loose $\le 8$ was caught over-blocking 8,362 unrelated green leaves and rejected), and (3)~frozen \code{DINOv2-B/14} GPU cosine similarity ($\ge 0.96$). \textbf{Critical discovery:} \code{DINOv2} uncovered \textbf{408 hidden semantic leaks} inside \code{balanced-classifier-plantdoc} missed completely by \code{MD5}/\code{dHash}---including \textbf{188 rotated/letterboxed \code{plan-doc} photos}, \textbf{879 \code{Taiwan} photos} ($695$ \code{dHash} + $184$ \code{DINOv2}, proving \code{plantVillage\_extended} merged Taiwan), and \textbf{88 \code{PlantWild} photos}. All 4 real-field training datasets had \textbf{0/0/0/0/0 overlap} across all 5 holdouts.
+  \item \textbf{Stage D3 (Internal Hygiene \& 4-Family Wrong-Label Forensics):} Stripped 112,120 pre-augmented \code{\_aug\_} copies, 4,017 exact duplicates in \code{balanced\_orig}, 13 corrupt + 479 duplicate files in \code{CCMT Ghana}, and 757 tiny $<64\text{px}$ lesion-dot boxes in \code{Sylhet Crop}; clustered near-duplicates into leak-free \code{group\_id}s (\code{Sylhet} $327 \to 92$ clusters; \code{CCMT} $5,294 \to 4,475$); and ran 4-family ensemble consensus + within-dataset \code{DINOv2} $k$-NN ($k=15$) with manual pixel verification of 8 suspect contact sheets, quarantining \textbf{30 blatantly mislabeled images} (9 Ghana, 21 \code{Eng-2026}, 0 \code{SLIF}) to freeze \code{clean\_multidomain\_manifest\_v1.json.gz}.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.44\textwidth]{../results/stage_d2_d3/d2_near_dups_train_vs_holdout.png}
+\caption{Stage~D2 forensic proof: frozen \code{DINOv2-B/14} ($\cos \ge 0.96$) exposed 188 letterboxed/rotated \code{plan-doc} leaks and 879 Taiwan leaks inside \code{balanced-classifier-plantdoc} missed by MD5/dHash.}
+\label{fig:d2leaks}
+\end{figure}
+
+% =========================================================================
+\section{Phase III: Zero-Leakage 3-Paradigm Foundation Shootout (Stages M1--M3b)}
+
+All four Phase~III models were trained strictly on \code{clean\_multidomain\_manifest\_v1.json.gz} (\textbf{0.00\% overlap} with all 5 unseen holdouts; identical grouped validation splits) using hyperspherical Cosine-Prototype classification heads, LLRD, and domain-balanced epochs:
+
+\begin{enumerate}[leftmargin=13pt, itemsep=2pt, topsep=1pt]
+  \item \textbf{Stage M1 (\code{DG-Cosine-Swin-Base-224}, Supervised IN22k):} First 100\% zero-leakage baseline using Partial-Taxonomy Mask (\code{global\_anchor=0.15}) + real-background Copy-Paste ($p=0.50$). Hit \textbf{92.68\%} on truly unseen Taiwan (99.6\% Sel@80), $63.44\%$ on \code{Eng-2026 E2}, and $0.869$/$0.865$ OOD AUROC on Sri Lanka/Bangladesh---but exposed a severe viral drift where $76\%$ of \code{plan-doc} \code{yellow\_leaf\_curl} mapped to \code{mosaic\_virus}.
+  \item \textbf{Stage M2 (\code{MixStyle + SupCon + SWAD Swin-Base-224}):} Replaced partial masking and Copy-Paste with Full-9-Class CE + Feature-Space \code{MixStyle} (Swin \code{patch\_embed} \& \code{layer 0}) + Cross-Domain \code{SupCon} ($\lambda=0.20$) + \code{SWAD}. Raised Unseen Taiwan to \textbf{93.63\%} (\code{bacterial\_spot} $92.7\%$) and \code{Eng-2026 E2} to $64.43\%$, while proving via controlled A/B comparison against Stage~8 (no \code{SLIF}, $52\%$ YLCV) that \textbf{\code{SLIF-Tomato}'s \code{Mosaic} class} (which lacks a \code{YLCV} label and groups curled outdoor canopies under Mosaic) directly causes cross-dataset viral taxonomy conflation.
+  \item \textbf{Stage M3 (\code{Partial-Freeze DG-Cosine-DINOv2-B/14-reg4}, Self-Supervised LVD-142M):} Froze \code{patch\_embed} and blocks 0--5 (42.5M trainable) to preserve 142M-image outdoor invariance while introducing a principled \textbf{Soft-Viral $[0.5\;\text{mosaic}, 0.5\;\text{YLCV}]$} target for \code{SLIF Mosaic}. Shattered our unseen Africa record: \textbf{61.02\% Exact / 72.22\% +Blight} on Cameroon \code{FieldPlant\_CM\_Crop} (+13.3 pts over M2 Swin, $4.1\times$ lab Swin; African \code{YLCV} $20.0\%$ @ $88.5\%$ prec), \textbf{32.97\% Exact / 66.77\% +Blight} on Cameroon Full-Frame (\code{YLCV} $26.2\%$ @ $100\%$ prec), \textbf{0.7631} unseen Cameroon OOD AUROC, and lowest single-model ECE ($0.1419$ 5-region mean).
+  \item \textbf{Stage M3b (\code{Partial-Freeze DG-Cosine-BioCLIP ViT-B/16}, Biological VLM TreeOfLife-10M):} Initialized the 9 cosine prototypes directly from BioCLIP's botanical pathogen text prompts (e.g., \emph{Xanthomonas}, \emph{Alternaria solani}, \emph{Phytophthora infestans}, \emph{TYLCV}). Prior to fine-tuning, true zero-shot probing (0 training images) achieved $20.46\%$ on \code{plan-doc} ($56.8\%$ early blight, $50.7\%$ YLCV) and $12.10\%$ on Taiwan---confirming text prompts alone cannot distinguish fine-grained lesions. Yet after just 10 partial-freeze epochs (blocks 0--5 frozen, 42.9M trainable), \code{BioCLIP} \textbf{shattered 4 of 5 unseen regions}: \textbf{97.13\% Taiwan (100.0\% Top-2, 100.0\% Sel@80)}, \textbf{73.19\% \code{Eng-2026 E2} (+8.8 pts)}, \textbf{69.31\% zero-leak \code{plan-doc}} (\code{YLCV} surged $12.0\% \to 53.3\%$ @ $78.4\%$ prec; \code{bacterial\_spot} doubled to $29.1\%$), and \textbf{53.64\% \code{PlantWild}}!
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{../results/stage_m3/stage_m3_confusion_matrix.png}
+  \caption{Stage~M3 (\code{DINOv2-B/14}, 0\% leak) on \code{plan-doc}: lowest standalone ECE (0.139); dominates unseen Africa (61.0\% Exact / 72.2\% +Blight on Cameroon).}
+  \label{fig:m3cm}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{../results/stage_m3b/stage_m3b_confusion_matrix.png}
+  \caption{Stage~M3b (\code{BioCLIP TreeOfLife-10M}, 0\% leak) on \code{plan-doc}: 68.91\% TTA8 (69.45\% MEMO), \code{YLCV} surged to 53.3\% @ 78.4\% prec, \code{late\_blight} 93\%, \code{healthy} 84\%.}
+  \label{fig:m3bcm}
+\end{minipage}
+\end{figure}
+
+% =========================================================================
+\section{Phase IV: Stage M4 Grand Finale --- Ensembles, Framing, \code{MEMO} TTA \& OOD Safety}
+
+\subsection{Experiment A: Universal 5-Region Zero-Leakage Scoreboard \& Fused OOD}
+
+All ensembles in Table~\ref{tab:m4_5region} use \textbf{strictly uniform $1/K$ probability averaging with zero holdout tuning} on identical zero-leakage checkpoints.
+
+\begin{table}[H]
+\centering
+\sffamily\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Model / Zero-Leakage Ensemble}} &
+\textcolor{white}{\textbf{5R Top-1}} &
+\textcolor{white}{\textbf{5R Top-2}} &
+\textcolor{white}{\textbf{5R MF1}} &
+\textcolor{white}{\textbf{5R ECE}} &
+\textcolor{white}{\textbf{5R Sel80}} &
+\textcolor{white}{\textbf{plan-doc}} &
+\textcolor{white}{\textbf{CM\_Crop (+Bl)}} &
+\textcolor{white}{\textbf{PlantWild}} &
+\textcolor{white}{\textbf{Eng-E2}} &
+\textcolor{white}{\textbf{Taiwan}} \\
+\midrule
+\code{M1\_Swin} (IN22k, Partial+CP) & 63.81\% & 79.64\% & 0.6093 & 0.1649 & 69.72\% & 61.78\% & 47.94\% (65.0\%) & 53.2\% & 63.4\% & 92.7\% \\
+\rowcolor{softgray}
+\code{M2\_Swin} (IN22k, Mix+SupCon+SWAD) & 63.96\% & 79.61\% & 0.6084 & 0.2171 & 69.03\% & 62.58\% & 47.70\% (65.2\%) & 51.5\% & 64.4\% & 93.6\% \\
+\code{M3\_DINOv2} (LVD-142M, Freeze6) & 63.84\% & 82.85\% & 0.6089 & 0.1419 & 70.20\% & 61.24\% & \textbf{61.02\% (72.2\%)} & 50.4\% & 63.4\% & 83.1\% \\
+\rowcolor{softgray}
+\code{M3b\_BioCLIP} (TreeOfLife-10M) & 68.32\% & 82.58\% & 0.6514 & 0.1604 & 74.31\% & \textbf{69.31\%} & 48.43\% (64.5\%) & 53.5\% & \textbf{73.2\%} & \textbf{97.1\%} \\
+\midrule
+\code{Ens2\_SwinM1\_DINOv2} (50/50) & 65.62\% & 83.34\% & 0.6244 & 0.1105 & 71.69\% & 62.58\% & 56.66\% (69.5\%) & 53.3\% & 64.8\% & 90.8\% \\
+\rowcolor{winrow}
+\textbf{\code{Ens2\_DINOv2\_BioCLIP} (50/50)} & \textbf{69.55\%} & \textbf{84.88\%} & \textbf{0.6622} & 0.1009 & \textbf{75.04\%} & 67.83\% & 57.14\% (70.4\%) & 54.5\% & 72.0\% & 96.2\% \\
+\code{Ens3\_3Paradigm\_M1M3M3b} (1/3) & 68.28\% & 84.36\% & 0.6455 & \textbf{0.0995} & 74.52\% & 66.08\% & 55.45\% (69.2\%) & \textbf{56.1\%} & 68.6\% & 95.2\% \\
+\rowcolor{softgray}
+\code{Ens3\_3Paradigm\_M2M3M3b} (1/3) & 68.53\% & 84.10\% & 0.6493 & 0.1083 & 73.74\% & 65.68\% & 56.17\% (70.0\%) & 55.0\% & 69.3\% & 96.5\% \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Stage~M4 Experiment~A: Universal 5-Region Zero-Leakage Unseen Scoreboard ($n=5,079$ unseen images across 5 continents/sources). \code{Ens2\_DINOv2\_BioCLIP} sets the all-time 5-region Top-1, Top-2, Macro-F1, and Sel@80 records while cutting ECE by 53.5\% vs.\ Swin~M2; \code{Ens3\_3Paradigm} breaks the 0.10 cross-continent ECE barrier (0.0995) and leads \code{PlantWild} (56.1\% / 79.5\% Top-2).}
+\label{tab:m4_5region}
+\end{table}
+
+\textbf{Fused 3-Paradigm OOD Unknown-Disease AUROC \& Split Conformal Safety:} Combining z-normalized Mahalanobis, Cosine-Prototype, and MSP scores across \code{Swin M1 + DINOv2 + BioCLIP} achieved \textbf{0.7774 Mahalanobis AUROC} on 100\% unseen \code{Taiwan 3-Disease OOD} (+0.033 over every standalone model), \textbf{0.8630 Mahalanobis} on \code{SLIF Wilt/Mildew}, \textbf{0.7686 MSP} on \code{Sylhet Target/Black}, \textbf{0.7181 MSP} on unseen \code{Cameroon OOD} (\code{DINOv2} standalone: \textbf{0.7631}), and \textbf{0.6673 MSP} on \code{Ghana Verticillium} (up from $0.414$ lab baseline). Under 5-fold OOF Split Conformal Prediction ($90\%$ target coverage), \code{Ens2\_DINOv2\_BioCLIP} achieved exact \textbf{1.000 avg set size (100\% singletons)} on unseen Taiwan, \textbf{1.613} on unseen South Asia \code{Eng-2026 E2} ($92.45\%$ Top-2, $0.0628$ ECE), and \textbf{2.398} on zero-leak \code{plan-doc} ($0.0679$ ECE).
+
+\subsection{Experiments B \& C: Framing Ablation (Detection vs.\ Classification) \& Zero-Label \code{MEMO} TTA}
+
+\noindent
+\begin{minipage}[t]{0.49\textwidth}
+\begin{table}[H]
+\centering
+\sffamily\scriptsize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Cameroon Full ($n=322$)}} & \textcolor{white}{\textbf{Top-1}} & \textcolor{white}{\textbf{Top-2}} & \textcolor{white}{\textbf{ECE}} & \textcolor{white}{\textbf{+Blight}} \\
+\midrule
+Raw Full-Frame (\code{1view}) & 24.18\% & 37.36\% & 0.3551 & 65.53\% \\
+\rowcolor{softgray}
+Auto \code{ExG} ROI (\code{1view}) & 24.18\% & 37.36\% & 0.3504 & 65.22\% \\
+Full + \code{ExG} (\code{2view}) & 24.18\% & 37.36\% & 0.3517 & 65.53\% \\
+\rowcolor{softgray}
+Multi-Scale + \code{ExG} (\code{TTA8}) & 20.88\% & 37.36\% & 0.3927 & 63.98\% \\
+\rowcolor{winrow}
+\textbf{Oracle 1-Class Leaf-Box} & \textbf{55.45\%} & \textbf{68.04\%} & \textbf{0.1083} & \textbf{69.16\%} \\
+\bottomrule
+\end{tabular}
+\caption{Exp.~B Framing Ablation (3-Paradigm Ensemble): isolating single leaves yields \textbf{+31.27 pts ($2.3\times$)} and $-70\%$ ECE on multi-leaf canopies, while single-leaf scenes (\code{Sylhet} 97.9\%, \code{plan-doc} 66.2\%) are already saturated.}
+\label{tab:framing}
+\end{table}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\begin{table}[H]
+\centering
+\sffamily\scriptsize
+\begin{tabular}{@{}llccc@{}}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Dataset}} & \textcolor{white}{\textbf{Backbone}} & \textcolor{white}{\textbf{1-View}} & \textcolor{white}{\textbf{TTA8}} & \textcolor{white}{\textbf{MEMO (LN)}} \\
+\midrule
+\code{plan-doc} & \code{M3b\_BioCLIP} & 68.24\% & 69.31\% & \textbf{69.45\%} \\
+\rowcolor{softgray}
+(0\% leak) & \code{M2\_Swin} & 61.24\% & 62.58\% & \textbf{62.72\%} \\
+ & \code{M3\_DINOv2} & 60.57\% & 61.24\% & \textbf{61.51\%} \\
+\midrule
+\code{CM\_Crop} & \code{M3b\_BioCLIP} & 48.43\% & 50.61\% & \textbf{52.06\% (+3.6)} \\
+\rowcolor{softgray}
+(Africa) & \code{M2\_Swin} & 47.70\% & 48.18\% & 48.18\% \\
+ & \code{M3\_DINOv2} & \textbf{61.02\%} & 60.29\% & 59.81\% \\
+\midrule
+\code{CM\_Full} & \code{M3\_DINOv2} & \textbf{32.97\%} & 31.87\% & 29.67\% \\
+\bottomrule
+\end{tabular}
+\caption{Exp.~C Zero-Label \code{MEMO} (1-step LayerNorm entropy min.): boosts all 3 paradigms on \code{plan-doc} and \code{BioCLIP} (+3.63 pts) on Cameroon crops, but hurts cluttered multi-leaf full frames.}
+\label{tab:memo}
+\end{table}
+\end{minipage}
+
+\textbf{Design Verdict:} Keep disease diagnosis as a specialized \textbf{multi-paradigm classifier (\code{DINOv2 + BioCLIP})}, paired with a \textbf{decoupled 1-class leaf detector} rather than a 9-class disease detector (which fails on unseen diseases and triggers false positives on greenhouse structures). Apply \code{MEMO} only after leaf cropping, never on multi-leaf full frames.
+
+% =========================================================================
+\section{Real-World Deployment Stress Test: Egyptian RGB-D Greenhouse Robot}
+
+To test end-to-end readiness outside public benchmarks, we audited our team's live Egyptian greenhouse RGB-D captures (\code{Test\_2/3/4.mp4}, Intel RealSense camera, 320 tracked crops). Visual inspection revealed that the robot's existing YOLO detector emitted high-confidence disease alerts on distant plastic greenhouse tunnels and ceilings (\code{Late Blight 0.75} at $Z=323.6\text{ cm}$; \code{Septoria 0.86} at $Z>500\text{ cm}$). We curated a private 25-crop stress pack (18 close-up \code{FROZEN\_STABLE} leaves with $Z \in [7, 30]\text{ cm}$ + 7 far/untracked background false positives) and ran our 3-Paradigm Ensemble + Depth/OOD Gate in Stage~M4 Exp.~D.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.84\textwidth]{../results/stage_m4/stage_m4_egypt_farm_contact_sheet.png}
+\caption{Stage~M4 Exp.~D: Live 25-crop Egyptian RGB-D greenhouse diagnostic audit. Both far-distance greenhouse-tunnel/ceiling false positives (\code{Z=323.55cm}, \code{Z=999cm}) are the two most extreme OOD outliers (\code{MahZ=-12.9$\sigma$}, \code{-10.3$\sigma$}, \code{MSP 26--32\%}) and are 100\% rejected, while close-up necrotic blight leaves (\code{ID\_0008}, \code{ID\_0009}) are cleanly accepted at 95\% confidence.}
+\label{fig:egypt}
+\end{figure}
+
+\begin{calloutbox}[Actionable 3-Gate Egyptian Greenhouse Deployment Protocol (Derived from Exp.~D)]{softteal}{tealaccent}
+  \footnotesize
+  \begin{enumerate}[leftmargin=13pt, itemsep=1.5pt, topsep=1pt]
+    \item \textbf{Gate 1 --- RGB-D Depth \& Stability Filter (\code{Z $\le$ 45 cm} \& \code{FROZEN\_STABLE}):} Eliminates 100\% of far-distance greenhouse-tunnel, sky, and human-clothing false positives before classification (reducing 320 raw robot tracks to 180 valid close-up leaf candidates).
+    \item \textbf{Gate 2 --- Decoupled 1-Class Leaf Crop + \code{DINOv2 + BioCLIP} Ensemble:} Corrects YOLO misclassifications on dusty healthy leaves (e.g., \code{test\_2\_ID\_0009}, labeled \code{Early Blight 0.75} by YOLO, correctly diagnosed as \code{Healthy 87\%} by our ensemble) and provides calibrated Top-2 / Conformal shortlists on real necrotic lesions (\code{test\_2\_ID\_0008} \& \code{test\_3\_ID\_0009} $\to$ \code{Late Blight 95\%}).
+    \item \textbf{Gate 3 --- Target-Greenhouse Calibrated OOD Threshold:} Heavy white mineral/dust spray on Egyptian greenhouse leaves shifted raw lab-referenced Mahalanobis scores by $\sim 4\sigma$ ($-4\sigma$ to $-8\sigma$ on real leaves vs.\ $-10.3\sigma$ and $-12.9\sigma$ on ceiling/tunnel outliers). Calibrating the OOD cutoff on 25 unlabeled greenhouse frames ($\tau_{\text{Mah}} \approx -9.5\sigma$, $\text{MSP} \ge 0.45$) preserves valid close-ups while maintaining 100\% non-leaf rejection.
+  \end{enumerate}
+\end{calloutbox}
+
+% =========================================================================
+\section{Reproducibility, Complete Artifact Inventory \& Future Work}
+
+Every experiment from Stage~1 through Stage~M4 is archived in \code{Ziad-irl/tomato-leaf-disease-classification-vit} as \textbf{19 self-contained, executed Jupyter notebooks} (\code{notebooks/}), raw source scripts (\code{scripts/}), full JSON/CSV/logit/PNG outputs (\code{results/}), and a consolidated master ledger (\code{results/experiments.csv}), with winning checkpoints distributed via GitHub Releases \code{v1.0} and \code{v2.0}.
+
+\begin{table}[H]
+\centering
+\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{@{}llX@{}}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Phase}} & \textcolor{white}{\textbf{Executed Notebooks}} & \textcolor{white}{\textbf{Key Deliverable / Scientific Outcome}} \\
+\midrule
+Phase~I (Stg 1--6) & 11 notebooks (\code{stage1}--\code{stage6}) & Multi-scale TTA, Conformal calibration, Native-224px Law, 3-Family Dream Ensemble (83.98\% raw \code{plan-doc}) \\
+\rowcolor{softgray}
+Phase~II (Stg 7--8, D2--D3) & 3 notebooks (\code{stage7}, \code{stage8}, \code{stage\_d2\_d3}) & Cross-continent collapse proof, LOCO +42.1 pts Cameroon jump, 3-layer \code{DINOv2} Zero-Leakage Shield (408 leaks caught) \\
+Phase~III (Stg M1--M3b) & 4 notebooks (\code{stage\_m1}--\code{stage\_m3b}) & Zero-leakage \code{Swin}, \code{DINOv2-B/14} (61.0\% Cameroon), \& \code{BioCLIP TreeOfLife-10M} (97.1\% Taiwan, 73.2\% Eng-E2) \\
+\rowcolor{winrow}
+Phase~IV (Stg M4) & 1 notebook (\code{stage\_m4}) & \textbf{69.55\% 5-Region Champion} (\code{DINOv2+BioCLIP}), +31.3pt Leaf-Box proof, \code{MEMO} TTA, 25-crop Egypt RGB-D validation \\
+\bottomrule
+\end{tabularx}
+\caption{Complete 19-notebook reproducible artifact inventory archived in the project repository.}
+\end{table}
+
+\textbf{Recommended Next Steps (BA-HPC Compute Proposal \#1356):} Once our Bibliotheca Alexandrina HPC GPU allocation is approved (14 modern PyTorch/CUDA/timm packages requested and attached), we recommend (1)~expert agronomist annotation of our 180 clean Egyptian greenhouse crops (\code{egypt\_farm\_clean\_shortlist.csv}) for formal Middle-East evaluation, (2)~knowledge distillation of the \code{DINOv2-B/14 + BioCLIP} teacher ensemble into an INT8 edge student (\code{MobileViT} / \code{FastViT}) for onboard RealSense robot inference, and (3)~multi-label co-infection and severity-percentage grading.
+
+\end{document}

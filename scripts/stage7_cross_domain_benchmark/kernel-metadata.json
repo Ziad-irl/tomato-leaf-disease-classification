@@ -1,0 +1,26 @@
+{
+  "id": "ziadelkenawy/stage-7-cross-continent-family-benchmark",
+  "title": "Stage 7 Cross Continent Family Benchmark",
+  "code_file": "eval_stage7_cross_domain.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "ziadelkenawy/vit-s16-plantdoc-weights",
+    "mohamedgwad/plan-doc",
+    "nirmalsankalana/crop-pest-and-disease-detection",
+    "farukalam/tomato-leaf-diseases-detection-computer-vision",
+    "manhhoangvan/fieldplant",
+    "mariaboukhelf/plantwild"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "ziadelkenawy/stage-5b-swin-base-224-plantdoc",
+    "ziadelkenawy/stage-6-convnext-base-224-plantdoc",
+    "ziadelkenawy/stage-4b-vit-b16-384-plantdoc",
+    "ziadelkenawy/stage-2b-dinov2-b14-reg4-fixed-plantdoc"
+  ]
+}

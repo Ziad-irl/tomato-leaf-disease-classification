@@ -1,0 +1,22 @@
+[{"stream_name":"stdout","time":1.812329362,"data":"Input directories: ['datasets']\n"}
+,{"stream_name":"stdout","time":3.269754135,"data":"Located plan-doc (9 hits): /kaggle/input/datasets/mohamedgwad/plan-doc/plantDoc\n"}
+,{"stream_name":"stdout","time":47.129782112,"data":"Indexed plan-doc: 743 images in 45.3s\n"}
+,{"stream_name":"stdout","time":47.144170356,"data":"Located PlantWild (8 hits): /kaggle/input/datasets/mariaboukhelf/plantwild/plantwild/images\n"}
+,{"stream_name":"stdout","time":47.178756781,"data":"PlantWild tomato/mite folders: ['tomato bacterial leaf spot', 'tomato early blight', 'tomato late blight', 'tomato leaf', 'tomato leaf mold', 'tomato mosaic virus', 'tomato septoria leaf spot', 'tomato yellow leaf curl virus']\n"}
+,{"stream_name":"stdout","time":117.179055202,"data":"  PW [bacterial_spot    ]: total= 280 | md5=  5 | dh\u003c=6: 27 dh\u003c=10: 42 dh\u003c=12: 66 | CLEAN(\u003e12)= 143\n"}
+,{"stream_name":"stdout","time":193.090771484,"data":"  PW [early_blight      ]: total= 346 | md5=  8 | dh\u003c=6: 34 dh\u003c=10: 44 dh\u003c=12: 66 | CLEAN(\u003e12)= 186\n"}
+,{"stream_name":"stdout","time":259.762434325,"data":"  PW [late_blight       ]: total= 295 | md5=  2 | dh\u003c=6: 16 dh\u003c=10: 22 dh\u003c=12: 36 | CLEAN(\u003e12)= 174\n"}
+,{"stream_name":"stdout","time":315.750417601,"data":"  PW [healthy           ]: total= 226 | md5=  1 | dh\u003c=6: 13 dh\u003c=10: 42 dh\u003c=12: 60 | CLEAN(\u003e12)= 108\n"}
+,{"stream_name":"stdout","time":358.502734012,"data":"  PW [leaf_mold         ]: total= 239 | md5=  4 | dh\u003c=6: 13 dh\u003c=10: 25 dh\u003c=12: 52 | CLEAN(\u003e12)= 108\n"}
+,{"stream_name":"stdout","time":392.379735046,"data":"  PW [mosaic_virus      ]: total= 189 | md5=  0 | dh\u003c=6:  8 dh\u003c=10: 17 dh\u003c=12: 27 | CLEAN(\u003e12)= 115\n"}
+,{"stream_name":"stdout","time":432.355658806,"data":"  PW [septoria_spot     ]: total= 220 | md5=  8 | dh\u003c=6: 40 dh\u003c=10: 53 dh\u003c=12: 70 | CLEAN(\u003e12)=  82\n"}
+,{"stream_name":"stdout","time":467.262631284,"data":"  PW [yellow_leaf_curl  ]: total= 171 | md5=  2 | dh\u003c=6: 17 dh\u003c=10: 18 dh\u003c=12: 26 | CLEAN(\u003e12)=  92\n"}
+,{"stream_name":"stdout","time":467.263628561,"data":"\n"}
+,{"stream_name":"stdout","time":467.263655303,"data":"Audit complete in 465.5s!\n"}
+,{"stream_name":"stderr","time":470.309895114,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":470.309941686,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":470.747767201,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":470.747803486,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":472.976272266,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":474.39792644,"data":"[NbConvertApp] Writing 322664 bytes to __results__.html\n"}
+]

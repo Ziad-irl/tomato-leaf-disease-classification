@@ -1,0 +1,303 @@
+{
+  "plan_doc_total": 743,
+  "plan_doc_counts": {
+    "bacterial_spot": 110,
+    "early_blight": 88,
+    "healthy": 63,
+    "late_blight": 111,
+    "leaf_mold": 91,
+    "septoria_spot": 149,
+    "spider_mites": 2,
+    "mosaic_virus": 54,
+    "yellow_leaf_curl": 75
+  },
+  "plantwild": {
+    "root": "/kaggle/input/datasets/mariaboukhelf/plantwild/plantwild/images",
+    "tomato_like_folders": [
+      "tomato bacterial leaf spot",
+      "tomato early blight",
+      "tomato late blight",
+      "tomato leaf",
+      "tomato leaf mold",
+      "tomato mosaic virus",
+      "tomato septoria leaf spot",
+      "tomato yellow leaf curl virus"
+    ],
+    "per_class": {
+      "bacterial_spot": {
+        "total": 280,
+        "corrupt": 0,
+        "md5_match": 5,
+        "dhash_0": 17,
+        "dhash_le6": 27,
+        "dhash_le10": 42,
+        "dhash_le12": 66,
+        "ahash_le6": 42,
+        "clean_strict_gt12": 143,
+        "clean_strict_gt10": 199,
+        "resolutions_sample": [
+          [
+            966,
+            1280
+          ],
+          [
+            650,
+            488
+          ],
+          [
+            620,
+            462
+          ],
+          [
+            690,
+            476
+          ],
+          [
+            640,
+            853
+          ]
+        ]
+      },
+      "early_blight": {
+        "total": 346,
+        "corrupt": 0,
+        "md5_match": 8,
+        "dhash_0": 26,
+        "dhash_le6": 34,
+        "dhash_le10": 44,
+        "dhash_le12": 66,
+        "ahash_le6": 53,
+        "clean_strict_gt12": 186,
+        "clean_strict_gt10": 250,
+        "resolutions_sample": [
+          [
+            671,
+            500
+          ],
+          [
+            1280,
+            668
+          ],
+          [
+            1280,
+            898
+          ],
+          [
+            640,
+            853
+          ],
+          [
+            637,
+            335
+          ]
+        ]
+      },
+      "late_blight": {
+        "total": 295,
+        "corrupt": 0,
+        "md5_match": 2,
+        "dhash_0": 12,
+        "dhash_le6": 16,
+        "dhash_le10": 22,
+        "dhash_le12": 36,
+        "ahash_le6": 36,
+        "clean_strict_gt12": 174,
+        "clean_strict_gt10": 225,
+        "resolutions_sample": [
+          [
+            1199,
+            1599
+          ],
+          [
+            400,
+            300
+          ],
+          [
+            1080,
+            1446
+          ],
+          [
+            720,
+            1280
+          ],
+          [
+            1200,
+            1600
+          ]
+        ]
+      },
+      "healthy": {
+        "total": 226,
+        "corrupt": 0,
+        "md5_match": 1,
+        "dhash_0": 6,
+        "dhash_le6": 13,
+        "dhash_le10": 42,
+        "dhash_le12": 60,
+        "ahash_le6": 29,
+        "clean_strict_gt12": 108,
+        "clean_strict_gt10": 156,
+        "resolutions_sample": [
+          [
+            1080,
+            1080
+          ],
+          [
+            960,
+            1280
+          ],
+          [
+            1080,
+            1439
+          ],
+          [
+            453,
+            300
+          ],
+          [
+            450,
+            300
+          ]
+        ]
+      },
+      "leaf_mold": {
+        "total": 239,
+        "corrupt": 0,
+        "md5_match": 4,
+        "dhash_0": 10,
+        "dhash_le6": 13,
+        "dhash_le10": 25,
+        "dhash_le12": 52,
+        "ahash_le6": 25,
+        "clean_strict_gt12": 108,
+        "clean_strict_gt10": 168,
+        "resolutions_sample": [
+          [
+            2189,
+            1642
+          ],
+          [
+            592,
+            434
+          ],
+          [
+            1200,
+            1600
+          ],
+          [
+            2736,
+            3648
+          ],
+          [
+            500,
+            660
+          ]
+        ]
+      },
+      "mosaic_virus": {
+        "total": 189,
+        "corrupt": 0,
+        "md5_match": 0,
+        "dhash_0": 0,
+        "dhash_le6": 8,
+        "dhash_le10": 17,
+        "dhash_le12": 27,
+        "ahash_le6": 13,
+        "clean_strict_gt12": 115,
+        "clean_strict_gt10": 147,
+        "resolutions_sample": [
+          [
+            720,
+            1280
+          ],
+          [
+            889,
+            542
+          ],
+          [
+            600,
+            1066
+          ],
+          [
+            352,
+            288
+          ],
+          [
+            443,
+            150
+          ]
+        ]
+      },
+      "septoria_spot": {
+        "total": 220,
+        "corrupt": 0,
+        "md5_match": 8,
+        "dhash_0": 29,
+        "dhash_le6": 40,
+        "dhash_le10": 53,
+        "dhash_le12": 70,
+        "ahash_le6": 53,
+        "clean_strict_gt12": 82,
+        "clean_strict_gt10": 119,
+        "resolutions_sample": [
+          [
+            714,
+            500
+          ],
+          [
+            500,
+            310
+          ],
+          [
+            500,
+            666
+          ],
+          [
+            313,
+            336
+          ],
+          [
+            293,
+            240
+          ]
+        ]
+      },
+      "yellow_leaf_curl": {
+        "total": 171,
+        "corrupt": 0,
+        "md5_match": 2,
+        "dhash_0": 10,
+        "dhash_le6": 17,
+        "dhash_le10": 18,
+        "dhash_le12": 26,
+        "ahash_le6": 26,
+        "clean_strict_gt12": 92,
+        "clean_strict_gt10": 128,
+        "resolutions_sample": [
+          [
+            1067,
+            800
+          ],
+          [
+            690,
+            518
+          ],
+          [
+            660,
+            881
+          ],
+          [
+            720,
+            1280
+          ],
+          [
+            1080,
+            1337
+          ]
+        ]
+      }
+    }
+  },
+  "tomato_village": {},
+  "runtime_sec": 465.5
+}

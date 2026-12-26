@@ -1,0 +1,77 @@
+[{"stream_name":"stdout","time":19.528265022,"data":"torch 2.11.0+cu130 | timm 1.0.30 | GPUs: 2 ['Tesla T4', 'Tesla T4'] | global BS=48\n"}
+,{"stream_name":"stdout","time":29.431954283,"data":"Located roots in 10.2s:\n"}
+,{"stream_name":"stdout","time":29.432000639,"data":"  LAB (PlantVillage) : /kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only\n"}
+,{"stream_name":"stdout","time":29.432211078999998,"data":"  TEST (plan-doc)    : /kaggle/input/datasets/mohamedgwad/plan-doc/plantDoc\n"}
+,{"stream_name":"stdout","time":29.432237372,"data":"  FIELD (PlantWild)  : /kaggle/input/datasets/mariaboukhelf/plantwild/plantwild/images\n"}
+,{"stream_name":"stdout","time":91.546743673,"data":"Indexed 743 plan-doc test images for strict deduplication (72.3s)\n"}
+,{"stream_name":"stdout","time":103.366075293,"data":"  PlantWild [bacterial_spot    ]: kept=142, dropped={'dhash': 61, 'ahash': 71, 'md5': 5, 'phash': 1}\n"}
+,{"stream_name":"stdout","time":116.91377195,"data":"  PlantWild [early_blight      ]: kept=186, dropped={'ahash': 94, 'dhash': 58, 'md5': 8}\n"}
+,{"stream_name":"stdout","time":130.846018349,"data":"  PlantWild [late_blight       ]: kept=172, dropped={'ahash': 85, 'dhash': 34, 'phash': 2, 'md5': 2}\n"}
+,{"stream_name":"stdout","time":142.073184477,"data":"  PlantWild [healthy           ]: kept=108, dropped={'ahash': 58, 'dhash': 59, 'md5': 1}\n"}
+,{"stream_name":"stdout","time":150.814011464,"data":"  PlantWild [leaf_mold         ]: kept=107, dropped={'ahash': 79, 'dhash': 48, 'phash': 1, 'md5': 4}\n"}
+,{"stream_name":"stdout","time":157.387569055,"data":"  PlantWild [mosaic_virus      ]: kept=115, dropped={'ahash': 47, 'dhash': 27}\n"}
+,{"stream_name":"stdout","time":165.629529439,"data":"  PlantWild [septoria_spot     ]: kept= 82, dropped={'ahash': 68, 'dhash': 62, 'md5': 8}\n"}
+,{"stream_name":"stdout","time":172.421899839,"data":"  PlantWild [yellow_leaf_curl  ]: kept= 91, dropped={'ahash': 53, 'dhash': 24, 'phash': 1, 'md5': 2}\n"}
+,{"stream_name":"stdout","time":172.434585311,"data":"PlantWild clean split: train=852, val_field=151\n"}
+,{"stream_name":"stdout","time":172.436003925,"data":"Located Tomato-Village Variant-a base: /kaggle/input/datasets/mamtag/tomato-village/Variant-a(Multiclass Classification)\n"}
+,{"stream_name":"stdout","time":193.305164553,"data":"  Tomato-Village [train/Early_blight -\u003e early_blight]: kept=36/347\n"}
+,{"stream_name":"stdout","time":202.877069088,"data":"  Tomato-Village [train/Healthy -\u003e healthy]: kept=3/151\n"}
+,{"stream_name":"stdout","time":238.700458578,"data":"  Tomato-Village [train/Late_blight -\u003e late_blight]: kept=68/632\n"}
+,{"stream_name":"stdout","time":244.647562843,"data":"  Tomato-Village [val/Early_blight -\u003e early_blight]: kept=14/99\n"}
+,{"stream_name":"stdout","time":247.194339267,"data":"  Tomato-Village [val/Healthy -\u003e healthy]: kept=1/43\n"}
+,{"stream_name":"stdout","time":257.579324642,"data":"  Tomato-Village [val/Late_blight -\u003e late_blight]: kept=27/180\n"}
+,{"stream_name":"stdout","time":257.592533994,"data":"Total clean field train pool: 1001 (PlantWild=852 + TV_trainval=149)\n"}
+,{"stream_name":"stdout","time":257.59260573,"data":"Held-out Tomato-Village test: in-dist=164, OOD unseen diseases=297\n"}
+,{"stream_name":"stdout","time":258.140989272,"data":"Lab split: train=136,674, val_lab=3,600 | total setup 238.9s\n"}
+,{"stream_name":"stderr","time":259.381955526,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":266.340792806,"data":"Model: convnext_small.fb_in22k_ft_in1k_384 | img_size=384 | params=49,461,609 (49.46M)\n"}
+,{"stream_name":"stdout","time":783.706971513,"data":"Ep  1/10 | tr=61.74% | lab=94.81% | field=54.97% (L=1.3279) | ema_field=27.15% (L=1.9114) | 517s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":1217.092205838,"data":"Ep  2/10 | tr=89.00% | lab=95.22% | field=57.62% (L=1.4438) | ema_field=52.98% (L=1.3805) | 433s\n"}
+,{"stream_name":"stdout","time":1626.590599458,"data":"Ep  3/10 | tr=93.00% | lab=97.58% | field=66.23% (L=1.3710) | ema_field=62.91% (L=1.2461) | 409s * saved (EMA)\n"}
+,{"stream_name":"stdout","time":2028.600865951,"data":"Ep  4/10 | tr=95.16% | lab=97.75% | field=65.56% (L=1.4717) | ema_field=64.24% (L=1.2611) | 402s\n"}
+,{"stream_name":"stdout","time":2416.299941875,"data":"Ep  5/10 | tr=96.33% | lab=98.50% | field=62.25% (L=1.5644) | ema_field=64.24% (L=1.3091) | 388s\n"}
+,{"stream_name":"stdout","time":2803.124091478,"data":"Ep  6/10 | tr=97.16% | lab=98.75% | field=62.25% (L=1.5393) | ema_field=65.56% (L=1.3780) | 387s\n"}
+,{"stream_name":"stdout","time":3190.78967692,"data":"Ep  7/10 | tr=97.73% | lab=99.11% | field=65.56% (L=1.5527) | ema_field=66.89% (L=1.4303) | 388s\n"}
+,{"stream_name":"stdout","time":3581.385004346,"data":"Ep  8/10 | tr=98.06% | lab=99.19% | field=62.91% (L=1.5688) | ema_field=65.56% (L=1.4706) | 391s\n"}
+,{"stream_name":"stdout","time":3971.116916891,"data":"Ep  9/10 | tr=98.13% | lab=99.33% | field=66.89% (L=1.5482) | ema_field=66.23% (L=1.4982) | 390s\n"}
+,{"stream_name":"stdout","time":4361.177832365,"data":"Ep 10/10 | tr=98.35% | lab=99.31% | field=66.23% (L=1.5413) | ema_field=66.89% (L=1.5129) | 390s\n"}
+,{"stream_name":"stdout","time":4361.376659503,"data":"\n"}
+,{"stream_name":"stdout","time":4361.376700116,"data":"Saved best checkpoint (ep3_ema, comb_val=1.0458) to /kaggle/working/best_stage4a_convnext_s_384.pth\n"}
+,{"stream_name":"stdout","time":4361.376707176,"data":"\n"}
+,{"stream_name":"stdout","time":4361.37671139,"data":"================ STAGE 4a: HELD-OUT PLAN-DOC EVALUATION (n=743) ================\n"}
+,{"stream_name":"stdout","time":4436.93406673,"data":"[Stage4a_1view       ] Top1= 62.99% | Top2= 84.39% | W-F1=0.6252 | 8cls-MF1=0.6339 | BactR= 28.2% | YLCVR= 58.7% | MoldR= 67.0% | ECE=0.0623 | NLL=1.0210 | Err\u003e=0.8= 6.5%\n"}
+,{"stream_name":"stdout","time":4436.947101239,"data":"[Stage4a_TTA2_HFlip  ] Top1= 62.58% | Top2= 84.66% | W-F1=0.6213 | 8cls-MF1=0.6301 | BactR= 28.2% | YLCVR= 56.0% | MoldR= 67.0% | ECE=0.0397 | NLL=1.0221 | Err\u003e=0.8= 6.5%\n"}
+,{"stream_name":"stdout","time":4436.959786031,"data":"[Stage4a_TTA6_MS     ] Top1= 63.12% | Top2= 84.66% | W-F1=0.6262 | 8cls-MF1=0.6339 | BactR= 29.1% | YLCVR= 57.3% | MoldR= 67.0% | ECE=0.0657 | NLL=1.0219 | Err\u003e=0.8= 6.2%\n"}
+,{"stream_name":"stdout","time":4436.972729929,"data":"[Stage4a_TTA8_MSFull ] Top1= 64.33% | Top2= 83.98% | W-F1=0.6409 | 8cls-MF1=0.6479 | BactR= 33.6% | YLCVR= 61.3% | MoldR= 68.1% | ECE=0.0420 | NLL=1.0198 | Err\u003e=0.8= 6.4%\n"}
+,{"stream_name":"stdout","time":4436.985351607,"data":"[Stage4a_TTA12_5Crop ] Top1= 63.93% | Top2= 83.98% | W-F1=0.6355 | 8cls-MF1=0.6412 | BactR= 30.9% | YLCVR= 61.3% | MoldR= 68.1% | ECE=0.0396 | NLL=1.0248 | Err\u003e=0.8= 5.6%\n"}
+,{"stream_name":"stdout","time":4436.998957784,"data":"[Stage4a_TTA18_Logit ] Top1= 64.20% | Top2= 84.12% | W-F1=0.6386 | 8cls-MF1=0.6446 | BactR= 31.8% | YLCVR= 60.0% | MoldR= 68.1% | ECE=0.0419 | NLL=1.0218 | Err\u003e=0.8= 6.0%\n"}
+,{"stream_name":"stdout","time":4437.006196541,"data":"\n"}
+,{"stream_name":"stdout","time":4437.006213697,"data":"--- Stage 4a (ConvNeXt-Small 384px Multi-Domain + TTA6) Classification Report ---\n"}
+,{"stream_name":"stdout","time":4437.006219133,"data":"                  precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":4437.006224277,"data":"\n"}
+,{"stream_name":"stdout","time":4437.006228994,"data":"  bacterial_spot     0.4384    0.2909    0.3497       110\n"}
+,{"stream_name":"stdout","time":4437.006244487,"data":"    early_blight     0.4917    0.6705    0.5673        88\n"}
+,{"stream_name":"stdout","time":4437.006248199,"data":"         healthy     0.7037    0.9048    0.7917        63\n"}
+,{"stream_name":"stdout","time":4437.006253064,"data":"     late_blight     0.8605    0.6667    0.7513       111\n"}
+,{"stream_name":"stdout","time":4437.006259499,"data":"       leaf_mold     0.7176    0.6703    0.6932        91\n"}
+,{"stream_name":"stdout","time":4437.006261812,"data":"    mosaic_virus     0.4935    0.7037    0.5802        54\n"}
+,{"stream_name":"stdout","time":4437.006263997,"data":"   septoria_spot     0.6213    0.7047    0.6604       149\n"}
+,{"stream_name":"stdout","time":4437.006266185,"data":"    spider_mites     0.0000    0.0000    0.0000         2\n"}
+,{"stream_name":"stdout","time":4437.006268431,"data":"yellow_leaf_curl     0.8269    0.5733    0.6772        75\n"}
+,{"stream_name":"stdout","time":4437.006270738,"data":"\n"}
+,{"stream_name":"stdout","time":4437.006272823,"data":"        accuracy                         0.6312       743\n"}
+,{"stream_name":"stdout","time":4437.006275002,"data":"       macro avg     0.5726    0.5761    0.5634       743\n"}
+,{"stream_name":"stdout","time":4437.006277239,"data":"    weighted avg     0.6432    0.6312    0.6262       743\n"}
+,{"stream_name":"stdout","time":4437.006314449,"data":"\n"}
+,{"stream_name":"stdout","time":4442.537579972,"data":"\n"}
+,{"stream_name":"stdout","time":4442.537611177,"data":"[Tomato-Village Held-Out Field Test] n=164, Top-1=88.41%, per_cls={'early_blight': {'n': 50, 'recall': 0.94}, 'late_blight': {'n': 92, 'recall': 0.8478260869565217}, 'healthy': {'n': 22, 'recall': 0.9090909090909091}}\n"}
+,{"stream_name":"stdout","time":4450.544618047,"data":"[Tomato-Village OOD Unseen Diseases] n=297, MSP-AUROC=0.7152, Energy-AUROC=0.7291, OOD_mean_conf=0.679 vs ID=0.800\n"}
+,{"stream_name":"stdout","time":4450.581482304,"data":"\n"}
+,{"stream_name":"stdout","time":4450.58150595,"data":"Stage 4a finished completely in 73.9 min!\n"}
+,{"stream_name":"stderr","time":4458.855156158,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4458.855222332,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4459.072640764,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4459.072680574,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4459.835896433,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4460.910996744,"data":"[NbConvertApp] Writing 485725 bytes to __results__.html\n"}
+]

@@ -1,0 +1,54 @@
+[{"stream_name":"stdout","time":19.499206671,"data":"torch 2.11.0+cu130 | timm 1.0.30 | GPUs: 2 ['Tesla T4', 'Tesla T4'] | global BS=128\n"}
+,{"stream_name":"stdout","time":29.651780564,"data":"Located roots in 10.4s:\n"}
+,{"stream_name":"stdout","time":29.651818784,"data":"  TRAIN: /kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only\n"}
+,{"stream_name":"stdout","time":29.65182516,"data":"  TEST : /kaggle/input/datasets/mohamedgwad/plan-doc/plantDoc\n"}
+,{"stream_name":"stdout","time":30.272394366,"data":"Dataset split: train=136,674, val=9,000\n"}
+,{"stream_name":"stderr","time":31.89329405,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":37.107235962,"data":"Model: convnext_base.fb_in22k_ft_in1k | img_size=224 | params=87,575,689 (87.58M) | norm=((0.485, 0.456, 0.406), (0.229, 0.224, 0.225))\n"}
+,{"stream_name":"stdout","time":3087.487093068,"data":"Ep 1/8 | tr_loss=0.8127 acc=0.8688 | val_loss=0.5336 acc=0.9846 | ema_loss=1.2354 acc=0.7608 | 3050s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":3990.866777535,"data":"Ep 2/8 | tr_loss=0.5189 acc=0.9879 | val_loss=0.5106 acc=0.9923 | ema_loss=0.5420 acc=0.9888 | 903s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":4896.34127171,"data":"Ep 3/8 | tr_loss=0.5009 acc=0.9945 | val_loss=0.4968 acc=0.9969 | ema_loss=0.4991 acc=0.9962 | 905s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":5799.051692109,"data":"Ep 4/8 | tr_loss=0.4950 acc=0.9965 | val_loss=0.4961 acc=0.9964 | ema_loss=0.4940 acc=0.9973 | 903s * saved (EMA)\n"}
+,{"stream_name":"stdout","time":6704.024273958,"data":"Ep 5/8 | tr_loss=0.4908 acc=0.9980 | val_loss=0.4912 acc=0.9987 | ema_loss=0.4926 acc=0.9980 | 905s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":7607.909511359,"data":"Ep 6/8 | tr_loss=0.4887 acc=0.9988 | val_loss=0.4917 acc=0.9982 | ema_loss=0.4919 acc=0.9981 | 904s\n"}
+,{"stream_name":"stdout","time":8512.137718845,"data":"Ep 7/8 | tr_loss=0.4873 acc=0.9993 | val_loss=0.4917 acc=0.9984 | ema_loss=0.4915 acc=0.9982 | 904s\n"}
+,{"stream_name":"stdout","time":9416.556796759,"data":"Ep 8/8 | tr_loss=0.4868 acc=0.9994 | val_loss=0.4911 acc=0.9987 | ema_loss=0.4913 acc=0.9984 | 904s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":9416.891415955,"data":"\n"}
+,{"stream_name":"stdout","time":9416.891450578,"data":"Saved best checkpoint (ep8_raw, val_loss=0.4911) to /kaggle/working/best_stage6_convnext_b_224.pth\n"}
+,{"stream_name":"stdout","time":9416.89145481,"data":"\n"}
+,{"stream_name":"stdout","time":9416.891457775,"data":"================ STAGE 6: HELD-OUT PLAN-DOC EVALUATION (n=743) ================\n"}
+,{"stream_name":"stdout","time":9478.43260502,"data":"[Stage6_1view          ] Top1= 81.70% | Top2= 89.91% | W-F1=0.8117 | 8cls-MF1=0.8094 | BactR= 54.5% | YLCVR= 64.0% | MoldR= 79.1% | ECE=0.0731 | NLL=0.7399 | Err\u003e=0.8=66.9%\n"}
+,{"stream_name":"stdout","time":9478.44688772,"data":"[Stage6_TTA2_HFlip     ] Top1= 81.70% | Top2= 89.77% | W-F1=0.8119 | 8cls-MF1=0.8099 | BactR= 54.5% | YLCVR= 64.0% | MoldR= 79.1% | ECE=0.0685 | NLL=0.7330 | Err\u003e=0.8=65.4%\n"}
+,{"stream_name":"stdout","time":9478.460839193,"data":"[Stage6_TTA6_MS        ] Top1= 81.83% | Top2= 89.64% | W-F1=0.8128 | 8cls-MF1=0.8110 | BactR= 53.6% | YLCVR= 64.0% | MoldR= 80.2% | ECE=0.0666 | NLL=0.7229 | Err\u003e=0.8=63.0%\n"}
+,{"stream_name":"stdout","time":9478.475480388,"data":"[Stage6_TTA8_MSExG     ] Top1= 82.50% | Top2= 89.91% | W-F1=0.8207 | 8cls-MF1=0.8192 | BactR= 57.3% | YLCVR= 66.7% | MoldR= 80.2% | ECE=0.0617 | NLL=0.7092 | Err\u003e=0.8=66.2%\n"}
+,{"stream_name":"stdout","time":9478.490255594,"data":"[Stage6_TTA10_AllMS    ] Top1= 82.37% | Top2= 90.17% | W-F1=0.8200 | 8cls-MF1=0.8191 | BactR= 57.3% | YLCVR= 66.7% | MoldR= 80.2% | ECE=0.0620 | NLL=0.6977 | Err\u003e=0.8=62.6%\n"}
+,{"stream_name":"stdout","time":9478.505257782,"data":"[Stage6_TTA20_All      ] Top1= 82.37% | Top2= 89.64% | W-F1=0.8192 | 8cls-MF1=0.8177 | BactR= 57.3% | YLCVR= 65.3% | MoldR= 79.1% | ECE=0.0657 | NLL=0.6968 | Err\u003e=0.8=58.8%\n"}
+,{"stream_name":"stdout","time":9478.514262393,"data":"\n"}
+,{"stream_name":"stdout","time":9478.514291004,"data":"--- Stage 6 (ConvNeXt-Base 224px + TTA8_MSExG) Classification Report ---\n"}
+,{"stream_name":"stdout","time":9478.51429702,"data":"                  precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":9478.514301938,"data":"\n"}
+,{"stream_name":"stdout","time":9478.514306544,"data":"  bacterial_spot     0.7241    0.5727    0.6396       110\n"}
+,{"stream_name":"stdout","time":9478.514311245,"data":"    early_blight     0.8370    0.8750    0.8556        88\n"}
+,{"stream_name":"stdout","time":9478.514315232,"data":"         healthy     0.8676    0.9365    0.9008        63\n"}
+,{"stream_name":"stdout","time":9478.514319396,"data":"     late_blight     0.8295    0.9640    0.8917       111\n"}
+,{"stream_name":"stdout","time":9478.514324403,"data":"       leaf_mold     0.9241    0.8022    0.8588        91\n"}
+,{"stream_name":"stdout","time":9478.514329087,"data":"    mosaic_virus     0.6716    0.8333    0.7438        54\n"}
+,{"stream_name":"stdout","time":9478.514333466,"data":"   septoria_spot     0.8373    0.9329    0.8825       149\n"}
+,{"stream_name":"stdout","time":9478.514338715,"data":"    spider_mites     0.0000    0.0000    0.0000         2\n"}
+,{"stream_name":"stdout","time":9478.514343415,"data":"yellow_leaf_curl     0.9434    0.6667    0.7812        75\n"}
+,{"stream_name":"stdout","time":9478.514347754,"data":"\n"}
+,{"stream_name":"stdout","time":9478.514378895,"data":"        accuracy                         0.8250       743\n"}
+,{"stream_name":"stdout","time":9478.514383271,"data":"       macro avg     0.7372    0.7315    0.7282       743\n"}
+,{"stream_name":"stdout","time":9478.514387814,"data":"    weighted avg     0.8290    0.8250    0.8207       743\n"}
+,{"stream_name":"stdout","time":9478.51439235,"data":"\n"}
+,{"stream_name":"stdout","time":9494.184810106,"data":"\n"}
+,{"stream_name":"stdout","time":9494.18484356,"data":"[ConvNeXt-Base-224 Tomato-Village + OOD] {'in_dist_n': 164, 'in_dist_top1': 1.0, 'ood_n': 297, 'ood_msp_auroc': 0.6916933563275026, 'ood_energy_auroc': 0.5764350825326435}\n"}
+,{"stream_name":"stdout","time":9494.217360423,"data":"\n"}
+,{"stream_name":"stdout","time":9494.217403621,"data":"Stage 6 finished completely in 157.9 min!\n"}
+,{"stream_name":"stderr","time":9503.158021054,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9503.158057378,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":9503.371547215,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":9503.37157436,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":9504.169468252,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":9505.245344478,"data":"[NbConvertApp] Writing 429559 bytes to __results__.html\n"}
+]

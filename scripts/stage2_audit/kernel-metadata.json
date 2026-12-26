@@ -1,0 +1,18 @@
+{
+  "id": "ziadelkenawy/train-dataset-tail-structure-audit",
+  "title": "Train Dataset Tail Structure Audit",
+  "code_file": "audit_train_tail.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "mohamedgwad/plan-doc"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

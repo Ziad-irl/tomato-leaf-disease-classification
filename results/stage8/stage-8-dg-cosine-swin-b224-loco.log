@@ -1,0 +1,72 @@
+[{"stream_name":"stdout","time":23.989830099,"data":"torch 2.11.0+cu130 | timm 1.0.30 | GPUs: 2 ['Tesla T4', 'Tesla T4'] | global BS=128\n"}
+,{"stream_name":"stdout","time":34.13626635,"data":"Located roots in 10.4s:\n"}
+,{"stream_name":"stdout","time":34.136296872,"data":"  LAB=/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only\n"}
+,{"stream_name":"stdout","time":34.136302174,"data":"  PLANDOC=/kaggle/input/datasets/mohamedgwad/plan-doc/plantDoc\n"}
+,{"stream_name":"stdout","time":34.136306421,"data":"  GHANA=/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection\n"}
+,{"stream_name":"stdout","time":34.136310644,"data":"  SYLHET=/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision\n"}
+,{"stream_name":"stdout","time":34.136314614,"data":"  FIELDPLANT(UNSEEN)=/kaggle/input/datasets/manhhoangvan/fieldplant\n"}
+,{"stream_name":"stdout","time":34.136338817,"data":"  PLANTWILD(UNSEEN)=/kaggle/input/datasets/mariaboukhelf/plantwild/plantwild/images\n"}
+,{"stream_name":"stdout","time":68.573262946,"data":"Indexed 743 plan-doc test images for strict zero-leakage guard\n"}
+,{"stream_name":"stdout","time":352.669084271,"data":"CCMT Ghana clean: train=3572, heldout_val=893, OOD=773, dropped_vs_plandoc=567\n"}
+,{"stream_name":"stdout","time":435.1715301,"data":"Sylhet Bangladesh: train=920, heldout_full=87, heldout_crop=128, OOD=91\n"}
+,{"stream_name":"stdout","time":892.510672956,"data":"UNSEEN TEST DOMAINS: FieldPlant_CM(crop=817, full=322), PlantWild(n=1768), plan-doc(n=743) | setup 868.8s\n"}
+,{"stream_name":"stderr","time":894.237190494,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":899.702491246,"data":"Model: DGCosineSwinClassifier (swin_base_patch4_window7_224.ms_in22k_ft_in1k) | params=86,754,489 (86.75M)\n"}
+,{"stream_name":"stdout","time":1277.729795465,"data":"Ep  1/10 | tr=67.06% | RAW(lab= 94.7 gha= 85.1 syl= 87.0 L=0.9316) | EMA(lab= 41.2 gha= 58.8 syl= 12.1 L=1.9419) | s=16.5 | 377s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":1629.596465069,"data":"Ep  2/10 | tr=92.79% | RAW(lab= 97.2 gha= 87.2 syl= 94.4 L=0.8275) | EMA(lab= 81.1 gha= 80.7 syl= 59.1 L=1.3658) | s=16.3 | 352s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":1979.757199518,"data":"Ep  3/10 | tr=95.27% | RAW(lab= 98.4 gha= 88.8 syl= 95.3 L=0.7742) | EMA(lab= 94.1 gha= 84.5 syl= 89.8 L=0.9732) | s=16.0 | 350s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":2330.189430244,"data":"Ep  4/10 | tr=96.35% | RAW(lab= 98.7 gha= 88.8 syl= 94.0 L=0.7817) | EMA(lab= 97.0 gha= 86.8 syl= 94.9 L=0.8051) | s=15.8 | 350s\n"}
+,{"stream_name":"stdout","time":2680.991704731,"data":"Ep  5/10 | tr=97.27% | RAW(lab= 99.2 gha= 90.7 syl= 96.7 L=0.7566) | EMA(lab= 98.3 gha= 89.8 syl= 95.8 L=0.7557) | s=15.7 | 351s * saved (EMA)\n"}
+,{"stream_name":"stdout","time":3032.751436153,"data":"Ep  6/10 | tr=97.78% | RAW(lab= 99.3 gha= 90.7 syl= 96.3 L=0.7404) | EMA(lab= 98.9 gha= 91.3 syl= 95.3 L=0.7411) | s=15.6 | 352s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":3384.757858418,"data":"Ep  7/10 | tr=98.04% | RAW(lab= 99.4 gha= 92.1 syl= 97.7 L=0.7327) | EMA(lab= 99.2 gha= 91.8 syl= 95.3 L=0.7358) | s=15.6 | 352s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":3737.009647405,"data":"Ep  8/10 | tr=98.31% | RAW(lab= 99.4 gha= 90.3 syl= 97.2 L=0.7307) | EMA(lab= 99.4 gha= 91.5 syl= 95.8 L=0.7320) | s=15.6 | 352s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":4087.542117772,"data":"Ep  9/10 | tr=98.52% | RAW(lab= 99.5 gha= 91.6 syl= 96.7 L=0.7286) | EMA(lab= 99.4 gha= 91.5 syl= 95.8 L=0.7296) | s=15.6 | 351s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":4437.717425262,"data":"Ep 10/10 | tr=98.49% | RAW(lab= 99.5 gha= 91.3 syl= 97.2 L=0.7266) | EMA(lab= 99.4 gha= 91.6 syl= 96.7 L=0.7278) | s=15.6 | 350s * saved (RAW)\n"}
+,{"stream_name":"stdout","time":4438.03510209,"data":"\n"}
+,{"stream_name":"stdout","time":4438.035127725,"data":"Saved best DG checkpoint (ep10_raw, comb_val=0.7266) to /kaggle/working/best_stage8_dg_swin_b_224.pth\n"}
+,{"stream_name":"stdout","time":4464.235593734,"data":"\n"}
+,{"stream_name":"stdout","time":4464.238662777,"data":"================ STAGE 8: LEAVE-ONE-CONTINENT-OUT EVALUATION ================\n"}
+,{"stream_name":"stdout","time":4501.457586007,"data":"  [UNSEEN_FieldPlant_Crop] ExactTop1= 56.90% | Top2= 69.25% | MF1=0.4273 | ECE=0.1419 | Sel80=65.45% | All+Blight=69.52%\n"}
+,{"stream_name":"stdout","time":4502.307694184,"data":"    -\u003e OOD (UNSEEN_FieldPlant_Crop): MSP=0.8654 | Energy=0.9131 | CosineProto=0.8923 | Mahalanobis=0.7111\n"}
+,{"stream_name":"stdout","time":4521.34548497,"data":"  [UNSEEN_FieldPlant_Full] ExactTop1= 29.67% | Top2= 43.96% | MF1=0.3943 | ECE=0.3132 | Sel80=31.51% | All+Blight=65.53%\n"}
+,{"stream_name":"stdout","time":4539.59316148,"data":"  [UNSEEN_PlantWild_Global] ExactTop1= 53.56% | Top2= 74.66% | MF1=0.5373 | ECE=0.2064 | Sel80=57.85%\n"}
+,{"stream_name":"stdout","time":4547.812957952,"data":"  [SEEN_CCMT_Ghana_Val20 ] ExactTop1= 91.34% | Top2= 94.22% | MF1=0.9375 | ECE=0.0655 | Sel80=98.86% | All+Blight=90.26%\n"}
+,{"stream_name":"stdout","time":4566.039610355,"data":"    -\u003e OOD (SEEN_CCMT_Ghana_Val20): MSP=0.6971 | Energy=0.7160 | CosineProto=0.7147 | Mahalanobis=0.6358\n"}
+,{"stream_name":"stdout","time":4567.697207908,"data":"  [SEEN_Sylhet_BD_Full20 ] ExactTop1= 98.85% | Top2=100.00% | MF1=0.9967 | ECE=0.0666 | Sel80=100.00%\n"}
+,{"stream_name":"stdout","time":4569.843343485,"data":"  [SEEN_Sylhet_BD_Crop20 ] ExactTop1= 97.66% | Top2= 99.22% | MF1=0.8899 | ECE=0.0409 | Sel80=100.00%\n"}
+,{"stream_name":"stdout","time":4572.178295586,"data":"    -\u003e OOD (SEEN_Sylhet_BD_Crop20): MSP=0.8182 | Energy=0.8013 | CosineProto=0.7983 | Mahalanobis=0.8191\n"}
+,{"stream_name":"stdout","time":4572.17839643,"data":"\n"}
+,{"stream_name":"stdout","time":4572.17852809,"data":"================ STAGE 8: UNSEEN PLAN-DOC EVALUATION (n=743) ================\n"}
+,{"stream_name":"stdout","time":4631.481271123,"data":"  [Stage8_1view          ] ExactTop1= 67.97% | Top2= 83.58% | MF1=0.5862 | ECE=0.1229 | Sel80=76.26%\n"}
+,{"stream_name":"stdout","time":4631.487743225,"data":"  [Stage8_TTA2_HFlip     ] ExactTop1= 68.10% | Top2= 83.85% | MF1=0.5841 | ECE=0.1216 | Sel80=76.60%\n"}
+,{"stream_name":"stdout","time":4631.493777562,"data":"  [Stage8_TTA6_MS        ] ExactTop1= 69.31% | Top2= 84.93% | MF1=0.5986 | ECE=0.1068 | Sel80=76.77%\n"}
+,{"stream_name":"stdout","time":4631.499903933,"data":"  [Stage8_TTA8_MSExG     ] ExactTop1= 69.45% | Top2= 84.25% | MF1=0.5995 | ECE=0.1061 | Sel80=77.61%\n"}
+,{"stream_name":"stdout","time":4631.506277567,"data":"  [Stage8_TTA10_AllMS    ] ExactTop1= 69.58% | Top2= 85.06% | MF1=0.6006 | ECE=0.1050 | Sel80=78.28%\n"}
+,{"stream_name":"stdout","time":4631.512580235,"data":"  [Stage8_TTA20_All      ] ExactTop1= 68.91% | Top2= 84.39% | MF1=0.5923 | ECE=0.0999 | Sel80=77.44%\n"}
+,{"stream_name":"stdout","time":4631.519884937,"data":"\n"}
+,{"stream_name":"stdout","time":4631.519901406,"data":"--- Stage 8 (DG-Swin-Base-224 + TTA8_MSExG) plan-doc Report ---\n"}
+,{"stream_name":"stdout","time":4631.519906798,"data":"                  precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":4631.519911413,"data":"\n"}
+,{"stream_name":"stdout","time":4631.51991556,"data":"  bacterial_spot     0.5946    0.2000    0.2993       110\n"}
+,{"stream_name":"stdout","time":4631.519919858,"data":"    early_blight     0.6154    0.8182    0.7024        88\n"}
+,{"stream_name":"stdout","time":4631.519954329,"data":"         healthy     0.8667    0.8254    0.8455        63\n"}
+,{"stream_name":"stdout","time":4631.519957853,"data":"     late_blight     0.7953    0.9099    0.8487       111\n"}
+,{"stream_name":"stdout","time":4631.519989111,"data":"       leaf_mold     0.9661    0.6264    0.7600        91\n"}
+,{"stream_name":"stdout","time":4631.519993478,"data":"    mosaic_virus     0.4634    0.7037    0.5588        54\n"}
+,{"stream_name":"stdout","time":4631.519997492,"data":"   septoria_spot     0.6429    0.9060    0.7521       149\n"}
+,{"stream_name":"stdout","time":4631.520001365,"data":"    spider_mites     0.0000    0.0000    0.0000         2\n"}
+,{"stream_name":"stdout","time":4631.520005083,"data":"yellow_leaf_curl     0.7959    0.5200    0.6290        75\n"}
+,{"stream_name":"stdout","time":4631.520009326,"data":"\n"}
+,{"stream_name":"stdout","time":4631.520012789,"data":"        accuracy                         0.6945       743\n"}
+,{"stream_name":"stdout","time":4631.520016197,"data":"       macro avg     0.6378    0.6122    0.5996       743\n"}
+,{"stream_name":"stdout","time":4631.520019695,"data":"    weighted avg     0.7145    0.6945    0.6740       743\n"}
+,{"stream_name":"stdout","time":4631.520023712,"data":"\n"}
+,{"stream_name":"stdout","time":4632.074075319,"data":"\n"}
+,{"stream_name":"stdout","time":4632.074101468,"data":"Stage 8 finished completely in 76.8 min!\n"}
+,{"stream_name":"stderr","time":4641.614466809,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4641.614490821,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4641.884485281,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4641.884510731,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4642.729004281,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4644.00649894,"data":"[NbConvertApp] Writing 555647 bytes to __results__.html\n"}
+]

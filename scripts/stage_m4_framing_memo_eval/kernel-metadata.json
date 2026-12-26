@@ -1,0 +1,31 @@
+{
+  "id": "ziadelkenawy/stage-m4-framing-memo-3-paradigm-egypt-eval",
+  "title": "Stage M4 Framing MEMO 3-Paradigm Egypt Eval",
+  "code_file": "eval_stage_m4.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "mohamedgwad/plan-doc",
+    "nirmalsankalana/crop-pest-and-disease-detection",
+    "farukalam/tomato-leaf-diseases-detection-computer-vision",
+    "manhhoangvan/fieldplant",
+    "mariaboukhelf/plantwild",
+    "jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code",
+    "romiyalgeorge/slif-tomato-dataset",
+    "nirmalsankalana/taiwan-tomato-leaves-dataset",
+    "ziadelkenawy/egypt-physical-farm-stress-test"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "ziadelkenawy/stage-d2-d3-data-integrity-audit",
+    "ziadelkenawy/stage-m1-deconfounded-dg-swin-b224",
+    "ziadelkenawy/stage-m2-mixstyle-supcon-swad-swin",
+    "ziadelkenawy/stage-m3-dg-cosine-dinov2-b14",
+    "ziadelkenawy/stage-m3b-dg-cosine-bioclip"
+  ]
+}

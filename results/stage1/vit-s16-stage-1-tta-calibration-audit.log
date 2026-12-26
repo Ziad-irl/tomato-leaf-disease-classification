@@ -1,0 +1,187 @@
+[{"stream_name":"stdout","time":23.969762596,"data":"torch: 2.11.0+cu130 | timm: 1.0.30 | device: cuda\n"}
+,{"stream_name":"stdout","time":35.611668921,"data":"Loaded 743 plan-doc test images across 9 classes.\n"}
+,{"stream_name":"stdout","time":120.168709762,"data":"Computed 18-view logits for 743 images in 83.8s.\n"}
+,{"stream_name":"stdout","time":120.17329835,"data":"\n"}
+,{"stream_name":"stdout","time":120.173322057,"data":"================ STAGE 1: TTA COMPARISON ON PLAN-DOC (n=743) ================\n"}
+,{"stream_name":"stdout","time":120.206879571,"data":"[Baseline_1view          ] Top1=80.48% | Top2=88.69% | wF1=0.8002 | mF1(8)=0.8027 | bact_rec= 56.4% | ylcv_rec= 66.7% | ECE=0.0632\n"}
+,{"stream_name":"stdout","time":120.220996599,"data":"[TTA2_HFlip              ] Top1=80.89% | Top2=88.96% | wF1=0.8033 | mF1(8)=0.8057 | bact_rec= 54.5% | ylcv_rec= 66.7% | ECE=0.0592\n"}
+,{"stream_name":"stdout","time":120.234798456,"data":"[TTA6_MultiScale         ] Top1=82.23% | Top2=89.37% | wF1=0.8166 | mF1(8)=0.8175 | bact_rec= 56.4% | ylcv_rec= 68.0% | ECE=0.0484\n"}
+,{"stream_name":"stdout","time":120.248528338,"data":"[TTA8_MS_FullSquash      ] Top1=81.43% | Top2=89.37% | wF1=0.8090 | mF1(8)=0.8105 | bact_rec= 56.4% | ylcv_rec= 68.0% | ECE=0.0461\n"}
+,{"stream_name":"stdout","time":120.262185506,"data":"[TTA10_FiveCrop_HFlip    ] Top1=82.10% | Top2=89.10% | wF1=0.8152 | mF1(8)=0.8127 | bact_rec= 56.4% | ylcv_rec= 65.3% | ECE=0.0496\n"}
+,{"stream_name":"stdout","time":120.275675712,"data":"[TTA12_FiveCrop_Full     ] Top1=82.10% | Top2=89.50% | wF1=0.8157 | mF1(8)=0.8128 | bact_rec= 57.3% | ylcv_rec= 65.3% | ECE=0.0369\n"}
+,{"stream_name":"stdout","time":120.288450798,"data":"[TTA18_AllViews_Logit    ] Top1=81.83% | Top2=89.50% | wF1=0.8123 | mF1(8)=0.8108 | bact_rec= 56.4% | ylcv_rec= 64.0% | ECE=0.0310\n"}
+,{"stream_name":"stdout","time":120.30272762,"data":"[TTA18_AllViews_Prob     ] Top1=81.83% | Top2=89.64% | wF1=0.8124 | mF1(8)=0.8111 | bact_rec= 56.4% | ylcv_rec= 64.0% | ECE=0.0300\n"}
+,{"stream_name":"stdout","time":120.30275379,"data":"\n"}
+,{"stream_name":"stdout","time":120.302761053,"data":"Best Stage 1 TTA strategy: TTA6_MultiScale (Top-1=82.23%, wF1=0.8166)\n"}
+,{"stream_name":"stdout","time":120.302767771,"data":"\n"}
+,{"stream_name":"stdout","time":120.302774084,"data":"================ STAGE 1: 5-FOLD OOF CALIBRATION \u0026 CONFORMAL AUDIT ================\n"}
+,{"stream_name":"stdout","time":120.348402846,"data":"Baseline OOF Calibration: {\n"}
+,{"stream_name":"stdout","time":120.348427855,"data":"  \"oof_mean_temperature\": 1.1157992902954212,\n"}
+,{"stream_name":"stdout","time":120.348434253,"data":"  \"oof_std_temperature\": 0.011782311733461686,\n"}
+,{"stream_name":"stdout","time":120.348439785,"data":"  \"ece_raw\": 0.06323660105908058,\n"}
+,{"stream_name":"stdout","time":120.348444667,"data":"  \"ece_calibrated_oof\": 0.03725328692517083,\n"}
+,{"stream_name":"stdout","time":120.348449622,"data":"  \"nll_raw\": 0.7776621580123901,\n"}
+,{"stream_name":"stdout","time":120.34845466,"data":"  \"nll_calibrated_oof\": 0.7682712123596778,\n"}
+,{"stream_name":"stdout","time":120.348460113,"data":"  \"raw_err_conf_ge_80_pct\": 0.6137931034482759,\n"}
+,{"stream_name":"stdout","time":120.348465573,"data":"  \"cal_err_conf_ge_80_pct\": 0.503448275862069,\n"}
+,{"stream_name":"stdout","time":120.348471041,"data":"  \"conformal_90\": {\n"}
+,{"stream_name":"stdout","time":120.348476135,"data":"    \"target_coverage\": 0.9,\n"}
+,{"stream_name":"stdout","time":120.348481373,"data":"    \"empirical_coverage\": 0.9030955585464334,\n"}
+,{"stream_name":"stdout","time":120.348486502,"data":"    \"avg_set_size\": 1.6258411843876177,\n"}
+,{"stream_name":"stdout","time":120.348491823,"data":"    \"singleton_rate\": 0.6998654104979811\n"}
+,{"stream_name":"stdout","time":120.348514712,"data":"  },\n"}
+,{"stream_name":"stdout","time":120.348519231,"data":"  \"conformal_95\": {\n"}
+,{"stream_name":"stdout","time":120.348523331,"data":"    \"target_coverage\": 0.95,\n"}
+,{"stream_name":"stdout","time":120.34852757,"data":"    \"empirical_coverage\": 0.9515477792732167,\n"}
+,{"stream_name":"stdout","time":120.348531931,"data":"    \"avg_set_size\": 4.283983849259758,\n"}
+,{"stream_name":"stdout","time":120.348536103,"data":"    \"singleton_rate\": 0.09959623149394348\n"}
+,{"stream_name":"stdout","time":120.348540245,"data":"  },\n"}
+,{"stream_name":"stdout","time":120.348544156,"data":"  \"selective_by_confidence\": {\n"}
+,{"stream_name":"stdout","time":120.34854837,"data":"    \"cov_100\": {\n"}
+,{"stream_name":"stdout","time":120.34855242,"data":"      \"n_kept\": 743,\n"}
+,{"stream_name":"stdout","time":120.348556805,"data":"      \"accuracy\": 0.8048452220726783,\n"}
+,{"stream_name":"stdout","time":120.348561408,"data":"      \"min_conf_threshold\": 0.2407645881175995\n"}
+,{"stream_name":"stdout","time":120.348565706,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348570093,"data":"    \"cov_90\": {\n"}
+,{"stream_name":"stdout","time":120.348574981,"data":"      \"n_kept\": 669,\n"}
+,{"stream_name":"stdout","time":120.348579202,"data":"      \"accuracy\": 0.8535127055306427,\n"}
+,{"stream_name":"stdout","time":120.348583534,"data":"      \"min_conf_threshold\": 0.6693293452262878\n"}
+,{"stream_name":"stdout","time":120.348587301,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348591225,"data":"    \"cov_85\": {\n"}
+,{"stream_name":"stdout","time":120.348595494,"data":"      \"n_kept\": 632,\n"}
+,{"stream_name":"stdout","time":120.3485993,"data":"      \"accuracy\": 0.8686708860759493,\n"}
+,{"stream_name":"stdout","time":120.348603374,"data":"      \"min_conf_threshold\": 0.7670667767524719\n"}
+,{"stream_name":"stdout","time":120.348636339,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348644294,"data":"    \"cov_80\": {\n"}
+,{"stream_name":"stdout","time":120.348648554,"data":"      \"n_kept\": 594,\n"}
+,{"stream_name":"stdout","time":120.348652978,"data":"      \"accuracy\": 0.8821548821548821,\n"}
+,{"stream_name":"stdout","time":120.348657248,"data":"      \"min_conf_threshold\": 0.808106541633606\n"}
+,{"stream_name":"stdout","time":120.348661562,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348665656,"data":"    \"cov_70\": {\n"}
+,{"stream_name":"stdout","time":120.348670339,"data":"      \"n_kept\": 520,\n"}
+,{"stream_name":"stdout","time":120.348674556,"data":"      \"accuracy\": 0.9115384615384615,\n"}
+,{"stream_name":"stdout","time":120.348679176,"data":"      \"min_conf_threshold\": 0.848799467086792\n"}
+,{"stream_name":"stdout","time":120.348683596,"data":"    }\n"}
+,{"stream_name":"stdout","time":120.348687664,"data":"  },\n"}
+,{"stream_name":"stdout","time":120.348691387,"data":"  \"selective_by_margin\": {\n"}
+,{"stream_name":"stdout","time":120.348695281,"data":"    \"cov_100\": {\n"}
+,{"stream_name":"stdout","time":120.348698945,"data":"      \"n_kept\": 743,\n"}
+,{"stream_name":"stdout","time":120.348702719,"data":"      \"accuracy\": 0.8048452220726783,\n"}
+,{"stream_name":"stdout","time":120.348707685,"data":"      \"min_margin_threshold\": 0.0007514357566833496\n"}
+,{"stream_name":"stdout","time":120.34871206,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348716306,"data":"    \"cov_90\": {\n"}
+,{"stream_name":"stdout","time":120.348720278,"data":"      \"n_kept\": 669,\n"}
+,{"stream_name":"stdout","time":120.348731931,"data":"      \"accuracy\": 0.852017937219731,\n"}
+,{"stream_name":"stdout","time":120.348736196,"data":"      \"min_margin_threshold\": 0.5299122333526611\n"}
+,{"stream_name":"stdout","time":120.348740171,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348744028,"data":"    \"cov_85\": {\n"}
+,{"stream_name":"stdout","time":120.348748514,"data":"      \"n_kept\": 632,\n"}
+,{"stream_name":"stdout","time":120.348753059,"data":"      \"accuracy\": 0.8686708860759493,\n"}
+,{"stream_name":"stdout","time":120.348757567,"data":"      \"min_margin_threshold\": 0.6844224706292152\n"}
+,{"stream_name":"stdout","time":120.348762285,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348766645,"data":"    \"cov_80\": {\n"}
+,{"stream_name":"stdout","time":120.348771041,"data":"      \"n_kept\": 594,\n"}
+,{"stream_name":"stdout","time":120.348774872,"data":"      \"accuracy\": 0.8838383838383839,\n"}
+,{"stream_name":"stdout","time":120.348778821,"data":"      \"min_margin_threshold\": 0.7461298741400242\n"}
+,{"stream_name":"stdout","time":120.348783301,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348787712,"data":"    \"cov_70\": {\n"}
+,{"stream_name":"stdout","time":120.348791611,"data":"      \"n_kept\": 520,\n"}
+,{"stream_name":"stdout","time":120.348795914,"data":"      \"accuracy\": 0.9115384615384615,\n"}
+,{"stream_name":"stdout","time":120.34880289,"data":"      \"min_margin_threshold\": 0.8171292897313833\n"}
+,{"stream_name":"stdout","time":120.348808178,"data":"    }\n"}
+,{"stream_name":"stdout","time":120.348812525,"data":"  }\n"}
+,{"stream_name":"stdout","time":120.348816862,"data":"}\n"}
+,{"stream_name":"stdout","time":120.348820629,"data":"TTA6_MultiScale OOF Calibration: {\n"}
+,{"stream_name":"stdout","time":120.348825538,"data":"  \"oof_mean_temperature\": 1.0767401051339025,\n"}
+,{"stream_name":"stdout","time":120.348829622,"data":"  \"oof_std_temperature\": 0.010651542075160761,\n"}
+,{"stream_name":"stdout","time":120.348833611,"data":"  \"ece_raw\": 0.048444932715247815,\n"}
+,{"stream_name":"stdout","time":120.34883786,"data":"  \"ece_calibrated_oof\": 0.05903605043807869,\n"}
+,{"stream_name":"stdout","time":120.348842182,"data":"  \"nll_raw\": 0.7426379323005676,\n"}
+,{"stream_name":"stdout","time":120.348846514,"data":"  \"nll_calibrated_oof\": 0.7388630579264073,\n"}
+,{"stream_name":"stdout","time":120.348850985,"data":"  \"raw_err_conf_ge_80_pct\": 0.5757575757575758,\n"}
+,{"stream_name":"stdout","time":120.348855398,"data":"  \"cal_err_conf_ge_80_pct\": 0.5378787878787878,\n"}
+,{"stream_name":"stdout","time":120.348859519,"data":"  \"conformal_90\": {\n"}
+,{"stream_name":"stdout","time":120.348864122,"data":"    \"target_coverage\": 0.9,\n"}
+,{"stream_name":"stdout","time":120.348879878,"data":"    \"empirical_coverage\": 0.9057873485868102,\n"}
+,{"stream_name":"stdout","time":120.348883626,"data":"    \"avg_set_size\": 1.6379542395693136,\n"}
+,{"stream_name":"stdout","time":120.348887663,"data":"    \"singleton_rate\": 0.6958277254374159\n"}
+,{"stream_name":"stdout","time":120.348891716,"data":"  },\n"}
+,{"stream_name":"stdout","time":120.348895543,"data":"  \"conformal_95\": {\n"}
+,{"stream_name":"stdout","time":120.348899588,"data":"    \"target_coverage\": 0.95,\n"}
+,{"stream_name":"stdout","time":120.34890319,"data":"    \"empirical_coverage\": 0.9542395693135935,\n"}
+,{"stream_name":"stdout","time":120.348906785,"data":"    \"avg_set_size\": 4.4481830417227455,\n"}
+,{"stream_name":"stdout","time":120.348910393,"data":"    \"singleton_rate\": 0.11574697173620457\n"}
+,{"stream_name":"stdout","time":120.348925352,"data":"  },\n"}
+,{"stream_name":"stdout","time":120.348928135,"data":"  \"selective_by_confidence\": {\n"}
+,{"stream_name":"stdout","time":120.34893057,"data":"    \"cov_100\": {\n"}
+,{"stream_name":"stdout","time":120.348932917,"data":"      \"n_kept\": 743,\n"}
+,{"stream_name":"stdout","time":120.348935337,"data":"      \"accuracy\": 0.8223418573351279,\n"}
+,{"stream_name":"stdout","time":120.348937707,"data":"      \"min_conf_threshold\": 0.25566205382347107\n"}
+,{"stream_name":"stdout","time":120.348969149,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.348973298,"data":"    \"cov_90\": {\n"}
+,{"stream_name":"stdout","time":120.348981942,"data":"      \"n_kept\": 669,\n"}
+,{"stream_name":"stdout","time":120.348985219,"data":"      \"accuracy\": 0.8565022421524664,\n"}
+,{"stream_name":"stdout","time":120.348988466,"data":"      \"min_conf_threshold\": 0.6339209675788879\n"}
+,{"stream_name":"stdout","time":120.348991501,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.34899496,"data":"    \"cov_85\": {\n"}
+,{"stream_name":"stdout","time":120.348998504,"data":"      \"n_kept\": 632,\n"}
+,{"stream_name":"stdout","time":120.349002608,"data":"      \"accuracy\": 0.8781645569620253,\n"}
+,{"stream_name":"stdout","time":120.349006592,"data":"      \"min_conf_threshold\": 0.7457771897315979\n"}
+,{"stream_name":"stdout","time":120.349010236,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.349013527,"data":"    \"cov_80\": {\n"}
+,{"stream_name":"stdout","time":120.349016927,"data":"      \"n_kept\": 594,\n"}
+,{"stream_name":"stdout","time":120.34902054,"data":"      \"accuracy\": 0.8888888888888888,\n"}
+,{"stream_name":"stdout","time":120.349025911,"data":"      \"min_conf_threshold\": 0.8122718334197998\n"}
+,{"stream_name":"stdout","time":120.349029552,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.349034777,"data":"    \"cov_70\": {\n"}
+,{"stream_name":"stdout","time":120.349038163,"data":"      \"n_kept\": 520,\n"}
+,{"stream_name":"stdout","time":120.349042295,"data":"      \"accuracy\": 0.9096153846153846,\n"}
+,{"stream_name":"stdout","time":120.349046384,"data":"      \"min_conf_threshold\": 0.8566717505455017\n"}
+,{"stream_name":"stdout","time":120.349049653,"data":"    }\n"}
+,{"stream_name":"stdout","time":120.349053145,"data":"  },\n"}
+,{"stream_name":"stdout","time":120.349057106,"data":"  \"selective_by_margin\": {\n"}
+,{"stream_name":"stdout","time":120.349060675,"data":"    \"cov_100\": {\n"}
+,{"stream_name":"stdout","time":120.349064113,"data":"      \"n_kept\": 743,\n"}
+,{"stream_name":"stdout","time":120.349067558,"data":"      \"accuracy\": 0.8223418573351279,\n"}
+,{"stream_name":"stdout","time":120.349071515,"data":"      \"min_margin_threshold\": 0.004897505044937134\n"}
+,{"stream_name":"stdout","time":120.349075671,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.349079666,"data":"    \"cov_90\": {\n"}
+,{"stream_name":"stdout","time":120.349083827,"data":"      \"n_kept\": 669,\n"}
+,{"stream_name":"stdout","time":120.349088058,"data":"      \"accuracy\": 0.8535127055306427,\n"}
+,{"stream_name":"stdout","time":120.349092583,"data":"      \"min_margin_threshold\": 0.449817419052124\n"}
+,{"stream_name":"stdout","time":120.349096423,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.349099827,"data":"    \"cov_85\": {\n"}
+,{"stream_name":"stdout","time":120.349103823,"data":"      \"n_kept\": 632,\n"}
+,{"stream_name":"stdout","time":120.349107877,"data":"      \"accuracy\": 0.8781645569620253,\n"}
+,{"stream_name":"stdout","time":120.349112009,"data":"      \"min_margin_threshold\": 0.6631516367197037\n"}
+,{"stream_name":"stdout","time":120.34912001,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.349123711,"data":"    \"cov_80\": {\n"}
+,{"stream_name":"stdout","time":120.349127192,"data":"      \"n_kept\": 594,\n"}
+,{"stream_name":"stdout","time":120.349131677,"data":"      \"accuracy\": 0.8872053872053872,\n"}
+,{"stream_name":"stdout","time":120.349135279,"data":"      \"min_margin_threshold\": 0.7482079118490219\n"}
+,{"stream_name":"stdout","time":120.349139591,"data":"    },\n"}
+,{"stream_name":"stdout","time":120.349143227,"data":"    \"cov_70\": {\n"}
+,{"stream_name":"stdout","time":120.349148584,"data":"      \"n_kept\": 520,\n"}
+,{"stream_name":"stdout","time":120.349151999,"data":"      \"accuracy\": 0.9134615384615384,\n"}
+,{"stream_name":"stdout","time":120.349155275,"data":"      \"min_margin_threshold\": 0.8226067777723074\n"}
+,{"stream_name":"stdout","time":120.349158677,"data":"    }\n"}
+,{"stream_name":"stdout","time":120.349162429,"data":"  }\n"}
+,{"stream_name":"stdout","time":120.349166199,"data":"}\n"}
+,{"stream_name":"stdout","time":120.449513468,"data":"\n"}
+,{"stream_name":"stdout","time":120.449542751,"data":"=== STAGE 2 FORENSICS: Inspecting /kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only ===\n"}
+,{"stream_name":"stdout","time":342.304854534,"data":"Total train images: 160793 across 9 classes (221.9s)\n"}
+,{"stream_name":"stdout","time":342.304955574,"data":"Class counts: {'bacterial_spot': 17877, 'early_blight': 17840, 'healthy': 17907, 'late_blight': 17744, 'leaf_mold': 17868, 'mosaic_virus': 17899, 'septoria_spot': 17722, 'spider_mites': 17995, 'yellow_leaf_curl': 17941}\n"}
+,{"stream_name":"stdout","time":342.305091023,"data":"Top resolutions: [('256x256', 2700)]\n"}
+,{"stream_name":"stdout","time":342.305152702,"data":"dHash sample (2700 imgs): 0 exact collisions (0.00%), cross-class=0\n"}
+,{"stream_name":"stdout","time":342.305246123,"data":"  Sample filenames [bacterial_spot]: ['bacterial_spot_aug_006450.jpg', 'bacterial_spot_aug_006451.jpg', 'bacterial_spot_aug_006452.jpg', 'bacterial_spot_aug_006453.jpg', 'bacterial_spot_aug_006454.jpg']\n"}
+,{"stream_name":"stdout","time":342.305328533,"data":"  Sample filenames [early_blight]: ['early_blight_aug_004956.jpg', 'early_blight_aug_004957.jpg', 'early_blight_aug_004958.jpg', 'early_blight_aug_004959.jpg', 'early_blight_aug_004960.jpg']\n"}
+,{"stream_name":"stdout","time":342.305763085,"data":"  Sample filenames [healthy]: ['healthy_aug_005410.jpg', 'healthy_aug_005411.jpg', 'healthy_aug_005412.jpg', 'healthy_aug_005413.jpg', 'healthy_aug_005414.jpg']\n"}
+,{"stream_name":"stdout","time":342.309087835,"data":"\n"}
+,{"stream_name":"stdout","time":342.309143888,"data":"Saved stage1_summary.json and logits to /kaggle/working\n"}
+,{"stream_name":"stderr","time":351.767222942,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":351.767262641,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":352.06028398,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":352.060310609,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":352.950059306,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":354.148401999,"data":"[NbConvertApp] Writing 381563 bytes to __results__.html\n"}
+]

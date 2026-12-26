@@ -1,0 +1,445 @@
+{
+  "stage": "stage1_tta_calibration",
+  "num_test_images": 743,
+  "tta_comparison": [
+    {
+      "strategy": "Baseline_1view",
+      "top1_acc": 0.8048452220726783,
+      "top2_acc": 0.8869448183041723,
+      "weighted_f1": 0.8002372732543124,
+      "macro_f1_9": 0.7134830922110671,
+      "macro_f1_8": 0.8026684787374505,
+      "bacterial_spot_recall": 0.5636363636363636,
+      "yellow_leaf_curl_recall": 0.6666666666666666,
+      "ece_raw": 0.06323660105908058,
+      "nll_raw": 0.7776621580123901,
+      "err_conf_ge_80_pct": 0.6137931034482759
+    },
+    {
+      "strategy": "TTA2_HFlip",
+      "top1_acc": 0.8088829071332436,
+      "top2_acc": 0.8896366083445492,
+      "weighted_f1": 0.8032932581011791,
+      "macro_f1_9": 0.7161845714223403,
+      "macro_f1_8": 0.805707642850133,
+      "bacterial_spot_recall": 0.5454545454545454,
+      "yellow_leaf_curl_recall": 0.6666666666666666,
+      "ece_raw": 0.05915880339623784,
+      "nll_raw": 0.7677320837974548,
+      "err_conf_ge_80_pct": 0.5492957746478874
+    },
+    {
+      "strategy": "TTA6_MultiScale",
+      "top1_acc": 0.8223418573351279,
+      "top2_acc": 0.8936742934051144,
+      "weighted_f1": 0.8165867790177417,
+      "macro_f1_9": 0.7267063981580403,
+      "macro_f1_8": 0.8175446979277953,
+      "bacterial_spot_recall": 0.5636363636363636,
+      "yellow_leaf_curl_recall": 0.68,
+      "ece_raw": 0.048444932715247815,
+      "nll_raw": 0.7426379323005676,
+      "err_conf_ge_80_pct": 0.5757575757575758
+    },
+    {
+      "strategy": "TTA8_MS_FullSquash",
+      "top1_acc": 0.8142664872139973,
+      "top2_acc": 0.8936742934051144,
+      "weighted_f1": 0.80898965275705,
+      "macro_f1_9": 0.7204052552881725,
+      "macro_f1_8": 0.8104559121991941,
+      "bacterial_spot_recall": 0.5636363636363636,
+      "yellow_leaf_curl_recall": 0.68,
+      "ece_raw": 0.046128828023355994,
+      "nll_raw": 0.7274243831634521,
+      "err_conf_ge_80_pct": 0.5362318840579711
+    },
+    {
+      "strategy": "TTA10_FiveCrop_HFlip",
+      "top1_acc": 0.8209959623149394,
+      "top2_acc": 0.8909825033647375,
+      "weighted_f1": 0.8152276052500301,
+      "macro_f1_9": 0.7224409763239223,
+      "macro_f1_8": 0.8127460983644126,
+      "bacterial_spot_recall": 0.5636363636363636,
+      "yellow_leaf_curl_recall": 0.6533333333333333,
+      "ece_raw": 0.04956897030287442,
+      "nll_raw": 0.7333386540412903,
+      "err_conf_ge_80_pct": 0.5037593984962406
+    },
+    {
+      "strategy": "TTA12_FiveCrop_Full",
+      "top1_acc": 0.8209959623149394,
+      "top2_acc": 0.8950201884253028,
+      "weighted_f1": 0.8156717123178371,
+      "macro_f1_9": 0.7224884764321052,
+      "macro_f1_8": 0.8127995359861185,
+      "bacterial_spot_recall": 0.5727272727272728,
+      "yellow_leaf_curl_recall": 0.6533333333333333,
+      "ece_raw": 0.03693726606677067,
+      "nll_raw": 0.7221293449401855,
+      "err_conf_ge_80_pct": 0.48872180451127817
+    },
+    {
+      "strategy": "TTA18_AllViews_Logit",
+      "top1_acc": 0.8183041722745625,
+      "top2_acc": 0.8950201884253028,
+      "weighted_f1": 0.8123380606554875,
+      "macro_f1_9": 0.7206957107365363,
+      "macro_f1_8": 0.8107826745786033,
+      "bacterial_spot_recall": 0.5636363636363636,
+      "yellow_leaf_curl_recall": 0.64,
+      "ece_raw": 0.03103286796030091,
+      "nll_raw": 0.721735954284668,
+      "err_conf_ge_80_pct": 0.5037037037037037
+    },
+    {
+      "strategy": "TTA18_AllViews_Prob",
+      "top1_acc": 0.8183041722745625,
+      "top2_acc": 0.8963660834454913,
+      "weighted_f1": 0.8124135202974272,
+      "macro_f1_9": 0.7209548761023695,
+      "macro_f1_8": 0.8110742356151657,
+      "bacterial_spot_recall": 0.5636363636363636,
+      "yellow_leaf_curl_recall": 0.64,
+      "ece_raw": 0.029982006485657905,
+      "nll_raw": 0.7168242931365967,
+      "err_conf_ge_80_pct": 0.42962962962962964
+    }
+  ],
+  "best_tta_strategy": "TTA6_MultiScale",
+  "calibration_baseline_oof": {
+    "oof_mean_temperature": 1.1157992902954212,
+    "oof_std_temperature": 0.011782311733461686,
+    "ece_raw": 0.06323660105908058,
+    "ece_calibrated_oof": 0.03725328692517083,
+    "nll_raw": 0.7776621580123901,
+    "nll_calibrated_oof": 0.7682712123596778,
+    "raw_err_conf_ge_80_pct": 0.6137931034482759,
+    "cal_err_conf_ge_80_pct": 0.503448275862069,
+    "conformal_90": {
+      "target_coverage": 0.9,
+      "empirical_coverage": 0.9030955585464334,
+      "avg_set_size": 1.6258411843876177,
+      "singleton_rate": 0.6998654104979811
+    },
+    "conformal_95": {
+      "target_coverage": 0.95,
+      "empirical_coverage": 0.9515477792732167,
+      "avg_set_size": 4.283983849259758,
+      "singleton_rate": 0.09959623149394348
+    },
+    "selective_by_confidence": {
+      "cov_100": {
+        "n_kept": 743,
+        "accuracy": 0.8048452220726783,
+        "min_conf_threshold": 0.2407645881175995
+      },
+      "cov_90": {
+        "n_kept": 669,
+        "accuracy": 0.8535127055306427,
+        "min_conf_threshold": 0.6693293452262878
+      },
+      "cov_85": {
+        "n_kept": 632,
+        "accuracy": 0.8686708860759493,
+        "min_conf_threshold": 0.7670667767524719
+      },
+      "cov_80": {
+        "n_kept": 594,
+        "accuracy": 0.8821548821548821,
+        "min_conf_threshold": 0.808106541633606
+      },
+      "cov_70": {
+        "n_kept": 520,
+        "accuracy": 0.9115384615384615,
+        "min_conf_threshold": 0.848799467086792
+      }
+    },
+    "selective_by_margin": {
+      "cov_100": {
+        "n_kept": 743,
+        "accuracy": 0.8048452220726783,
+        "min_margin_threshold": 0.0007514357566833496
+      },
+      "cov_90": {
+        "n_kept": 669,
+        "accuracy": 0.852017937219731,
+        "min_margin_threshold": 0.5299122333526611
+      },
+      "cov_85": {
+        "n_kept": 632,
+        "accuracy": 0.8686708860759493,
+        "min_margin_threshold": 0.6844224706292152
+      },
+      "cov_80": {
+        "n_kept": 594,
+        "accuracy": 0.8838383838383839,
+        "min_margin_threshold": 0.7461298741400242
+      },
+      "cov_70": {
+        "n_kept": 520,
+        "accuracy": 0.9115384615384615,
+        "min_margin_threshold": 0.8171292897313833
+      }
+    }
+  },
+  "calibration_best_tta_oof": {
+    "oof_mean_temperature": 1.0767401051339025,
+    "oof_std_temperature": 0.010651542075160761,
+    "ece_raw": 0.048444932715247815,
+    "ece_calibrated_oof": 0.05903605043807869,
+    "nll_raw": 0.7426379323005676,
+    "nll_calibrated_oof": 0.7388630579264073,
+    "raw_err_conf_ge_80_pct": 0.5757575757575758,
+    "cal_err_conf_ge_80_pct": 0.5378787878787878,
+    "conformal_90": {
+      "target_coverage": 0.9,
+      "empirical_coverage": 0.9057873485868102,
+      "avg_set_size": 1.6379542395693136,
+      "singleton_rate": 0.6958277254374159
+    },
+    "conformal_95": {
+      "target_coverage": 0.95,
+      "empirical_coverage": 0.9542395693135935,
+      "avg_set_size": 4.4481830417227455,
+      "singleton_rate": 0.11574697173620457
+    },
+    "selective_by_confidence": {
+      "cov_100": {
+        "n_kept": 743,
+        "accuracy": 0.8223418573351279,
+        "min_conf_threshold": 0.25566205382347107
+      },
+      "cov_90": {
+        "n_kept": 669,
+        "accuracy": 0.8565022421524664,
+        "min_conf_threshold": 0.6339209675788879
+      },
+      "cov_85": {
+        "n_kept": 632,
+        "accuracy": 0.8781645569620253,
+        "min_conf_threshold": 0.7457771897315979
+      },
+      "cov_80": {
+        "n_kept": 594,
+        "accuracy": 0.8888888888888888,
+        "min_conf_threshold": 0.8122718334197998
+      },
+      "cov_70": {
+        "n_kept": 520,
+        "accuracy": 0.9096153846153846,
+        "min_conf_threshold": 0.8566717505455017
+      }
+    },
+    "selective_by_margin": {
+      "cov_100": {
+        "n_kept": 743,
+        "accuracy": 0.8223418573351279,
+        "min_margin_threshold": 0.004897505044937134
+      },
+      "cov_90": {
+        "n_kept": 669,
+        "accuracy": 0.8535127055306427,
+        "min_margin_threshold": 0.449817419052124
+      },
+      "cov_85": {
+        "n_kept": 632,
+        "accuracy": 0.8781645569620253,
+        "min_margin_threshold": 0.6631516367197037
+      },
+      "cov_80": {
+        "n_kept": 594,
+        "accuracy": 0.8872053872053872,
+        "min_margin_threshold": 0.7482079118490219
+      },
+      "cov_70": {
+        "n_kept": 520,
+        "accuracy": 0.9134615384615384,
+        "min_margin_threshold": 0.8226067777723074
+      }
+    }
+  },
+  "train_dataset_forensics": {
+    "found": true,
+    "train_root": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only",
+    "total_images": 160793,
+    "num_classes": 9,
+    "class_counts": {
+      "bacterial_spot": 17877,
+      "early_blight": 17840,
+      "healthy": 17907,
+      "late_blight": 17744,
+      "leaf_mold": 17868,
+      "mosaic_virus": 17899,
+      "septoria_spot": 17722,
+      "spider_mites": 17995,
+      "yellow_leaf_curl": 17941
+    },
+    "sample_filenames": {
+      "bacterial_spot": [
+        "bacterial_spot_aug_006450.jpg",
+        "bacterial_spot_aug_006451.jpg",
+        "bacterial_spot_aug_006452.jpg",
+        "bacterial_spot_aug_006453.jpg",
+        "bacterial_spot_aug_006454.jpg",
+        "bacterial_spot_aug_006455.jpg",
+        "bacterial_spot_aug_006456.jpg",
+        "bacterial_spot_aug_006457.jpg"
+      ],
+      "early_blight": [
+        "early_blight_aug_004956.jpg",
+        "early_blight_aug_004957.jpg",
+        "early_blight_aug_004958.jpg",
+        "early_blight_aug_004959.jpg",
+        "early_blight_aug_004960.jpg",
+        "early_blight_aug_004961.jpg",
+        "early_blight_aug_004962.jpg",
+        "early_blight_aug_004963.jpg"
+      ],
+      "healthy": [
+        "healthy_aug_005410.jpg",
+        "healthy_aug_005411.jpg",
+        "healthy_aug_005412.jpg",
+        "healthy_aug_005413.jpg",
+        "healthy_aug_005414.jpg",
+        "healthy_aug_005415.jpg",
+        "healthy_aug_005416.jpg",
+        "healthy_aug_005417.jpg"
+      ],
+      "late_blight": [
+        "late_blight_aug_006756.jpg",
+        "late_blight_aug_006757.jpg",
+        "late_blight_aug_006758.jpg",
+        "late_blight_aug_006759.jpg",
+        "late_blight_aug_006760.jpg",
+        "late_blight_aug_006761.jpg",
+        "late_blight_aug_006762.jpg",
+        "late_blight_aug_006763.jpg"
+      ],
+      "leaf_mold": [
+        "leaf_mold_aug_005038.jpg",
+        "leaf_mold_aug_005039.jpg",
+        "leaf_mold_aug_005040.jpg",
+        "leaf_mold_aug_005041.jpg",
+        "leaf_mold_aug_005042.jpg",
+        "leaf_mold_aug_005043.jpg",
+        "leaf_mold_aug_005044.jpg",
+        "leaf_mold_aug_005045.jpg"
+      ],
+      "mosaic_virus": [
+        "mosaic_virus_aug_003913.jpg",
+        "mosaic_virus_aug_003914.jpg",
+        "mosaic_virus_aug_003915.jpg",
+        "mosaic_virus_aug_003916.jpg",
+        "mosaic_virus_aug_003917.jpg",
+        "mosaic_virus_aug_003918.jpg",
+        "mosaic_virus_aug_003919.jpg",
+        "mosaic_virus_aug_003920.jpg"
+      ],
+      "septoria_spot": [
+        "septoria_spot_aug_005205.jpg",
+        "septoria_spot_aug_005206.jpg",
+        "septoria_spot_aug_005207.jpg",
+        "septoria_spot_aug_005208.jpg",
+        "septoria_spot_aug_005209.jpg",
+        "septoria_spot_aug_005210.jpg",
+        "septoria_spot_aug_005211.jpg",
+        "septoria_spot_aug_005212.jpg"
+      ],
+      "spider_mites": [
+        "spider_mites_aug_004279.jpg",
+        "spider_mites_aug_004280.jpg",
+        "spider_mites_aug_004281.jpg",
+        "spider_mites_aug_004282.jpg",
+        "spider_mites_aug_004283.jpg",
+        "spider_mites_aug_004284.jpg",
+        "spider_mites_aug_004285.jpg",
+        "spider_mites_aug_004286.jpg"
+      ],
+      "yellow_leaf_curl": [
+        "yellow_leaf_curl_aug_007348.jpg",
+        "yellow_leaf_curl_aug_007349.jpg",
+        "yellow_leaf_curl_aug_007350.jpg",
+        "yellow_leaf_curl_aug_007351.jpg",
+        "yellow_leaf_curl_aug_007352.jpg",
+        "yellow_leaf_curl_aug_007353.jpg",
+        "yellow_leaf_curl_aug_007354.jpg",
+        "yellow_leaf_curl_aug_007355.jpg"
+      ]
+    },
+    "top_resolutions": [
+      [
+        "256x256",
+        2700
+      ]
+    ],
+    "dhash_sample_size": 2700,
+    "exact_dhash_collisions_in_sample": 0,
+    "exact_dhash_collision_rate": 0.0,
+    "cross_class_dhash_collisions": 0,
+    "filename_patterns": [
+      [
+        "contains_aug",
+        18000
+      ],
+      [
+        "*_006756",
+        6
+      ],
+      [
+        "*_006757",
+        6
+      ],
+      [
+        "*_006758",
+        6
+      ],
+      [
+        "*_006759",
+        6
+      ],
+      [
+        "*_006760",
+        6
+      ],
+      [
+        "*_006761",
+        6
+      ],
+      [
+        "*_006762",
+        6
+      ],
+      [
+        "*_006763",
+        6
+      ],
+      [
+        "*_006764",
+        6
+      ],
+      [
+        "*_006765",
+        6
+      ],
+      [
+        "*_006766",
+        6
+      ],
+      [
+        "*_006767",
+        6
+      ],
+      [
+        "*_006768",
+        6
+      ],
+      [
+        "*_006769",
+        6
+      ]
+    ],
+    "elapsed_sec": 221.9
+  }
+}

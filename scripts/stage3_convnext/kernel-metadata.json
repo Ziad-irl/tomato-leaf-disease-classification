@@ -1,0 +1,18 @@
+{
+  "id": "ziadelkenawy/stage-3-convnext-small-288-plantdoc",
+  "title": "Stage 3 ConvNeXt Small 288 PlantDoc",
+  "code_file": "train_stage3_convnext.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "mohamedgwad/plan-doc"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

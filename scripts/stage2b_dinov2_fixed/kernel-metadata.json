@@ -1,0 +1,18 @@
+{
+  "id": "ziadelkenawy/stage-2b-dinov2-b14-reg4-fixed-plantdoc",
+  "title": "Stage 2b DINOv2 B14 Reg4 Fixed PlantDoc",
+  "code_file": "train_stage2b_dinov2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "mohamedgwad/plan-doc"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,45 @@
+[{"stream_name":"stdout","time":20.104268817,"data":"Stage M2 (MixStyle+SupCon+SWAD) | Device=cuda (GPUs=2) | Batch=128 | Epochs=12\n"}
+,{"stream_name":"stderr","time":980.723349351,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":986.639698274,"data":"\n"}
+,{"stream_name":"stdout","time":986.639748884,"data":"=== Training Stage M2 MixStyle + Cross-Domain SupCon + SWAD (86.75M params) ===\n"}
+,{"stream_name":"stdout","time":1559.235308488,"data":"Ep 01/12 | ce=1.3589 sc=4.4226 s=16.42 | RAW=76.17% (lab= 93.7 gh= 67.7 eng= 66.8 slif= 61.0 syl= 91.7) | SWAD=  n/a  | best=ep1_raw (573s)\n"}
+,{"stream_name":"stdout","time":1881.838168851,"data":"Ep 02/12 | ce=0.6777 sc=3.5376 s=16.37 | RAW=83.21% (lab= 96.3 gh= 68.8 eng= 77.6 slif= 83.7 syl= 89.6) | SWAD=  n/a  | best=ep2_raw (323s)\n"}
+,{"stream_name":"stdout","time":2154.251958261,"data":"Ep 03/12 | ce=0.5995 sc=3.2511 s=16.29 | RAW=88.15% (lab= 97.3 gh= 76.9 eng= 82.6 slif= 90.2 syl= 93.8) | SWAD=  n/a  | best=ep3_raw (272s)\n"}
+,{"stream_name":"stdout","time":2398.995105036,"data":"Ep 04/12 | ce=0.5705 sc=3.1163 s=16.22 | RAW=86.07% (lab= 97.7 gh= 73.7 eng= 75.0 slif= 90.2 syl= 93.8) | SWAD=  n/a  | best=ep3_raw (245s)\n"}
+,{"stream_name":"stdout","time":2641.541454902,"data":"Ep 05/12 | ce=0.5456 sc=3.0349 s=16.20 | RAW=89.74% (lab= 98.0 gh= 78.3 eng= 84.2 slif= 90.2 syl= 97.9) | SWAD=  n/a  | best=ep5_raw (242s)\n"}
+,{"stream_name":"stdout","time":2883.744574672,"data":"Ep 06/12 | ce=0.5326 sc=2.9753 s=16.17 | RAW=90.77% (lab= 98.1 gh= 78.6 eng= 84.9 slif= 94.3 syl= 97.9) | SWAD=  n/a  | best=ep6_raw (242s)\n"}
+,{"stream_name":"stdout","time":3124.746741428,"data":"Ep 07/12 | ce=0.5171 sc=2.9256 s=16.17 | RAW=89.54% (lab= 98.3 gh= 80.2 eng= 88.2 slif= 93.5 syl= 87.5) | SWAD=  n/a  | best=ep6_raw (241s)\n"}
+,{"stream_name":"stdout","time":3396.49298549,"data":"Ep 08/12 | ce=0.5109 sc=2.9009 s=16.16 | RAW=89.87% (lab= 98.6 gh= 79.7 eng= 84.2 slif= 91.1 syl= 95.8) | SWAD=90.62% | best=ep6_raw (272s)\n"}
+,{"stream_name":"stdout","time":3668.04158149,"data":"Ep 09/12 | ce=0.5019 sc=2.8711 s=16.17 | RAW=90.41% (lab= 98.7 gh= 79.9 eng= 84.9 slif= 92.7 syl= 95.8) | SWAD=90.38% | best=ep6_raw (272s)\n"}
+,{"stream_name":"stdout","time":3940.439375932,"data":"Ep 10/12 | ce=0.4984 sc=2.8620 s=16.18 | RAW=89.67% (lab= 98.9 gh= 81.0 eng= 86.2 slif= 92.7 syl= 89.6) | SWAD=90.87% | best=ep10_swad(30) (272s)\n"}
+,{"stream_name":"stdout","time":4211.519666985,"data":"Ep 11/12 | ce=0.4939 sc=2.8473 s=16.18 | RAW=89.40% (lab= 98.9 gh= 80.7 eng= 85.2 slif= 92.7 syl= 89.6) | SWAD=90.78% | best=ep10_swad(30) (271s)\n"}
+,{"stream_name":"stdout","time":4481.928849013,"data":"Ep 12/12 | ce=0.4943 sc=2.8496 s=16.18 | RAW=90.96% (lab= 98.9 gh= 80.1 eng= 85.2 slif= 92.7 syl= 97.9) | SWAD=90.75% | best=ep12_raw (270s)\n"}
+,{"stream_name":"stdout","time":4497.8615244,"data":"\n"}
+,{"stream_name":"stdout","time":4497.862002979,"data":"=== Running Universal 5-Region Strict Unseen Holdout Evaluation (Stage M2) ===\n"}
+,{"stream_name":"stdout","time":5155.247930343,"data":"\n"}
+,{"stream_name":"stdout","time":5155.248010144,"data":"========================================================================================\n"}
+,{"stream_name":"stdout","time":5155.248054976,"data":"STAGE M2 (MixStyle+SupCon+SWAD) — 5-REGION UNSEEN GENERALIZATION SCOREBOARD (0% LEAKAGE!)\n"}
+,{"stream_name":"stdout","time":5155.248110156,"data":"========================================================================================\n"}
+,{"stream_name":"stdout","time":5155.248234286,"data":"  HOLDOUT_plan_doc_raw743_1view   : Top1= 61.24% | Top2= 81.70% | MF1=0.5111 | ECE=0.2213 | Sel80= 65.82%\n"}
+,{"stream_name":"stdout","time":5155.248368863,"data":"  HOLDOUT_plan_doc_raw743_TTA8    : Top1= 62.45% | Top2= 81.83% | MF1=0.5188 | ECE=0.2043 | Sel80= 66.84%\n"}
+,{"stream_name":"stdout","time":5155.248529069,"data":"  HOLDOUT_FieldPlant_CM_Crop      : Top1= 49.64% | Top2= 63.20% | MF1=0.3872 | ECE=0.3063 | Sel80= 54.24% | +Blight=66.22%\n"}
+,{"stream_name":"stdout","time":5155.248654202,"data":"  HOLDOUT_FieldPlant_CM_Full      : Top1= 18.68% | Top2= 28.57% | MF1=0.3196 | ECE=0.5823 | Sel80= 19.44% | +Blight=60.87%\n"}
+,{"stream_name":"stdout","time":5155.248772136,"data":"  HOLDOUT_PlantWild_Global        : Top1= 51.36% | Top2= 75.17% | MF1=0.4970 | ECE=0.2987 | Sel80= 55.78%\n"}
+,{"stream_name":"stdout","time":5155.248907197,"data":"  HOLDOUT_Eng2026_E2              : Top1= 64.43% | Top2= 81.95% | MF1=0.6958 | ECE=0.2262 | Sel80= 72.05%\n"}
+,{"stream_name":"stdout","time":5155.249013848,"data":"  HOLDOUT_Taiwan_ID               : Top1= 93.63% | Top2= 98.41% | MF1=0.9601 | ECE=0.0354 | Sel80= 98.41%\n"}
+,{"stream_name":"stdout","time":5155.249075075,"data":"\n"}
+,{"stream_name":"stdout","time":5155.24912352,"data":"  \u003e\u003e\u003e 5-REGION UNSEEN MEAN: Top1=64.30% | MF1=0.6118\n"}
+,{"stream_name":"stdout","time":5155.24924492,"data":"  OOD OOD_CCMT_Ghana_Verticillium   : MSP=0.6802 | Energy=0.5787 | Cos=0.6435 | Mahal=0.5893\n"}
+,{"stream_name":"stdout","time":5155.249352275,"data":"  OOD OOD_SLIF_SriLanka_WiltMildew  : MSP=0.7917 | Energy=0.7469 | Cos=0.7521 | Mahal=0.8515\n"}
+,{"stream_name":"stdout","time":5155.249455758,"data":"  OOD OOD_Sylhet_BD_TargetBlack     : MSP=0.7612 | Energy=0.6317 | Cos=0.6376 | Mahal=0.6920\n"}
+,{"stream_name":"stdout","time":5155.249580743,"data":"  OOD OOD_UNSEEN_Taiwan_3Diseases   : MSP=0.7357 | Energy=0.6324 | Cos=0.6372 | Mahal=0.7254\n"}
+,{"stream_name":"stdout","time":5155.249684707,"data":"  OOD OOD_UNSEEN_FieldPlant_CM      : MSP=0.6812 | Energy=0.6075 | Cos=0.6273 | Mahal=0.6504\n"}
+,{"stream_name":"stdout","time":5155.249745833,"data":"\n"}
+,{"stream_name":"stdout","time":5155.24979521,"data":"DONE in 5135.4s!\n"}
+,{"stream_name":"stderr","time":5163.002928894,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5163.002959358,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5163.251571505,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5163.251606422,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5164.031563083,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5165.226900163,"data":"[NbConvertApp] Writing 534377 bytes to __results__.html\n"}
+]

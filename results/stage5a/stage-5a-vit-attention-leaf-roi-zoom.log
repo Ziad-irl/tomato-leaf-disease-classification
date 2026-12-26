@@ -1,0 +1,26 @@
+[{"stream_name":"stdout","time":24.401259381,"data":"Checkpoint: /kaggle/input/datasets/ziadelkenawy/vit-s16-plantdoc-weights/best_vit_s16.pth\n"}
+,{"stream_name":"stdout","time":24.401338016,"data":"Test root : /kaggle/input/datasets/mohamedgwad/plan-doc/plantDoc\n"}
+,{"stream_name":"stdout","time":26.38984373,"data":"Loaded 743 plan-doc images\n"}
+,{"stream_name":"stdout","time":74.255460557,"data":"Extracted 743 ViT CLS attention heatmaps in 51.0s\n"}
+,{"stream_name":"stdout","time":167.369405138,"data":"\n"}
+,{"stream_name":"stdout","time":167.369466197,"data":"================ STAGE 5a: ATTENTION-GUIDED LEAF-ROI ZOOM RESULTS ================\n"}
+,{"stream_name":"stdout","time":167.391264561,"data":"[ViTS16_1view                ] Top1= 80.48% | Top2= 88.69% | W-F1=0.8002 | 8M-F1=0.8027 | Bact= 56.4% | YLCV= 66.7% | ECE=0.0632 | NLL=0.7777 | HiErr=61.4%\n"}
+,{"stream_name":"stdout","time":167.403234228,"data":"[ViTS16_Global_TTA6          ] Top1= 82.23% | Top2= 89.37% | W-F1=0.8166 | 8M-F1=0.8175 | Bact= 56.4% | YLCV= 68.0% | ECE=0.0484 | NLL=0.7426 | HiErr=57.6%\n"}
+,{"stream_name":"stdout","time":167.41501716,"data":"[ViTS16_AttnROI_Med          ] Top1= 80.75% | Top2= 88.83% | W-F1=0.8027 | 8M-F1=0.8036 | Bact= 54.5% | YLCV= 69.3% | ECE=0.0647 | NLL=0.7611 | HiErr=58.7%\n"}
+,{"stream_name":"stdout","time":167.426733323,"data":"[ViTS16_AttnROI_Tight        ] Top1= 81.43% | Top2= 89.10% | W-F1=0.8093 | 8M-F1=0.8105 | Bact= 56.4% | YLCV= 69.3% | ECE=0.0577 | NLL=0.7469 | HiErr=60.1%\n"}
+,{"stream_name":"stdout","time":167.439105966,"data":"[ViTS16_ExG_ROI              ] Top1= 81.83% | Top2= 88.83% | W-F1=0.8126 | 8M-F1=0.8151 | Bact= 55.5% | YLCV= 70.7% | ECE=0.0544 | NLL=0.7368 | HiErr=56.3%\n"}
+,{"stream_name":"stdout","time":167.450967249,"data":"[ViTS16_TTA6+AttnMed         ] Top1= 81.56% | Top2= 89.50% | W-F1=0.8103 | 8M-F1=0.8121 | Bact= 56.4% | YLCV= 68.0% | ECE=0.0487 | NLL=0.7276 | HiErr=54.7%\n"}
+,{"stream_name":"stdout","time":167.463166676,"data":"[ViTS16_TTA6+AttnAll         ] Top1= 81.83% | Top2= 89.37% | W-F1=0.8129 | 8M-F1=0.8147 | Bact= 56.4% | YLCV= 68.0% | ECE=0.0411 | NLL=0.7224 | HiErr=56.3%\n"}
+,{"stream_name":"stdout","time":167.47553948,"data":"[ViTS16_TTA6+ExG             ] Top1= 81.97% | Top2= 89.77% | W-F1=0.8140 | 8M-F1=0.8154 | Bact= 56.4% | YLCV= 66.7% | ECE=0.0402 | NLL=0.7262 | HiErr=56.0%\n"}
+,{"stream_name":"stdout","time":167.487582031,"data":"[ViTS16_TTA6+Attn+ExG        ] Top1= 81.97% | Top2= 89.64% | W-F1=0.8141 | 8M-F1=0.8159 | Bact= 56.4% | YLCV= 68.0% | ECE=0.0386 | NLL=0.7164 | HiErr=54.5%\n"}
+,{"stream_name":"stdout","time":183.163659786,"data":"\n"}
+,{"stream_name":"stdout","time":183.163710567,"data":"[ViT-S/16 Tomato-Village Zero-Shot + OOD] {'in_dist_n': 164, 'in_dist_zero_shot_top1': 1.0, 'ood_n': 297, 'ood_msp_auroc': 0.7670608524267061, 'ood_energy_auroc': 0.7806315184363966}\n"}
+,{"stream_name":"stdout","time":183.164227516,"data":"\n"}
+,{"stream_name":"stdout","time":183.164240272,"data":"Stage 5a finished in 159.9s!\n"}
+,{"stream_name":"stderr","time":191.656339359,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":191.656371382,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":191.929126698,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":191.929156012,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":192.726511446,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":193.862760492,"data":"[NbConvertApp] Writing 370324 bytes to __results__.html\n"}
+]

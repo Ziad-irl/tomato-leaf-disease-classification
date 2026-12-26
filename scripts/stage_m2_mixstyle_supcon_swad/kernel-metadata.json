@@ -1,0 +1,26 @@
+{
+  "id": "ziadelkenawy/stage-m2-mixstyle-supcon-swad-swin",
+  "title": "Stage M2 MixStyle SupCon SWAD Swin",
+  "code_file": "train_stage_m2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "mohamedgwad/balanced-classifier-plantdoc",
+    "mohamedgwad/plan-doc",
+    "nirmalsankalana/crop-pest-and-disease-detection",
+    "farukalam/tomato-leaf-diseases-detection-computer-vision",
+    "manhhoangvan/fieldplant",
+    "mariaboukhelf/plantwild",
+    "jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code",
+    "romiyalgeorge/slif-tomato-dataset",
+    "nirmalsankalana/taiwan-tomato-leaves-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "ziadelkenawy/stage-d2-d3-data-integrity-audit"
+  ]
+}

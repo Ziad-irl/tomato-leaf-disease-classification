@@ -1,0 +1,18 @@
+{
+  "id": "ziadelkenawy/stage-5a-vit-attention-leaf-roi-zoom",
+  "title": "Stage 5a ViT Attention Leaf ROI Zoom",
+  "code_file": "eval_stage5a_attn_roi.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "ziadelkenawy/vit-s16-plantdoc-weights",
+    "mohamedgwad/plan-doc",
+    "mamtag/tomato-village"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,1543 @@
+{
+  "stage": "stage_d2_d3_data_integrity_audit_v5",
+  "runtime_sec": 1232.7,
+  "balanced_orig_filter": {
+    "aug_skipped": 112120,
+    "orig_kept": 48673
+  },
+  "quality_stats": {
+    "TRAIN_balanced_orig": {
+      "raw": 48673,
+      "ok": 48673,
+      "corrupt": 0,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 0,
+      "median_w": 256,
+      "median_h": 256
+    },
+    "TRAIN_CCMT_Ghana": {
+      "raw": 5805,
+      "ok": 5792,
+      "corrupt": 13,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 0,
+      "median_w": 400,
+      "median_h": 400
+    },
+    "TRAIN_Sylhet_BD_Full": {
+      "raw": 516,
+      "ok": 516,
+      "corrupt": 0,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 0,
+      "median_w": 640,
+      "median_h": 640
+    },
+    "TRAIN_Sylhet_BD_Crop": {
+      "raw": 1093,
+      "ok": 1093,
+      "corrupt": 0,
+      "tiny_lt64": 757,
+      "extreme_aspect_gt4": 0,
+      "median_w": 61,
+      "median_h": 40
+    },
+    "TRAIN_Eng2026_E1_Target": {
+      "raw": 2201,
+      "ok": 2201,
+      "corrupt": 0,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 0,
+      "median_w": 640,
+      "median_h": 640
+    },
+    "TRAIN_SLIF_SriLanka": {
+      "raw": 890,
+      "ok": 890,
+      "corrupt": 0,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 2,
+      "median_w": 4608,
+      "median_h": 3456
+    },
+    "HOLDOUT_plan_doc": {
+      "raw": 743,
+      "ok": 743,
+      "corrupt": 0,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 0,
+      "median_w": 640,
+      "median_h": 563
+    },
+    "HOLDOUT_FieldPlant_CM": {
+      "raw": 1403,
+      "ok": 1403,
+      "corrupt": 0,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 0,
+      "median_w": 3120,
+      "median_h": 4032
+    },
+    "HOLDOUT_PlantWild": {
+      "raw": 1966,
+      "ok": 1966,
+      "corrupt": 0,
+      "tiny_lt64": 2,
+      "extreme_aspect_gt4": 0,
+      "median_w": 640,
+      "median_h": 500
+    },
+    "HOLDOUT_Eng2026_E2": {
+      "raw": 1326,
+      "ok": 1326,
+      "corrupt": 0,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 0,
+      "median_w": 512,
+      "median_h": 512
+    },
+    "HOLDOUT_Taiwan": {
+      "raw": 622,
+      "ok": 622,
+      "corrupt": 0,
+      "tiny_lt64": 0,
+      "extreme_aspect_gt4": 0,
+      "median_w": 227,
+      "median_h": 227
+    }
+  },
+  "d2_hash_dedup_report": {
+    "within_dataset": {
+      "TRAIN_balanced_orig": {
+        "before": 48673,
+        "md5_dups_removed": 0,
+        "exact_dhash0_dups_removed": 4017,
+        "after_within_hash": 44656
+      },
+      "TRAIN_CCMT_Ghana": {
+        "before": 5792,
+        "md5_dups_removed": 454,
+        "exact_dhash0_dups_removed": 25,
+        "after_within_hash": 5313
+      },
+      "TRAIN_Sylhet_BD_Full": {
+        "before": 516,
+        "md5_dups_removed": 11,
+        "exact_dhash0_dups_removed": 178,
+        "after_within_hash": 327
+      },
+      "TRAIN_Sylhet_BD_Crop": {
+        "before": 1093,
+        "md5_dups_removed": 19,
+        "exact_dhash0_dups_removed": 246,
+        "after_within_hash": 828
+      },
+      "TRAIN_Eng2026_E1_Target": {
+        "before": 2201,
+        "md5_dups_removed": 0,
+        "exact_dhash0_dups_removed": 50,
+        "after_within_hash": 2151
+      },
+      "TRAIN_SLIF_SriLanka": {
+        "before": 890,
+        "md5_dups_removed": 0,
+        "exact_dhash0_dups_removed": 0,
+        "after_within_hash": 890
+      },
+      "HOLDOUT_plan_doc": {
+        "before": 743,
+        "md5_dups_removed": 1,
+        "exact_dhash0_dups_removed": 17,
+        "after_within_hash": 725
+      },
+      "HOLDOUT_FieldPlant_CM": {
+        "before": 1403,
+        "md5_dups_removed": 193,
+        "exact_dhash0_dups_removed": 0,
+        "after_within_hash": 1210
+      },
+      "HOLDOUT_PlantWild": {
+        "before": 1966,
+        "md5_dups_removed": 61,
+        "exact_dhash0_dups_removed": 22,
+        "after_within_hash": 1883
+      },
+      "HOLDOUT_Eng2026_E2": {
+        "before": 1326,
+        "md5_dups_removed": 0,
+        "exact_dhash0_dups_removed": 1,
+        "after_within_hash": 1325
+      },
+      "HOLDOUT_Taiwan": {
+        "before": 622,
+        "md5_dups_removed": 0,
+        "exact_dhash0_dups_removed": 0,
+        "after_within_hash": 622
+      }
+    },
+    "train_vs_holdout_leakage_hash": {
+      "TRAIN_balanced_orig": {
+        "HOLDOUT_plan_doc": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_FieldPlant_CM": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_PlantWild": {
+          "md5": 0,
+          "dhash_le2": 31,
+          "total_blocked": 31
+        },
+        "HOLDOUT_Eng2026_E2": {
+          "md5": 0,
+          "dhash_le2": 30,
+          "total_blocked": 30
+        },
+        "HOLDOUT_Taiwan": {
+          "md5": 0,
+          "dhash_le2": 695,
+          "total_blocked": 695
+        }
+      },
+      "TRAIN_CCMT_Ghana": {
+        "HOLDOUT_plan_doc": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_FieldPlant_CM": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_PlantWild": {
+          "md5": 0,
+          "dhash_le2": 3,
+          "total_blocked": 3
+        },
+        "HOLDOUT_Eng2026_E2": {
+          "md5": 0,
+          "dhash_le2": 16,
+          "total_blocked": 16
+        },
+        "HOLDOUT_Taiwan": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        }
+      },
+      "TRAIN_Sylhet_BD_Full": {
+        "HOLDOUT_plan_doc": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_FieldPlant_CM": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_PlantWild": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_Eng2026_E2": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_Taiwan": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        }
+      },
+      "TRAIN_Sylhet_BD_Crop": {
+        "HOLDOUT_plan_doc": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_FieldPlant_CM": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_PlantWild": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_Eng2026_E2": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_Taiwan": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        }
+      },
+      "TRAIN_Eng2026_E1_Target": {
+        "HOLDOUT_plan_doc": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_FieldPlant_CM": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_PlantWild": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_Eng2026_E2": {
+          "md5": 0,
+          "dhash_le2": 72,
+          "total_blocked": 72
+        },
+        "HOLDOUT_Taiwan": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        }
+      },
+      "TRAIN_SLIF_SriLanka": {
+        "HOLDOUT_plan_doc": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_FieldPlant_CM": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_PlantWild": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_Eng2026_E2": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        },
+        "HOLDOUT_Taiwan": {
+          "md5": 0,
+          "dhash_le2": 0,
+          "total_blocked": 0
+        }
+      }
+    }
+  },
+  "d2_dino_near_dup_vs_holdout": {
+    "TRAIN_balanced_orig": {
+      "HOLDOUT_plan_doc": {
+        "cosine_ge_096": 188,
+        "max_sim": 0.9833
+      },
+      "HOLDOUT_FieldPlant_CM": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9293
+      },
+      "HOLDOUT_PlantWild": {
+        "cosine_ge_096": 88,
+        "max_sim": 0.9899
+      },
+      "HOLDOUT_Eng2026_E2": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9159
+      },
+      "HOLDOUT_Taiwan": {
+        "cosine_ge_096": 184,
+        "max_sim": 0.9965
+      }
+    },
+    "TRAIN_CCMT_Ghana": {
+      "HOLDOUT_plan_doc": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9284
+      },
+      "HOLDOUT_FieldPlant_CM": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9168
+      },
+      "HOLDOUT_PlantWild": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9373
+      },
+      "HOLDOUT_Eng2026_E2": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9253
+      },
+      "HOLDOUT_Taiwan": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8878
+      }
+    },
+    "TRAIN_Sylhet_BD_Full": {
+      "HOLDOUT_plan_doc": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9126
+      },
+      "HOLDOUT_FieldPlant_CM": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9091
+      },
+      "HOLDOUT_PlantWild": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9115
+      },
+      "HOLDOUT_Eng2026_E2": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8492
+      },
+      "HOLDOUT_Taiwan": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8832
+      }
+    },
+    "TRAIN_Sylhet_BD_Crop": {
+      "HOLDOUT_plan_doc": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8826
+      },
+      "HOLDOUT_FieldPlant_CM": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8673
+      },
+      "HOLDOUT_PlantWild": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8874
+      },
+      "HOLDOUT_Eng2026_E2": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8136
+      },
+      "HOLDOUT_Taiwan": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8794
+      }
+    },
+    "TRAIN_Eng2026_E1_Target": {
+      "HOLDOUT_plan_doc": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9007
+      },
+      "HOLDOUT_FieldPlant_CM": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8776
+      },
+      "HOLDOUT_PlantWild": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8911
+      },
+      "HOLDOUT_Eng2026_E2": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9247
+      },
+      "HOLDOUT_Taiwan": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.8894
+      }
+    },
+    "TRAIN_SLIF_SriLanka": {
+      "HOLDOUT_plan_doc": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9313
+      },
+      "HOLDOUT_FieldPlant_CM": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9293
+      },
+      "HOLDOUT_PlantWild": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9249
+      },
+      "HOLDOUT_Eng2026_E2": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.822
+      },
+      "HOLDOUT_Taiwan": {
+        "cosine_ge_096": 0,
+        "max_sim": 0.9152
+      }
+    }
+  },
+  "d2_within_dino_clusters": {
+    "TRAIN_CCMT_Ghana": {
+      "n_items": 5294,
+      "n_unique_clusters": 4475,
+      "n_multi_item_clusters": 524,
+      "n_near_dup_pairs_ge096": 1129
+    },
+    "TRAIN_Sylhet_BD_Full": {
+      "n_items": 327,
+      "n_unique_clusters": 92,
+      "n_multi_item_clusters": 64,
+      "n_near_dup_pairs_ge096": 667
+    },
+    "TRAIN_Sylhet_BD_Crop": {
+      "n_items": 828,
+      "n_unique_clusters": 565,
+      "n_multi_item_clusters": 134,
+      "n_near_dup_pairs_ge096": 499
+    },
+    "TRAIN_Eng2026_E1_Target": {
+      "n_items": 2079,
+      "n_unique_clusters": 1535,
+      "n_multi_item_clusters": 140,
+      "n_near_dup_pairs_ge096": 1025
+    },
+    "TRAIN_SLIF_SriLanka": {
+      "n_items": 890,
+      "n_unique_clusters": 848,
+      "n_multi_item_clusters": 29,
+      "n_near_dup_pairs_ge096": 56
+    }
+  },
+  "d3_label_noise_report": {
+    "TRAIN_balanced_sample4500": {
+      "n_id_audited": 4500,
+      "hard_4m_disagree": 0,
+      "hard_4m_pct": 0.0,
+      "hard_dino_knn_disagree": 217,
+      "hard_dino_knn_pct": 4.82,
+      "quarantine_both_agree": 0,
+      "quarantine_both_pct": 0.0,
+      "per_class_quarantine": {},
+      "model_exact_top1_reference": {
+        "ViT_S16": 0.9591,
+        "Swin_B224": 0.9989,
+        "ConvNeXt_B224": 0.9987,
+        "DG_Swin_B224": 0.9944
+      },
+      "top_10_suspects": [
+        {
+          "score": 0.8093374967575073,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/bacterial_spot/bacterial_spot_v64_002347.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "mosaic_virus",
+          "conf_4m": 0.78,
+          "knn_pred": "mosaic_virus",
+          "knn_self": 0.07,
+          "both": false
+        },
+        {
+          "score": 0.7837283611297607,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/leaf_mold/leaf_mold_v64_004543.jpg",
+          "bbox": null,
+          "gt": "leaf_mold",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.73,
+          "knn_pred": "septoria_spot",
+          "knn_self": 0.07,
+          "both": false
+        },
+        {
+          "score": 0.6919634938240051,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/bacterial_spot/bacterial_spot_v64_003159.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.68,
+          "knn_pred": "late_blight",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6000000238418579,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/bacterial_spot/bacterial_spot_v64_002298.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "bacterial_spot",
+          "conf_4m": 0.93,
+          "knn_pred": "early_blight",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.6000000238418579,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/bacterial_spot/bacterial_spot_v64_002580.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "bacterial_spot",
+          "conf_4m": 0.94,
+          "knn_pred": "late_blight",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.6000000238418579,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/bacterial_spot/bacterial_spot_v64_003458.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "bacterial_spot",
+          "conf_4m": 0.72,
+          "knn_pred": "septoria_spot",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.6000000238418579,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/bacterial_spot/bacterial_spot_v64_000037.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "bacterial_spot",
+          "conf_4m": 0.68,
+          "knn_pred": "mosaic_virus",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.6000000238418579,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/early_blight/early_blight_v64_004113.jpg",
+          "bbox": null,
+          "gt": "early_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.93,
+          "knn_pred": "healthy",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.6000000238418579,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/early_blight/early_blight_v64_000443.jpg",
+          "bbox": null,
+          "gt": "early_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.92,
+          "knn_pred": "bacterial_spot",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.6000000238418579,
+          "path": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only/early_blight/early_blight_v64_003154.jpg",
+          "bbox": null,
+          "gt": "early_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.93,
+          "knn_pred": "septoria_spot",
+          "knn_self": 0.0,
+          "both": false
+        }
+      ]
+    },
+    "TRAIN_CCMT_Ghana": {
+      "n_id_audited": 4526,
+      "hard_4m_disagree": 16,
+      "hard_4m_pct": 0.35,
+      "hard_dino_knn_disagree": 171,
+      "hard_dino_knn_pct": 3.78,
+      "quarantine_both_agree": 9,
+      "quarantine_both_pct": 0.2,
+      "per_class_quarantine": {
+        "blight": 1,
+        "yellow_leaf_curl": 3,
+        "septoria_spot": 5
+      },
+      "model_exact_top1_reference": {
+        "ViT_S16": 0.41,
+        "Swin_B224": 0.3694,
+        "ConvNeXt_B224": 0.3872,
+        "DG_Swin_B224": 0.959
+      },
+      "top_10_suspects": [
+        {
+          "score": 1.45884108543396,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato septoria leaf spot/septoria leaf spot2081_-cYwhim.jpg",
+          "bbox": null,
+          "gt": "septoria_spot",
+          "pred_4m": "healthy",
+          "conf_4m": 0.91,
+          "knn_pred": "healthy",
+          "knn_self": 0.0,
+          "both": true
+        },
+        {
+          "score": 1.445139765739441,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato septoria leaf spot/septoria leaf spot2080_-BWnU2c.jpg",
+          "bbox": null,
+          "gt": "septoria_spot",
+          "pred_4m": "healthy",
+          "conf_4m": 0.89,
+          "knn_pred": "healthy",
+          "knn_self": 0.0,
+          "both": true
+        },
+        {
+          "score": 1.384468674659729,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato leaf curl/leaf curl34_.jpg",
+          "bbox": null,
+          "gt": "yellow_leaf_curl",
+          "pred_4m": "healthy",
+          "conf_4m": 0.92,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": true
+        },
+        {
+          "score": 1.3826534748077393,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato leaf blight/leaf blight802_.jpg",
+          "bbox": null,
+          "gt": "blight",
+          "pred_4m": "septoria_spot",
+          "conf_4m": 0.85,
+          "knn_pred": "septoria_spot",
+          "knn_self": 0.07,
+          "both": true
+        },
+        {
+          "score": 1.3805038928985596,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato septoria leaf spot/septoria leaf spot1286_.jpg",
+          "bbox": null,
+          "gt": "septoria_spot",
+          "pred_4m": "healthy",
+          "conf_4m": 0.92,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": true
+        },
+        {
+          "score": 1.3781498670578003,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato septoria leaf spot/septoria leaf spot1284_.jpg",
+          "bbox": null,
+          "gt": "septoria_spot",
+          "pred_4m": "healthy",
+          "conf_4m": 0.91,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": true
+        },
+        {
+          "score": 1.3682787418365479,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato septoria leaf spot/septoria leaf spot2062_-uMr5na.jpg",
+          "bbox": null,
+          "gt": "septoria_spot",
+          "pred_4m": "healthy",
+          "conf_4m": 0.83,
+          "knn_pred": "healthy",
+          "knn_self": 0.07,
+          "both": true
+        },
+        {
+          "score": 1.3497731685638428,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato leaf curl/leaf curl35_.jpg",
+          "bbox": null,
+          "gt": "yellow_leaf_curl",
+          "pred_4m": "healthy",
+          "conf_4m": 0.87,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": true
+        },
+        {
+          "score": 1.33212149143219,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato leaf curl/leaf curl32_.jpg",
+          "bbox": null,
+          "gt": "yellow_leaf_curl",
+          "pred_4m": "healthy",
+          "conf_4m": 0.85,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": true
+        },
+        {
+          "score": 0.8876091241836548,
+          "path": "/kaggle/input/datasets/nirmalsankalana/crop-pest-and-disease-detection/Tomato leaf blight/leaf blight938_.jpg",
+          "bbox": null,
+          "gt": "blight",
+          "pred_4m": "septoria_spot",
+          "conf_4m": 0.8,
+          "knn_pred": "septoria_spot",
+          "knn_self": 0.0,
+          "both": false
+        }
+      ]
+    },
+    "TRAIN_Sylhet_BD_Full": {
+      "n_id_audited": 299,
+      "hard_4m_disagree": 11,
+      "hard_4m_pct": 3.68,
+      "hard_dino_knn_disagree": 4,
+      "hard_dino_knn_pct": 1.34,
+      "quarantine_both_agree": 0,
+      "quarantine_both_pct": 0.0,
+      "per_class_quarantine": {},
+      "model_exact_top1_reference": {
+        "ViT_S16": 0.495,
+        "Swin_B224": 0.5518,
+        "ConvNeXt_B224": 0.4214,
+        "DG_Swin_B224": 0.8863
+      },
+      "top_10_suspects": [
+        {
+          "score": 0.8094491958618164,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/valid/images/IMG_0355_JPG.rf.16326195e6c5e631cc0049401720a19d.jpg",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.64,
+          "knn_pred": "early_blight",
+          "knn_self": 0.07,
+          "both": false
+        },
+        {
+          "score": 0.7892888188362122,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/train/images/IMG_0356_JPG.rf.0ebb2f0bd48e8fd993f9a15e69dfccfd.jpg",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.61,
+          "knn_pred": "bacterial_spot",
+          "knn_self": 0.07,
+          "both": false
+        },
+        {
+          "score": 0.5200000405311584,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/train/images/IMG_0336_JPG.rf.392c261d89651ed0cca0054ad7b5cdc6.jpg",
+          "bbox": null,
+          "gt": "healthy",
+          "pred_4m": "healthy",
+          "conf_4m": 0.72,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.5200000405311584,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/valid/images/IMG_0339_JPG.rf.9f1dbac6210f077f2b3d89b05d09afbd.jpg",
+          "bbox": null,
+          "gt": "healthy",
+          "pred_4m": "healthy",
+          "conf_4m": 0.74,
+          "knn_pred": "bacterial_spot",
+          "knn_self": 0.13,
+          "both": false
+        }
+      ]
+    },
+    "TRAIN_Sylhet_BD_Crop": {
+      "n_id_audited": 708,
+      "hard_4m_disagree": 5,
+      "hard_4m_pct": 0.71,
+      "hard_dino_knn_disagree": 27,
+      "hard_dino_knn_pct": 3.81,
+      "quarantine_both_agree": 0,
+      "quarantine_both_pct": 0.0,
+      "per_class_quarantine": {},
+      "model_exact_top1_reference": {
+        "ViT_S16": 0.2924,
+        "Swin_B224": 0.2698,
+        "ConvNeXt_B224": 0.3178,
+        "DG_Swin_B224": 0.9237
+      },
+      "top_10_suspects": [
+        {
+          "score": 0.86993008852005,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/train/images/IMG_0294_JPG.rf.31e2dca154dfa732ab36e951a5273014.jpg",
+          "bbox": [
+            0.52796875,
+            0.6,
+            0.6689062499999999,
+            0.7546875000000001
+          ],
+          "gt": "early_blight",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.8,
+          "knn_pred": "late_blight",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.7806167602539062,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/valid/images/IMG_0272_JPG.rf.09589608e4153af9abd9d62ebc699e3f.jpg",
+          "bbox": [
+            0.6394921874999999,
+            0.50609375,
+            0.7245703125,
+            0.56109375
+          ],
+          "gt": "leaf_mold",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.47,
+          "knn_pred": "early_blight",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.6982646584510803,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/valid/images/IMG_0232_JPG.rf.5a3505b99c3a88145e1c842f074c14e4.jpg",
+          "bbox": [
+            0.4940625,
+            0.244140625,
+            0.5559375,
+            0.287109375
+          ],
+          "gt": "leaf_mold",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.69,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6955033540725708,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/valid/images/IMG_0348_JPG.rf.224036500acd87dc9766c6be084e67a5.jpg",
+          "bbox": [
+            0.4808984375,
+            0.2740234375,
+            0.5316015625,
+            0.3212890625
+          ],
+          "gt": "bacterial_spot",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.69,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6879265904426575,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/train/images/IMG_0558_JPG.rf.a89796a0688e7bc4c9549c233ebad723.jpg",
+          "bbox": [
+            0.2004296874999999,
+            0.09535156249999988,
+            0.9214453125000001,
+            1.0
+          ],
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.67,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6879103779792786,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/train/images/IMG_0558_JPG.rf.900ebfb6b10104b784a39dcf8596cb3d.jpg",
+          "bbox": [
+            0.2004296874999999,
+            0.09535156249999988,
+            0.9214453125000001,
+            1.0
+          ],
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.67,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6875655651092529,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/valid/images/IMG_0559_JPG.rf.3cb9896be8699161fda0821ea0a01baf.jpg",
+          "bbox": [
+            0.2004296874999999,
+            0.09535156249999988,
+            0.9214453125000001,
+            1.0
+          ],
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.67,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6696913242340088,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/train/images/IMG_1126_JPG.rf.1ff026b01a52ef0501da1f5bbb98aa64.jpg",
+          "bbox": [
+            0.366875,
+            0.5176171875000001,
+            0.408125,
+            0.5511328125
+          ],
+          "gt": "bacterial_spot",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.33,
+          "knn_pred": "early_blight",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.6526066064834595,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/test/images/IMG_0349_JPG.rf.986b62f1b9daaaea2228dff4cf072182.jpg",
+          "bbox": [
+            0.4808984375,
+            0.2638671875,
+            0.5316015625,
+            0.31113281249999997
+          ],
+          "gt": "bacterial_spot",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.59,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6460282802581787,
+          "path": "/kaggle/input/datasets/farukalam/tomato-leaf-diseases-detection-computer-vision/train/images/IMG_0350_JPG.rf.1e9d1cb873db73153396b10f8598fb5d.jpg",
+          "bbox": [
+            0.4754296875,
+            0.2576171875,
+            0.5261328125,
+            0.3048828125
+          ],
+          "gt": "bacterial_spot",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.58,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        }
+      ]
+    },
+    "TRAIN_Eng2026_E1_Target": {
+      "n_id_audited": 2079,
+      "hard_4m_disagree": 80,
+      "hard_4m_pct": 3.85,
+      "hard_dino_knn_disagree": 141,
+      "hard_dino_knn_pct": 6.78,
+      "quarantine_both_agree": 21,
+      "quarantine_both_pct": 1.01,
+      "per_class_quarantine": {
+        "bacterial_spot": 6,
+        "early_blight": 7,
+        "late_blight": 2,
+        "yellow_leaf_curl": 6
+      },
+      "model_exact_top1_reference": {
+        "ViT_S16": 0.3709,
+        "Swin_B224": 0.4805,
+        "ConvNeXt_B224": 0.4315,
+        "DG_Swin_B224": 0.4377
+      },
+      "top_10_suspects": [
+        {
+          "score": 1.4631904363632202,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part1/target_train/tomato__bacterial_spot/Bacteiral_Spot_23.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "healthy",
+          "conf_4m": 0.92,
+          "knn_pred": "healthy",
+          "knn_self": 0.0,
+          "both": true
+        },
+        {
+          "score": 1.4613934755325317,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part3/target_train/tomato__tomato_yellow_leaf_curl_virus/Curl_18.jpg",
+          "bbox": null,
+          "gt": "yellow_leaf_curl",
+          "pred_4m": "healthy",
+          "conf_4m": 0.91,
+          "knn_pred": "healthy",
+          "knn_self": 0.0,
+          "both": true
+        },
+        {
+          "score": 1.4350357055664062,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part1/target_development/tomato__bacterial_spot/Bacteiral_Spot_5.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.85,
+          "knn_pred": "early_blight",
+          "knn_self": 0.0,
+          "both": true
+        },
+        {
+          "score": 1.4320480823516846,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part3/target_train/tomato__late_blight/Late_Blight_35.jpg",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.88,
+          "knn_pred": "early_blight",
+          "knn_self": 0.0,
+          "both": true
+        },
+        {
+          "score": 1.4249176979064941,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part3/target_train/tomato__tomato_yellow_leaf_curl_virus/Curl_114.jpg",
+          "bbox": null,
+          "gt": "yellow_leaf_curl",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.82,
+          "knn_pred": "early_blight",
+          "knn_self": 0.0,
+          "both": true
+        },
+        {
+          "score": 1.4164328575134277,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part1/target_train/tomato__early_blight/Early_Blight_243.jpg",
+          "bbox": null,
+          "gt": "early_blight",
+          "pred_4m": "healthy",
+          "conf_4m": 0.91,
+          "knn_pred": "healthy",
+          "knn_self": 0.07,
+          "both": true
+        },
+        {
+          "score": 1.4071485996246338,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part1/target_train/tomato__early_blight/Early_Blight_348.jpg",
+          "bbox": null,
+          "gt": "early_blight",
+          "pred_4m": "healthy",
+          "conf_4m": 0.89,
+          "knn_pred": "healthy",
+          "knn_self": 0.07,
+          "both": true
+        },
+        {
+          "score": 1.403367280960083,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part2/target_train/tomato__early_blight/Early_Blight_66.jpg",
+          "bbox": null,
+          "gt": "early_blight",
+          "pred_4m": "healthy",
+          "conf_4m": 0.9,
+          "knn_pred": "healthy",
+          "knn_self": 0.07,
+          "both": true
+        },
+        {
+          "score": 1.3985531330108643,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part3/target_train/tomato__tomato_yellow_leaf_curl_virus/Curl_53.jpg",
+          "bbox": null,
+          "gt": "yellow_leaf_curl",
+          "pred_4m": "healthy",
+          "conf_4m": 0.86,
+          "knn_pred": "healthy",
+          "knn_self": 0.07,
+          "both": true
+        },
+        {
+          "score": 1.396484613418579,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_target_part1/target_train/tomato__early_blight/Early_Blight_284.jpg",
+          "bbox": null,
+          "gt": "early_blight",
+          "pred_4m": "healthy",
+          "conf_4m": 0.87,
+          "knn_pred": "healthy",
+          "knn_self": 0.07,
+          "both": true
+        }
+      ]
+    },
+    "TRAIN_SLIF_SriLanka": {
+      "n_id_audited": 822,
+      "hard_4m_disagree": 51,
+      "hard_4m_pct": 6.2,
+      "hard_dino_knn_disagree": 20,
+      "hard_dino_knn_pct": 2.43,
+      "quarantine_both_agree": 0,
+      "quarantine_both_pct": 0.0,
+      "per_class_quarantine": {},
+      "model_exact_top1_reference": {
+        "ViT_S16": 0.3224,
+        "Swin_B224": 0.3467,
+        "ConvNeXt_B224": 0.2981,
+        "DG_Swin_B224": 0.3577
+      },
+      "top_10_suspects": [
+        {
+          "score": 0.8893510103225708,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Bacterial_Spot/t0618.jpg",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "leaf_mold",
+          "conf_4m": 0.75,
+          "knn_pred": "early_blight",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.7442910671234131,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Mosaic/t0443.jpg",
+          "bbox": null,
+          "gt": "mosaic_virus",
+          "pred_4m": "leaf_mold",
+          "conf_4m": 0.57,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.7172749638557434,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Late_Blight/t0012_1.jpg",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "bacterial_spot",
+          "conf_4m": 0.48,
+          "knn_pred": "early_blight",
+          "knn_self": 0.07,
+          "both": false
+        },
+        {
+          "score": 0.6979196071624756,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Mosaic/t0450.jpg",
+          "bbox": null,
+          "gt": "mosaic_virus",
+          "pred_4m": "leaf_mold",
+          "conf_4m": 0.64,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6936689615249634,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Late_Blight/t0558 copy.jpg",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.47,
+          "knn_pred": "mosaic_virus",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6900608539581299,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Early_Blight/t0541.jpg",
+          "bbox": null,
+          "gt": "early_blight",
+          "pred_4m": "septoria_spot",
+          "conf_4m": 0.49,
+          "knn_pred": "late_blight",
+          "knn_self": 0.07,
+          "both": false
+        },
+        {
+          "score": 0.6726396679878235,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Mosaic/t0418_1.jpg",
+          "bbox": null,
+          "gt": "mosaic_virus",
+          "pred_4m": "septoria_spot",
+          "conf_4m": 0.4,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6608083248138428,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Septoria/t0025.jpg",
+          "bbox": null,
+          "gt": "septoria_spot",
+          "pred_4m": "mosaic_virus",
+          "conf_4m": 0.38,
+          "knn_pred": "mosaic_virus",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.6506578326225281,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Septoria/t0021.jpg",
+          "bbox": null,
+          "gt": "septoria_spot",
+          "pred_4m": "healthy",
+          "conf_4m": 0.43,
+          "knn_pred": "mosaic_virus",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.643470048904419,
+          "path": "/kaggle/input/datasets/romiyalgeorge/slif-tomato-dataset/Raw_Dataset/Septoria/t0018_1.jpg",
+          "bbox": null,
+          "gt": "septoria_spot",
+          "pred_4m": "bacterial_spot",
+          "conf_4m": 0.42,
+          "knn_pred": "early_blight",
+          "knn_self": 0.13,
+          "both": false
+        }
+      ]
+    },
+    "HOLDOUT_Eng2026_E2": {
+      "n_id_audited": 1325,
+      "hard_4m_disagree": 37,
+      "hard_4m_pct": 2.79,
+      "hard_dino_knn_disagree": 2,
+      "hard_dino_knn_pct": 0.15,
+      "quarantine_both_agree": 1,
+      "quarantine_both_pct": 0.08,
+      "per_class_quarantine": {
+        "late_blight": 1
+      },
+      "model_exact_top1_reference": {
+        "ViT_S16": 0.6649,
+        "Swin_B224": 0.8687,
+        "ConvNeXt_B224": 0.7177,
+        "DG_Swin_B224": 0.5864
+      },
+      "top_10_suspects": [
+        {
+          "score": 1.4132239818572998,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_e2_part6/tomato__late_blight/image_0052.png",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.9,
+          "knn_pred": "early_blight",
+          "knn_self": 0.07,
+          "both": true
+        },
+        {
+          "score": 0.7295207977294922,
+          "path": "/kaggle/input/datasets/jasonjunnanchen/eng-2026-712-701-tomato-transfer-data-and-code/images_e2_part8/tomato__late_blight/image_0479.png",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "early_blight",
+          "conf_4m": 0.62,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": false
+        }
+      ]
+    },
+    "HOLDOUT_Taiwan": {
+      "n_id_audited": 314,
+      "hard_4m_disagree": 0,
+      "hard_4m_pct": 0.0,
+      "hard_dino_knn_disagree": 6,
+      "hard_dino_knn_pct": 1.91,
+      "quarantine_both_agree": 0,
+      "quarantine_both_pct": 0.0,
+      "per_class_quarantine": {},
+      "model_exact_top1_reference": {
+        "ViT_S16": 0.9936,
+        "Swin_B224": 1.0,
+        "ConvNeXt_B224": 1.0,
+        "DG_Swin_B224": 0.9968
+      },
+      "top_10_suspects": [
+        {
+          "score": 0.6000000238418579,
+          "path": "/kaggle/input/datasets/nirmalsankalana/taiwan-tomato-leaves-dataset/data/Train/Late blight/Lb59.JPG",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.92,
+          "knn_pred": "healthy",
+          "knn_self": 0.0,
+          "both": false
+        },
+        {
+          "score": 0.5600000023841858,
+          "path": "/kaggle/input/datasets/nirmalsankalana/taiwan-tomato-leaves-dataset/data/Train/Late blight/Lb92.JPG",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.93,
+          "knn_pred": "healthy",
+          "knn_self": 0.07,
+          "both": false
+        },
+        {
+          "score": 0.5200000405311584,
+          "path": "/kaggle/input/datasets/nirmalsankalana/taiwan-tomato-leaves-dataset/data/Test/Late blight/Lb14.JPG",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.92,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.5200000405311584,
+          "path": "/kaggle/input/datasets/nirmalsankalana/taiwan-tomato-leaves-dataset/data/Train/Bacterial spot/Bs105.JPG",
+          "bbox": null,
+          "gt": "bacterial_spot",
+          "pred_4m": "bacterial_spot",
+          "conf_4m": 0.94,
+          "knn_pred": "healthy",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.5200000405311584,
+          "path": "/kaggle/input/datasets/nirmalsankalana/taiwan-tomato-leaves-dataset/data/Train/Late blight/Lb31.JPG",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.92,
+          "knn_pred": "bacterial_spot",
+          "knn_self": 0.13,
+          "both": false
+        },
+        {
+          "score": 0.5200000405311584,
+          "path": "/kaggle/input/datasets/nirmalsankalana/taiwan-tomato-leaves-dataset/data/Train/Late blight/Lb47.JPG",
+          "bbox": null,
+          "gt": "late_blight",
+          "pred_4m": "late_blight",
+          "conf_4m": 0.93,
+          "knn_pred": "bacterial_spot",
+          "knn_self": 0.13,
+          "both": false
+        }
+      ]
+    }
+  },
+  "clean_manifest_v1_counts": {
+    "TRAIN_balanced_orig": {
+      "n_clean_total": 43497,
+      "n_quarantined": 0,
+      "n_final_usable": 43497,
+      "by_label": {
+        "0": 5860,
+        "1": 4009,
+        "2": 4603,
+        "3": 5690,
+        "4": 3952,
+        "5": 3817,
+        "6": 4447,
+        "7": 3915,
+        "8": 7204
+      }
+    },
+    "TRAIN_CCMT_Ghana": {
+      "n_clean_total": 5294,
+      "n_quarantined": 9,
+      "n_final_usable": 5285,
+      "by_label": {
+        "-2": 768,
+        "-1": 1279,
+        "2": 461,
+        "6": 2272,
+        "8": 505
+      }
+    },
+    "TRAIN_Sylhet_BD_Full": {
+      "n_clean_total": 327,
+      "n_quarantined": 0,
+      "n_final_usable": 327,
+      "by_label": {
+        "-2": 28,
+        "0": 17,
+        "1": 103,
+        "2": 114,
+        "3": 65
+      }
+    },
+    "TRAIN_Sylhet_BD_Crop": {
+      "n_clean_total": 220,
+      "n_quarantined": 0,
+      "n_final_usable": 220,
+      "by_label": {
+        "-2": 6,
+        "0": 7,
+        "1": 21,
+        "2": 120,
+        "3": 62,
+        "4": 4
+      }
+    },
+    "TRAIN_Eng2026_E1_Target": {
+      "n_clean_total": 2079,
+      "n_quarantined": 21,
+      "n_final_usable": 2058,
+      "by_label": {
+        "0": 468,
+        "1": 681,
+        "2": 439,
+        "3": 256,
+        "8": 214
+      }
+    },
+    "TRAIN_SLIF_SriLanka": {
+      "n_clean_total": 888,
+      "n_quarantined": 0,
+      "n_final_usable": 888,
+      "by_label": {
+        "-2": 67,
+        "0": 21,
+        "1": 512,
+        "2": 44,
+        "3": 34,
+        "5": 198,
+        "6": 12
+      }
+    },
+    "HOLDOUT_plan_doc": {
+      "n_clean_total": 725,
+      "n_quarantined": 0,
+      "n_final_usable": 725,
+      "by_label": {
+        "0": 108,
+        "1": 86,
+        "2": 63,
+        "3": 106,
+        "4": 91,
+        "5": 54,
+        "6": 141,
+        "7": 2,
+        "8": 74
+      }
+    },
+    "HOLDOUT_FieldPlant_CM": {
+      "n_clean_total": 1210,
+      "n_quarantined": 0,
+      "n_final_usable": 1210,
+      "by_label": {
+        "-2": 762,
+        "-1": 355,
+        "2": 14,
+        "5": 13,
+        "8": 66
+      }
+    },
+    "HOLDOUT_PlantWild": {
+      "n_clean_total": 1881,
+      "n_quarantined": 0,
+      "n_final_usable": 1881,
+      "by_label": {
+        "0": 279,
+        "1": 339,
+        "2": 225,
+        "3": 275,
+        "4": 227,
+        "5": 188,
+        "6": 190,
+        "8": 158
+      }
+    },
+    "HOLDOUT_Eng2026_E2": {
+      "n_clean_total": 1325,
+      "n_quarantined": 1,
+      "n_final_usable": 1324,
+      "by_label": {
+        "1": 419,
+        "2": 463,
+        "3": 442
+      }
+    },
+    "HOLDOUT_Taiwan": {
+      "n_clean_total": 622,
+      "n_quarantined": 0,
+      "n_final_usable": 622,
+      "by_label": {
+        "-2": 308,
+        "0": 110,
+        "2": 106,
+        "3": 98
+      }
+    }
+  }
+}

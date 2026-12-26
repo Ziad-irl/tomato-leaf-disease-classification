@@ -1,0 +1,26 @@
+file,group,video,track_id,Z_cm,status,robot_pred,robot_conf,ens3_top1,ens3_p1,ens3_top2,ens3_p2,ood_mah_z,ood_cos_z,gate_decision
+test_2_ID_0007_Early_Blight.png,closeup_leaf,test_2,ID_0007,13.99,FROZEN_STABLE,Early Blight,0.7923,healthy,0.3743,late_blight,0.3666,-8.812,-2.168,REJECT_OOD_LOWCONF
+test_2_ID_0006_Late_Blight.png,closeup_leaf,test_2,ID_0006,11.04,FROZEN_STABLE,Late Blight,0.8195,late_blight,0.6698,bacterial_spot,0.1773,-6.121,-0.968,REJECT_OOD_LOWCONF
+test_2_ID_0008_Early_Blight.png,closeup_leaf,test_2,ID_0008,10.66,FROZEN_STABLE,Early Blight,0.8093,late_blight,0.9512,septoria_spot,0.0147,-1.944,0.488,ACCEPT
+test_2_ID_0009_Early_Blight.png,closeup_leaf,test_2,ID_0009,10.23,FROZEN_STABLE,Early Blight,0.7477,healthy,0.8683,late_blight,0.0496,-4.087,-1.237,REJECT_OOD_LOWCONF
+test_2_ID_0012_Early_Blight.png,closeup_leaf,test_2,ID_0012,7.57,FROZEN_STABLE,Early Blight,0.8627,early_blight,0.2194,late_blight,0.2169,-7.14,-2.591,REJECT_OOD_LOWCONF
+test_2_ID_0013_Early_Blight.png,closeup_leaf,test_2,ID_0013,9.21,FROZEN_STABLE,Early Blight,0.7999,septoria_spot,0.2537,early_blight,0.2059,-8.087,-3.263,REJECT_OOD_LOWCONF
+test_2_ID_0001_Late_Blight.png,far_background_fp,test_2,ID_0001,323.55,FROZEN_STABLE,Late Blight,0.7498,late_blight,0.2585,yellow_leaf_curl,0.1697,-12.881,-3.717,REJECT_DEPTH_Z>45
+test_2_ID_0003_Healthy.png,far_background_fp,test_2,ID_0003,17.4,TRACKING,Healthy,0.7553,late_blight,0.8094,bacterial_spot,0.0457,-3.244,-1.042,REJECT_OOD_LOWCONF
+test_2_ID_0005_Early_Blight.png,far_background_fp,test_2,ID_0005,13.87,TRACKING,Early Blight,0.7376,healthy,0.6853,late_blight,0.1355,-7.54,-1.659,REJECT_OOD_LOWCONF
+test_2_ID_0014_Early_Blight.png,far_background_fp,test_2,ID_0014,8.9,TRACKING,Early Blight,0.6929,bacterial_spot,0.4446,early_blight,0.1975,-5.666,-2.828,REJECT_OOD_LOWCONF
+test_3_ID_0004_Early_Blight.png,closeup_leaf,test_3,ID_0004,7.85,FROZEN_STABLE,Early Blight,0.8334,late_blight,0.6996,bacterial_spot,0.1175,-3.149,-1.236,REJECT_OOD_LOWCONF
+test_3_ID_0002_Late_Blight.png,closeup_leaf,test_3,ID_0002,8.64,FROZEN_STABLE,Late Blight,0.7942,late_blight,0.637,bacterial_spot,0.2027,-5.296,-1.185,REJECT_OOD_LOWCONF
+test_3_ID_0005_Early_Blight.png,closeup_leaf,test_3,ID_0005,7.07,FROZEN_STABLE,Early Blight,0.8403,healthy,0.3729,septoria_spot,0.2216,-7.51,-1.683,REJECT_OOD_LOWCONF
+test_3_ID_0011_Late_Blight.png,closeup_leaf,test_3,ID_0011,15.15,FROZEN_STABLE,Late Blight,0.7876,bacterial_spot,0.4458,late_blight,0.2699,-6.742,-1.88,REJECT_OOD_LOWCONF
+test_3_ID_0009_Early_Blight.png,closeup_leaf,test_3,ID_0009,10.27,FROZEN_STABLE,Early Blight,0.6984,late_blight,0.9495,bacterial_spot,0.0207,-2.67,0.303,ACCEPT
+test_3_ID_0008_Early_Blight.png,far_background_fp,test_3,ID_0008,15.8,TRACKING,Early Blight,0.6899,bacterial_spot,0.7051,late_blight,0.1346,-6.265,-1.816,REJECT_OOD_LOWCONF
+test_3_ID_0001_Healthy.png,far_background_fp,test_3,ID_0001,7.2,TRACKING,Healthy,0.5829,healthy,0.7292,early_blight,0.0761,-6.036,-1.669,REJECT_OOD_LOWCONF
+test_4_ID_0001_Early_Blight.png,closeup_leaf,test_4,ID_0001,18.99,FROZEN_STABLE,Early Blight,0.814,late_blight,0.6653,early_blight,0.1738,-5.17,-1.212,REJECT_OOD_LOWCONF
+test_4_ID_0007_Late_Blight.png,closeup_leaf,test_4,ID_0007,14.42,FROZEN_STABLE,Late Blight,0.5187,late_blight,0.413,septoria_spot,0.3257,-7.791,-1.839,REJECT_OOD_LOWCONF
+test_4_ID_0002_Early_Blight.png,closeup_leaf,test_4,ID_0002,19.79,FROZEN_STABLE,Early Blight,0.7555,healthy,0.2855,late_blight,0.2261,-8.694,-1.673,REJECT_OOD_LOWCONF
+test_4_ID_0010_Late_Blight.png,closeup_leaf,test_4,ID_0010,15.79,FROZEN_STABLE,Late Blight,0.6523,septoria_spot,0.4172,late_blight,0.312,-5.649,-1.577,REJECT_OOD_LOWCONF
+test_4_ID_0003_Early_Blight.png,closeup_leaf,test_4,ID_0003,29.44,FROZEN_STABLE,Early Blight,0.561,late_blight,0.5129,healthy,0.1804,-8.486,-1.608,REJECT_OOD_LOWCONF
+test_4_ID_0011_Late_Blight.png,closeup_leaf,test_4,ID_0011,16.28,FROZEN_STABLE,Late Blight,0.5533,bacterial_spot,0.6531,mosaic_virus,0.0973,-5.799,-2.24,REJECT_OOD_LOWCONF
+test_4_ID_0014_Late_Blight.png,closeup_leaf,test_4,ID_0014,14.11,FROZEN_STABLE,Late Blight,0.6156,early_blight,0.2296,bacterial_spot,0.2026,-8.189,-2.376,REJECT_OOD_LOWCONF
+test_4_ID_0001_Septoria_ceiling_fp.png,far_background_fp,test_4,ID_0001_sep,999.0,FAR_BG_FP,Septoria,0.8600,late_blight,0.3165,yellow_leaf_curl,0.2348,-10.341,-2.908,REJECT_DEPTH_Z>45

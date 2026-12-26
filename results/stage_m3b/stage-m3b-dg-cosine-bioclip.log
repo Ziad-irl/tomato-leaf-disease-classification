@@ -1,0 +1,48 @@
+[{"stream_name":"stdout","time":1.333089288,"data":"Installing open_clip_torch...\n"}
+,{"stream_name":"stdout","time":41.938303396,"data":"Stage M3b (DG-Cosine-BioCLIP ViT-B/16, freeze\u003c6) | Device=cuda (GPUs=2) | Batch=128 | Epochs=10\n"}
+,{"stream_name":"stdout","time":970.863375179,"data":"  Applied Soft-Viral [0.5 mosaic, 0.5 YLCV] fix to 169 SLIF-Tomato viral canopy train images!\n"}
+,{"stream_name":"stdout","time":970.914859364,"data":"Loading BioCLIP (hf-hub:imageomics/bioclip)...\n"}
+,{"stream_name":"stderr","time":971.089679877,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":980.195696699,"data":"  BioCLIP visual loaded | text_protos shape=(9, 512)\n"}
+,{"stream_name":"stdout","time":980.201591208,"data":"  Frozen 77 parameter tensors in BioCLIP visual (resblocks 0..5 + stem)\n"}
+,{"stream_name":"stdout","time":980.291891966,"data":"  BioCLIP-B/16 params: total=86.20M, trainable=42.93M (resblocks 0..5 frozen!)\n"}
+,{"stream_name":"stdout","time":1004.898528699,"data":"  [ZERO-SHOT BioCLIP, 0 train imgs] plan-doc=20.46% (Top2=38.0%) | Taiwan=12.10% (Top2=26.8%)\n"}
+,{"stream_name":"stdout","time":1389.840670791,"data":"Ep 01/10 | ce=1.0249 sc=3.9051 s=20.12 | RAW=79.39% (lab= 95.4 gh= 69.0 eng= 71.7 slif= 69.1 syl= 91.7) | SWAD=  n/a  | best=ep1_raw (385s)\n"}
+,{"stream_name":"stdout","time":1625.54371522,"data":"Ep 02/10 | ce=0.5782 sc=3.0126 s=20.02 | RAW=83.28% (lab= 98.0 gh= 74.4 eng= 76.6 slif= 71.5 syl= 95.8) | SWAD=  n/a  | best=ep2_raw (236s)\n"}
+,{"stream_name":"stdout","time":1830.353893199,"data":"Ep 03/10 | ce=0.5339 sc=2.8526 s=19.89 | RAW=88.30% (lab= 98.2 gh= 78.6 eng= 87.5 slif= 81.3 syl= 95.8) | SWAD=  n/a  | best=ep3_raw (205s)\n"}
+,{"stream_name":"stdout","time":2017.147490795,"data":"Ep 04/10 | ce=0.5104 sc=2.7882 s=19.82 | RAW=88.20% (lab= 98.6 gh= 77.3 eng= 83.9 slif= 85.4 syl= 95.8) | SWAD=  n/a  | best=ep3_raw (187s)\n"}
+,{"stream_name":"stdout","time":2196.013535212,"data":"Ep 05/10 | ce=0.4937 sc=2.7436 s=19.75 | RAW=89.07% (lab= 99.3 gh= 80.8 eng= 83.5 slif= 83.7 syl= 97.9) | SWAD=  n/a  | best=ep5_raw (179s)\n"}
+,{"stream_name":"stdout","time":2369.317223459,"data":"Ep 06/10 | ce=0.4791 sc=2.7032 s=19.69 | RAW=85.33% (lab= 99.0 gh= 83.9 eng= 79.9 slif= 80.5 syl= 83.3) | SWAD=  n/a  | best=ep5_raw (173s)\n"}
+,{"stream_name":"stdout","time":2564.025620665,"data":"Ep 07/10 | ce=0.4705 sc=2.6779 s=19.67 | RAW=87.20% (lab= 99.3 gh= 79.8 eng= 84.9 slif= 84.5 syl= 87.5) | SWAD=89.28% | best=ep7_swad(18) (195s)\n"}
+,{"stream_name":"stdout","time":2756.83279273,"data":"Ep 08/10 | ce=0.4621 sc=2.6621 s=19.66 | RAW=89.96% (lab= 99.3 gh= 83.4 eng= 85.5 slif= 87.8 syl= 93.8) | SWAD=89.29% | best=ep8_raw (193s)\n"}
+,{"stream_name":"stdout","time":2950.114645357,"data":"Ep 09/10 | ce=0.4534 sc=2.6440 s=19.65 | RAW=90.88% (lab= 99.4 gh= 84.5 eng= 86.5 slif= 86.2 syl= 97.9) | SWAD=89.84% | best=ep9_raw (193s)\n"}
+,{"stream_name":"stdout","time":3143.810047139,"data":"Ep 10/10 | ce=0.4535 sc=2.6436 s=19.65 | RAW=91.60% (lab= 99.4 gh= 85.0 eng= 87.8 slif= 87.8 syl= 97.9) | SWAD=89.94% | best=ep10_raw (194s)\n"}
+,{"stream_name":"stdout","time":3167.002557916,"data":"\n"}
+,{"stream_name":"stdout","time":3167.002590462,"data":"=== Running Universal 5-Region Strict Unseen Holdout Evaluation (Stage M3b BioCLIP) ===\n"}
+,{"stream_name":"stdout","time":3788.725733145,"data":"\n"}
+,{"stream_name":"stdout","time":3788.728647671,"data":"================================================================================================================\n"}
+,{"stream_name":"stdout","time":3788.72896662,"data":"STAGE M3b (DG-Cosine-BioCLIP ViT-B/16, 0% LEAKAGE) | Best=ep10_raw | Mean 5-Region Unseen Top-1 = 68.26% | MF1 = 0.6511\n"}
+,{"stream_name":"stdout","time":3788.729279785,"data":"================================================================================================================\n"}
+,{"stream_name":"stdout","time":3788.72964148,"data":"  HOLDOUT_plan_doc_raw743_1view    | Top1= 68.51% | Top2= 84.79% | MF1=0.6012 | ECE=0.1417 | Sel80= 76.3%\n"}
+,{"stream_name":"stdout","time":3788.72994944,"data":"  HOLDOUT_plan_doc_raw743_TTA8     | Top1= 68.91% | Top2= 84.79% | MF1=0.6053 | ECE=0.1281 | Sel80= 77.4%\n"}
+,{"stream_name":"stdout","time":3788.730255282,"data":"  HOLDOUT_FieldPlant_CM_Crop       | Top1= 48.43% | Top2= 63.44% | MF1=0.3423 | ECE=0.2592 | Sel80= 55.1% | +Blight=64.14%\n"}
+,{"stream_name":"stdout","time":3788.730558863,"data":"  HOLDOUT_FieldPlant_CM_Full       | Top1= 16.48% | Top2= 40.66% | MF1=0.2902 | ECE=0.5456 | Sel80= 16.7% | +Blight=64.91%\n"}
+,{"stream_name":"stdout","time":3788.73253972,"data":"  HOLDOUT_PlantWild_Global         | Top1= 53.64% | Top2= 74.59% | MF1=0.5398 | ECE=0.2478 | Sel80= 58.8%\n"}
+,{"stream_name":"stdout","time":3788.732556656,"data":"  HOLDOUT_Eng2026_E2               | Top1= 73.19% | Top2= 90.33% | MF1=0.7878 | ECE=0.1176 | Sel80= 80.8%\n"}
+,{"stream_name":"stdout","time":3788.732561354,"data":"  HOLDOUT_Taiwan_ID                | Top1= 97.13% | Top2=100.00% | MF1=0.9805 | ECE=0.0529 | Sel80=100.0%\n"}
+,{"stream_name":"stdout","time":3788.732565766,"data":"\n"}
+,{"stream_name":"stdout","time":3788.732570027,"data":"OOD Unknown-Disease AUROC:\n"}
+,{"stream_name":"stdout","time":3788.732592294,"data":"  OOD_CCMT_Ghana_Verticillium      | MSP=0.6805 | Energy=0.4393 | CosProto=0.4995 | Mahal=0.6302\n"}
+,{"stream_name":"stdout","time":3788.732597098,"data":"  OOD_SLIF_SriLanka_WiltMildew     | MSP=0.6013 | Energy=0.3460 | CosProto=0.3838 | Mahal=0.6651\n"}
+,{"stream_name":"stdout","time":3788.732601254,"data":"  OOD_Sylhet_BD_TargetBlack        | MSP=0.6629 | Energy=0.4710 | CosProto=0.4643 | Mahal=0.5260\n"}
+,{"stream_name":"stdout","time":3788.732605472,"data":"  OOD_UNSEEN_Taiwan_3Diseases      | MSP=0.7428 | Energy=0.3568 | CosProto=0.3828 | Mahal=0.7443\n"}
+,{"stream_name":"stdout","time":3788.732609717,"data":"  OOD_UNSEEN_FieldPlant_CM         | MSP=0.6069 | Energy=0.3921 | CosProto=0.4083 | Mahal=0.5913\n"}
+,{"stream_name":"stdout","time":3788.737374235,"data":"\n"}
+,{"stream_name":"stdout","time":3788.737573843,"data":"Saved stage_m3b_summary.json \u0026 best_stage_m3b_dg_bioclip.pth in 3747.1s.\n"}
+,{"stream_name":"stderr","time":3798.690738544,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3798.690767634,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3798.972846477,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3798.97287554,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3799.859307677,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3801.213413085,"data":"[NbConvertApp] Writing 546600 bytes to __results__.html\n"}
+]

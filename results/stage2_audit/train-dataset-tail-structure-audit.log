@@ -1,0 +1,85 @@
+[{"stream_name":"stdout","time":2.5256865680000002,"data":"TRAIN: /kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only\n"}
+,{"stream_name":"stdout","time":2.525963323,"data":"TEST : /kaggle/input/datasets/mohamedgwad/plan-doc/plantDoc\n"}
+,{"stream_name":"stdout","time":2.525978586,"data":"Sibling dirs in balanced-classifier-plantdoc: ['matching classes only']\n"}
+,{"stream_name":"stdout","time":50.577165233,"data":"Hashed 725 plan-doc test images in 48.5s.\n"}
+,{"stream_name":"stdout","time":67.823629756,"data":"\n"}
+,{"stream_name":"stdout","time":67.823695299,"data":"[bacterial_spot] total=17877\n"}
+,{"stream_name":"stdout","time":67.823703804,"data":"  first_3 : ['bacterial_spot_aug_006450.jpg', 'bacterial_spot_aug_006451.jpg', 'bacterial_spot_aug_006452.jpg']\n"}
+,{"stream_name":"stdout","time":67.823710934,"data":"  last_5  : ['bacterial_spot_v64_006445.jpg', 'bacterial_spot_v64_006446.jpg', 'bacterial_spot_v64_006447.jpg', 'bacterial_spot_v64_006448.jpg', 'bacterial_spot_v64_006449.jpg']\n"}
+,{"stream_name":"stdout","time":67.823718236,"data":"  first85 patterns: [('bacterial_spot_aug_N', 11504), ('bacterial_spot_vN_N', 3691)]\n"}
+,{"stream_name":"stdout","time":67.823725373,"data":"  last15  patterns: [('bacterial_spot_vN_N', 2682)]\n"}
+,{"stream_name":"stdout","time":67.823732211,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.364, 0.394, 0.318], 'rgb_std': [0.19, 0.174, 0.174]}\n"}
+,{"stream_name":"stdout","time":67.823739199,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.359, 0.387, 0.313], 'rgb_std': [0.2, 0.189, 0.186]}\n"}
+,{"stream_name":"stdout","time":83.048005242,"data":"\n"}
+,{"stream_name":"stdout","time":83.048049235,"data":"[early_blight] total=17840\n"}
+,{"stream_name":"stdout","time":83.048055447,"data":"  first_3 : ['early_blight_aug_004956.jpg', 'early_blight_aug_004957.jpg', 'early_blight_aug_004958.jpg']\n"}
+,{"stream_name":"stdout","time":83.048061535,"data":"  last_5  : ['early_blight_v64_004951.jpg', 'early_blight_v64_004952.jpg', 'early_blight_v64_004953.jpg', 'early_blight_v64_004954.jpg', 'early_blight_v64_004955.jpg']\n"}
+,{"stream_name":"stdout","time":83.04806538,"data":"  first85 patterns: [('early_blight_aug_N', 12976), ('early_blight_vN_N', 2188)]\n"}
+,{"stream_name":"stdout","time":83.048068541,"data":"  last15  patterns: [('early_blight_vN_N', 2676)]\n"}
+,{"stream_name":"stdout","time":83.048071733,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.404, 0.424, 0.376], 'rgb_std': [0.196, 0.18, 0.208]}\n"}
+,{"stream_name":"stdout","time":83.048075009,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.406, 0.42, 0.371], 'rgb_std': [0.198, 0.183, 0.213]}\n"}
+,{"stream_name":"stdout","time":98.905574345,"data":"\n"}
+,{"stream_name":"stdout","time":98.905619234,"data":"[healthy] total=17907\n"}
+,{"stream_name":"stdout","time":98.90562517,"data":"  first_3 : ['healthy_aug_005410.jpg', 'healthy_aug_005411.jpg', 'healthy_aug_005412.jpg']\n"}
+,{"stream_name":"stdout","time":98.905629615,"data":"  last_5  : ['healthy_v64_005405.jpg', 'healthy_v64_005406.jpg', 'healthy_v64_005407.jpg', 'healthy_v64_005408.jpg', 'healthy_v64_005409.jpg']\n"}
+,{"stream_name":"stdout","time":98.90563459,"data":"  first85 patterns: [('healthy_aug_N', 12550), ('healthy_vN_N', 2670)]\n"}
+,{"stream_name":"stdout","time":98.905638702,"data":"  last15  patterns: [('healthy_vN_N', 2687)]\n"}
+,{"stream_name":"stdout","time":98.905643051,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.448, 0.476, 0.423], 'rgb_std': [0.171, 0.174, 0.185]}\n"}
+,{"stream_name":"stdout","time":98.905648277,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.446, 0.472, 0.424], 'rgb_std': [0.192, 0.197, 0.207]}\n"}
+,{"stream_name":"stdout","time":114.393625752,"data":"\n"}
+,{"stream_name":"stdout","time":114.393668195,"data":"[late_blight] total=17744\n"}
+,{"stream_name":"stdout","time":114.393674857,"data":"  first_3 : ['late_blight_aug_006756.jpg', 'late_blight_aug_006757.jpg', 'late_blight_aug_006758.jpg']\n"}
+,{"stream_name":"stdout","time":114.393680628,"data":"  last_5  : ['late_blight_v64_006751.jpg', 'late_blight_v64_006752.jpg', 'late_blight_v64_006753.jpg', 'late_blight_v64_006754.jpg', 'late_blight_v64_006755.jpg']\n"}
+,{"stream_name":"stdout","time":114.393685704,"data":"  first85 patterns: [('late_blight_aug_N', 11141), ('late_blight_vN_N', 3941)]\n"}
+,{"stream_name":"stdout","time":114.393691136,"data":"  last15  patterns: [('late_blight_vN_N', 2662)]\n"}
+,{"stream_name":"stdout","time":114.393694634,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.384, 0.398, 0.344], 'rgb_std': [0.185, 0.182, 0.185]}\n"}
+,{"stream_name":"stdout","time":114.393698008,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.399, 0.418, 0.352], 'rgb_std': [0.2, 0.196, 0.201]}\n"}
+,{"stream_name":"stdout","time":130.002895398,"data":"\n"}
+,{"stream_name":"stdout","time":130.002955113,"data":"[leaf_mold] total=17868\n"}
+,{"stream_name":"stdout","time":130.002962576,"data":"  first_3 : ['leaf_mold_aug_005038.jpg', 'leaf_mold_aug_005039.jpg', 'leaf_mold_aug_005040.jpg']\n"}
+,{"stream_name":"stdout","time":130.002967502,"data":"  last_5  : ['leaf_mold_v64_005033.jpg', 'leaf_mold_v64_005034.jpg', 'leaf_mold_v64_005035.jpg', 'leaf_mold_v64_005036.jpg', 'leaf_mold_v64_005037.jpg']\n"}
+,{"stream_name":"stdout","time":130.002972536,"data":"  first85 patterns: [('leaf_mold_aug_N', 12898), ('leaf_mold_vN_N', 2289)]\n"}
+,{"stream_name":"stdout","time":130.002977027,"data":"  last15  patterns: [('leaf_mold_vN_N', 2681)]\n"}
+,{"stream_name":"stdout","time":130.002981514,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.389, 0.414, 0.379], 'rgb_std': [0.175, 0.161, 0.189]}\n"}
+,{"stream_name":"stdout","time":130.002986345,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.399, 0.421, 0.394], 'rgb_std': [0.182, 0.171, 0.201]}\n"}
+,{"stream_name":"stdout","time":145.787140719,"data":"\n"}
+,{"stream_name":"stdout","time":145.787188379,"data":"[mosaic_virus] total=17899\n"}
+,{"stream_name":"stdout","time":145.787194035,"data":"  first_3 : ['mosaic_virus_aug_003913.jpg', 'mosaic_virus_aug_003914.jpg', 'mosaic_virus_aug_003915.jpg']\n"}
+,{"stream_name":"stdout","time":145.787198069,"data":"  last_5  : ['mosaic_virus_v64_003908.jpg', 'mosaic_virus_v64_003909.jpg', 'mosaic_virus_v64_003910.jpg', 'mosaic_virus_v64_003911.jpg', 'mosaic_virus_v64_003912.jpg']\n"}
+,{"stream_name":"stdout","time":145.787201565,"data":"  first85 patterns: [('mosaic_virus_aug_N', 14025), ('mosaic_virus_vN_N', 1189)]\n"}
+,{"stream_name":"stdout","time":145.787204839,"data":"  last15  patterns: [('mosaic_virus_vN_N', 2685)]\n"}
+,{"stream_name":"stdout","time":145.787208081,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.425, 0.462, 0.35], 'rgb_std': [0.201, 0.209, 0.167]}\n"}
+,{"stream_name":"stdout","time":145.787212563,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.442, 0.477, 0.374], 'rgb_std': [0.215, 0.219, 0.19]}\n"}
+,{"stream_name":"stdout","time":161.301174629,"data":"\n"}
+,{"stream_name":"stdout","time":161.30122457,"data":"[septoria_spot] total=17722\n"}
+,{"stream_name":"stdout","time":161.301229646,"data":"  first_3 : ['septoria_spot_aug_005205.jpg', 'septoria_spot_aug_005206.jpg', 'septoria_spot_aug_005207.jpg']\n"}
+,{"stream_name":"stdout","time":161.301253316,"data":"  last_5  : ['septoria_spot_v64_005200.jpg', 'septoria_spot_v64_005201.jpg', 'septoria_spot_v64_005202.jpg', 'septoria_spot_v64_005203.jpg', 'septoria_spot_v64_005204.jpg']\n"}
+,{"stream_name":"stdout","time":161.301256463,"data":"  first85 patterns: [('septoria_spot_aug_N', 12677), ('septoria_spot_vN_N', 2386)]\n"}
+,{"stream_name":"stdout","time":161.301259024,"data":"  last15  patterns: [('septoria_spot_vN_N', 2659)]\n"}
+,{"stream_name":"stdout","time":161.301261712,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.462, 0.486, 0.399], 'rgb_std': [0.186, 0.174, 0.199]}\n"}
+,{"stream_name":"stdout","time":161.301264627,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.458, 0.479, 0.402], 'rgb_std': [0.192, 0.179, 0.21]}\n"}
+,{"stream_name":"stdout","time":176.912354871,"data":"\n"}
+,{"stream_name":"stdout","time":176.912395021,"data":"[spider_mites] total=17995\n"}
+,{"stream_name":"stdout","time":176.912401609,"data":"  first_3 : ['spider_mites_aug_004279.jpg', 'spider_mites_aug_004280.jpg', 'spider_mites_aug_004281.jpg']\n"}
+,{"stream_name":"stdout","time":176.912407314,"data":"  last_5  : ['spider_mites_v64_004274.jpg', 'spider_mites_v64_004275.jpg', 'spider_mites_v64_004276.jpg', 'spider_mites_v64_004277.jpg', 'spider_mites_v64_004278.jpg']\n"}
+,{"stream_name":"stdout","time":176.912411527,"data":"  first85 patterns: [('spider_mites_aug_N', 13720), ('spider_mites_vN_N', 1575)]\n"}
+,{"stream_name":"stdout","time":176.912414907,"data":"  last15  patterns: [('spider_mites_vN_N', 2700)]\n"}
+,{"stream_name":"stdout","time":176.912418206,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.393, 0.393, 0.34], 'rgb_std': [0.204, 0.185, 0.196]}\n"}
+,{"stream_name":"stdout","time":176.912421499,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.406, 0.405, 0.353], 'rgb_std': [0.212, 0.193, 0.208]}\n"}
+,{"stream_name":"stdout","time":192.4431165,"data":"\n"}
+,{"stream_name":"stdout","time":192.443147166,"data":"[yellow_leaf_curl] total=17941\n"}
+,{"stream_name":"stdout","time":192.44315165,"data":"  first_3 : ['yellow_leaf_curl_aug_007348.jpg', 'yellow_leaf_curl_aug_007349.jpg', 'yellow_leaf_curl_aug_007350.jpg']\n"}
+,{"stream_name":"stdout","time":192.443155435,"data":"  last_5  : ['yellow_leaf_curl_v64_007343.jpg', 'yellow_leaf_curl_v64_007344.jpg', 'yellow_leaf_curl_v64_007345.jpg', 'yellow_leaf_curl_v64_007346.jpg', 'yellow_leaf_curl_v64_007347.jpg']\n"}
+,{"stream_name":"stdout","time":192.443161442,"data":"  first85 patterns: [('yellow_leaf_curl_aug_N', 10629), ('yellow_leaf_curl_vN_N', 4620)]\n"}
+,{"stream_name":"stdout","time":192.443166386,"data":"  last15  patterns: [('yellow_leaf_curl_vN_N', 2692)]\n"}
+,{"stream_name":"stdout","time":192.443171268,"data":"  head85 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.425, 0.454, 0.337], 'rgb_std': [0.163, 0.145, 0.177]}\n"}
+,{"stream_name":"stdout","time":192.443176591,"data":"  tail15 stats: {'n_sampled': 150, 'plan_doc_dhash_hits': 0, 'rgb_mean': [0.415, 0.45, 0.33], 'rgb_std': [0.171, 0.154, 0.186]}\n"}
+,{"stream_name":"stdout","time":192.444551193,"data":"\n"}
+,{"stream_name":"stdout","time":192.444586195,"data":"Audit complete in 190.3s.\n"}
+,{"stream_name":"stderr","time":195.592329825,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":195.592367514,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":195.999305378,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":195.999346812,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":198.340453377,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":199.736618663,"data":"[NbConvertApp] Writing 304829 bytes to __results__.html\n"}
+]

@@ -1,0 +1,55 @@
+[{"stream_name":"stdout","time":19.878442557,"data":"torch 2.11.0+cu130 | timm 1.0.30 | GPUs: 2 ['Tesla T4', 'Tesla T4'] | global BS=64\n"}
+,{"stream_name":"stdout","time":20.197977217,"data":"Located roots in 0.6s:\n"}
+,{"stream_name":"stdout","time":20.198007942,"data":"  TRAIN: /kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc/matching classes only\n"}
+,{"stream_name":"stdout","time":20.198023538,"data":"  TEST : /kaggle/input/datasets/mohamedgwad/plan-doc/plantDoc\n"}
+,{"stream_name":"stdout","time":27.765065253,"data":"Source-stratified split: v64_train=43809, aug_train=100912, v64_val=4864\n"}
+,{"stream_name":"stderr","time":29.314221905,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":33.727877174,"data":"Model: vit_base_patch14_reg4_dinov2.lvd142m | img_size=252 | params=85,786,377 (85.79M)\n"}
+,{"stream_name":"stdout","time":34.060644927,"data":"\n"}
+,{"stream_name":"stdout","time":34.060683417,"data":"=== Phase 1: Frozen-Backbone Head Warmup (1 epoch on _v64_) ===\n"}
+,{"stream_name":"stdout","time":903.672795709,"data":"Warmup Ep 0 | tr_loss=1.3060 acc=0.6625 | val_loss=0.5363 acc=0.8734 | 870s\n"}
+,{"stream_name":"stdout","time":903.688779625,"data":"\n"}
+,{"stream_name":"stdout","time":903.688805149,"data":"=== Phase 2: Full Fine-Tuning with LLRD=0.85 (6 epochs, 72000 imgs/ep) ===\n"}
+,{"stream_name":"stdout","time":1704.697097532,"data":"Ep 1/6 | tr_loss=0.7133 acc=0.9229 | val_loss=0.1525 acc=0.9766 | ema_loss=0.1284 acc=0.9751 | 801s * saved (EMA)\n"}
+,{"stream_name":"stdout","time":2498.059688315,"data":"Ep 2/6 | tr_loss=0.5498 acc=0.9765 | val_loss=0.1220 acc=0.9885 | ema_loss=0.0812 acc=0.9893 | 793s * saved (EMA)\n"}
+,{"stream_name":"stdout","time":3290.536267692,"data":"Ep 3/6 | tr_loss=0.5245 acc=0.9851 | val_loss=0.1110 acc=0.9916 | ema_loss=0.0914 acc=0.9930 | 792s\n"}
+,{"stream_name":"stdout","time":4079.283530649,"data":"Ep 4/6 | tr_loss=0.5082 acc=0.9914 | val_loss=0.1016 acc=0.9953 | ema_loss=0.0967 acc=0.9953 | 789s\n"}
+,{"stream_name":"stdout","time":4865.408712429,"data":"Ep 5/6 | tr_loss=0.4979 acc=0.9952 | val_loss=0.1007 acc=0.9959 | ema_loss=0.0989 acc=0.9965 | 786s\n"}
+,{"stream_name":"stdout","time":5649.243913438,"data":"Ep 6/6 | tr_loss=0.4937 acc=0.9968 | val_loss=0.1007 acc=0.9963 | ema_loss=0.1001 acc=0.9963 | 784s\n"}
+,{"stream_name":"stdout","time":5649.517400109,"data":"\n"}
+,{"stream_name":"stdout","time":5649.517429645,"data":"Saved best checkpoint (ep2_ema, val_loss=0.0812) to /kaggle/working/best_stage2b_dinov2.pth\n"}
+,{"stream_name":"stdout","time":5649.517435677,"data":"\n"}
+,{"stream_name":"stdout","time":5649.517439843,"data":"================ STAGE 2b: HELD-OUT PLAN-DOC EVALUATION (n=743) ================\n"}
+,{"stream_name":"stdout","time":5702.957260732,"data":"[Stage2b_1view         ] Top1=63.80% | Top2=83.45% | wF1=0.6058 | mF1(8)=0.5955 | bact= 14.5% | ylcv= 20.0% | ECE=0.1073 | hiErr=25.3%\n"}
+,{"stream_name":"stdout","time":5702.969696111,"data":"[Stage2b_TTA2_HFlip    ] Top1=63.66% | Top2=83.98% | wF1=0.6003 | mF1(8)=0.5925 | bact= 11.8% | ylcv= 18.7% | ECE=0.1141 | hiErr=25.6%\n"}
+,{"stream_name":"stdout","time":5702.982035891,"data":"[Stage2b_TTA6_MS       ] Top1=63.53% | Top2=83.71% | wF1=0.5959 | mF1(8)=0.5856 | bact= 10.9% | ylcv= 16.0% | ECE=0.1069 | hiErr=24.0%\n"}
+,{"stream_name":"stdout","time":5702.994856892,"data":"[Stage2b_TTA8_MSFull   ] Top1=64.20% | Top2=83.98% | wF1=0.5997 | mF1(8)=0.5921 | bact=  9.1% | ylcv= 17.3% | ECE=0.0976 | hiErr=21.1%\n"}
+,{"stream_name":"stdout","time":5703.006923053,"data":"[Stage2b_TTA12_5Crop   ] Top1=63.26% | Top2=83.58% | wF1=0.5891 | mF1(8)=0.5801 | bact=  8.2% | ylcv= 14.7% | ECE=0.1022 | hiErr=19.4%\n"}
+,{"stream_name":"stdout","time":5703.020055114,"data":"[Stage2b_TTA18_Logit   ] Top1=63.53% | Top2=83.71% | wF1=0.5923 | mF1(8)=0.5851 | bact=  7.3% | ylcv= 17.3% | ECE=0.1013 | hiErr=21.0%\n"}
+,{"stream_name":"stdout","time":5703.027763173,"data":"\n"}
+,{"stream_name":"stdout","time":5703.027779857,"data":"--- Stage 2b (Fixed DINOv2-B/14-reg4 + TTA6) Classification Report ---\n"}
+,{"stream_name":"stdout","time":5703.027784936,"data":"                  precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":5703.027788949,"data":"\n"}
+,{"stream_name":"stdout","time":5703.027792782,"data":"  bacterial_spot     0.4000    0.1091    0.1714       110\n"}
+,{"stream_name":"stdout","time":5703.027796562,"data":"    early_blight     0.5776    0.7614    0.6569        88\n"}
+,{"stream_name":"stdout","time":5703.027800559,"data":"         healthy     0.7966    0.7460    0.7705        63\n"}
+,{"stream_name":"stdout","time":5703.027804093,"data":"     late_blight     0.7955    0.9459    0.8642       111\n"}
+,{"stream_name":"stdout","time":5703.027807567,"data":"       leaf_mold     0.8611    0.6813    0.7607        91\n"}
+,{"stream_name":"stdout","time":5703.027810956,"data":"    mosaic_virus     0.3545    0.7222    0.4756        54\n"}
+,{"stream_name":"stdout","time":5703.027814271,"data":"   septoria_spot     0.6095    0.8591    0.7131       149\n"}
+,{"stream_name":"stdout","time":5703.027825972,"data":"    spider_mites     0.0000    0.0000    0.0000         2\n"}
+,{"stream_name":"stdout","time":5703.027828641,"data":"yellow_leaf_curl     0.9231    0.1600    0.2727        75\n"}
+,{"stream_name":"stdout","time":5703.027830844,"data":"\n"}
+,{"stream_name":"stdout","time":5703.027832954,"data":"        accuracy                         0.6353       743\n"}
+,{"stream_name":"stdout","time":5703.027835198,"data":"       macro avg     0.5909    0.5539    0.5206       743\n"}
+,{"stream_name":"stdout","time":5703.027837523,"data":"    weighted avg     0.6607    0.6353    0.5959       743\n"}
+,{"stream_name":"stdout","time":5703.027839935,"data":"\n"}
+,{"stream_name":"stdout","time":5703.658556654,"data":"\n"}
+,{"stream_name":"stdout","time":5703.658591512,"data":"Stage 2b finished completely in 94.7 min!\n"}
+,{"stream_name":"stderr","time":5711.137643734,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5711.137671541,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5711.359411953,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5711.359437888,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5712.114675122,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5713.146693343,"data":"[NbConvertApp] Writing 432655 bytes to __results__.html\n"}
+]

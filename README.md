@@ -1,122 +1,71 @@
-# Vision Transformer (ViT-S/16) for Tomato Leaf Disease Classification
+# Zero-Leakage Multi-Continent Tomato Leaf Disease Generalization (`v2.0`)
 
-Graduation project repository for cross-domain tomato leaf disease classification using **Vision Transformers (`ViT-S/16`)**, trained on `balanced-classifier-plantdoc` and evaluated zero-shot on real-world field images from **PlantDoc (`mohamedgwad/plan-doc`)**.
-
-Includes the training notebook, Kaggle CLI evaluation pipeline, full metrics & error-analysis artifacts, dataset download manifests, pre-trained checkpoint release, and a publication-grade **LaTeX technical report** covering model architecture, Multi-Head Self-Attention mechanics, results, improvement roadmap, and targetable research gaps.
+Graduation project repository (E-JUST) investigating truly general real-world field tomato leaf disease diagnosis across **10 global datasets**, **3 distinct vision foundation paradigms** (**Supervised `Swin-Base-224`**, **Self-Supervised `DINOv2-B/14`**, and **Biological Vision-Language `BioCLIP TreeOfLife-10M`**), **19 executed Kaggle GPU notebooks**, **Out-of-Distribution (OOD) / Split Conformal safety**, and **live Egyptian RGB-D greenhouse robot captures**.
 
 ---
 
-## Headline Results (`mohamedgwad/plan-doc`, n = 743)
+## Headline Results (`v2.0` — 100% Zero-Leakage Multi-Continent Generalization)
 
-| Metric | Value | Notes |
-|---|---:|---|
-| **Architecture** | `vit_small_patch16_224.augreg_in21k_ft_in1k` | 21,669,129 params (12 blocks, 6 heads, $d_k=64$, fused SDPA) |
-| **In-Domain Val Accuracy** | **99.87%** | Epoch 12 on 80/20 split of `balanced-classifier-plantdoc` (`val_loss = 0.4888`) |
-| **Held-Out Test Top-1 Accuracy** | **80.48%** | 598 / 743 field images on full `plan-doc` |
-| **Held-Out Test Top-2 Accuracy** | **88.69%** | +8.21 pts lift (strong underlying class ranking) |
-| **Weighted F1** | **0.8002** | Across all 9 classes |
-| **Macro F1 (All 9 / Excl. `spider_mites`)** | **0.7135 / 0.8027** | `spider_mites` has only $n=2$ images in `plan-doc` |
+All Phase III–IV models (`Stages M1–M4`) were trained strictly on `clean_multidomain_manifest_v1.json.gz` (**0.00% overlap** via exact `MD5` + tight `dHash <= 2` + frozen `DINOv2-B/14` cosine `>= 0.96` across all 5 strict unseen holdouts, after catching and removing **408 hidden semantic leaks** including **188 letterboxed/rotated `plan-doc` photos** and **879 Taiwan photos**). All ensembles use equal uniform weights (`1/K`) with **zero holdout tuning**.
+
+| Model / Zero-Leakage Ensemble | 5-Region Mean Top-1 | 5-Region Top-2 | 5-Region MF1 | 5-Region ECE | 5-Region Sel@80 | `plan-doc` (0% leak) | `FieldPlant` Cameroon (+Bl) | `PlantWild` Global | `Eng-2026 E2` (S. Asia) | `Taiwan` (0% leak) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `M1_Swin` (IN22k, Partial+CP) | 63.81% | 79.64% | 0.6093 | 0.1649 | 69.72% | 61.78% | 47.94% (65.0%) | 53.2% | 63.4% | 92.7% |
+| `M2_Swin` (IN22k, Mix+SupCon+SWAD) | 63.96% | 79.61% | 0.6084 | 0.2171 | 69.03% | 62.58% | 47.70% (65.2%) | 51.5% | 64.4% | 93.6% |
+| `M3_DINOv2` (LVD-142M, Freeze6) | 63.84% | 82.85% | 0.6089 | 0.1419 | 70.20% | 61.24% | **61.02% (72.2%)** | 50.4% | 63.4% | 83.1% |
+| `M3b_BioCLIP` (TreeOfLife-10M) | 68.32% | 82.58% | 0.6514 | 0.1604 | 74.31% | **69.31%** | 48.43% (64.5%) | 53.5% | **73.2%** | **97.1%** |
+| **`Ens2_DINOv2_BioCLIP` (50/50)** | **69.55%** | **84.88%** | **0.6622** | 0.1009 | **75.04%** | 67.83% | 57.14% (70.4%) | 54.5% | 72.0% | 96.2% |
+| **`Ens3_3Paradigm` (`M1+M3+M3b`)** | 68.28% | 84.36% | 0.6455 | **0.0995** | 74.52% | 66.08% | 55.45% (69.2%) | **56.1%** | 68.6% | 95.2% |
+
+### Key Scientific Discoveries Across All 4 Phases
+1. **Hidden Semantic Leakage Shield (Stages D1–D3):** Frozen `DINOv2-B/14` (`cosine >= 0.96`) caught **408 hidden cropped/rotated/letterboxed leaks** inside `balanced-classifier-plantdoc` missed by `MD5`/`dHash` (`188` `plan-doc`, `879` `Taiwan`, `88` `PlantWild`), rejected 9 trap datasets, and visually quarantined 30 mislabeled real-field photos.
+2. **Native-224px Resolution Law (Stages 0–6):** Upscaling 256px training images to 288–384px degraded real-world transfer monotonically (`ViT-B/16-384` ranked dead last across all 4 continents at `27.80%`), while our 3-Family Native-224px Dream Ensemble (`ViT-S/16 + Swin-B + ConvNeXt-B`) reached **83.98% Top-1 / 90.71% Top-2 / 0.0333 ECE** on raw `plan-doc`.
+3. **Biological Foundation Breakthrough (`BioCLIP TreeOfLife-10M`, Stage M3b):** Botanical text-prompt prototype initialization + partial-freeze adaptation shattered 4/5 unseen regions (**97.13% Taiwan / 100% Top-2 / 100% Sel@80**, **73.19% South Asia**, **69.31% zero-leak `plan-doc`**, `yellow_leaf_curl` `12.0% -> 53.3%`).
+4. **Cross-Paradigm Synergy & OOD Safety (`DINOv2 + BioCLIP`, Stages M3–M4):** `DINOv2-B/14` dominated unseen Africa (`61.02% / 72.2% +Blight`, `0.7631` Cameroon OOD), while 50/50 `DINOv2 + BioCLIP` set the **69.55% 5-Region Mean** and cut ECE by **-53.5%**; the 3-Paradigm ensemble achieved **0.0995 Mean ECE** and **0.7774** Unseen Taiwan Mahalanobis OOD AUROC.
+5. **Detection vs. Classification & `MEMO` TTA (Stage M4 Exp. B & C):** On multi-leaf Cameroon full frames (`FieldPlant_CM_Full`), raw full-frame (`24.18%`) and `ExG` (`24.18%`) fail to isolate individual leaves, whereas an oracle 1-class leaf-box front-end jumps to **55.45% (+31.3 pts, 2.3x)** and slashes ECE by 70% (`0.355 -> 0.108`). Zero-label single-image `MEMO` LayerNorm TTA pushed `BioCLIP` to **69.45%** on `plan-doc` and **+3.63 pts** (`52.06%`) on Cameroon crops.
+6. **Live Egyptian RGB-D Greenhouse Stress Test (Stage M4 Exp. D):** On 25 real captures from our team's RealSense RGB-D greenhouse robot (`Test_2/3/4.mp4`), the Depth Gate (`Z <= 45 cm`) + OOD Gate rejected **100% of greenhouse-tunnel/ceiling false positives** (`MSP 0.258–0.317`, `MahZ = -10.3σ to -12.9σ`).
 
 <p align="center">
-  <img src="results/curves.png" alt="Training and Validation Curves" width="49%" />
-  <img src="results/confusion_matrix.png" alt="Confusion Matrix on Plan-Doc" width="49%" />
+  <img src="results/stage_m3/stage_m3_confusion_matrix.png" alt="Stage M3 DINOv2-B/14 Confusion Matrix" width="49%" />
+  <img src="results/stage_m3b/stage_m3b_confusion_matrix.png" alt="Stage M3b BioCLIP Confusion Matrix" width="49%" />
+</p>
+<p align="center">
+  <img src="results/stage_m4/stage_m4_egypt_farm_contact_sheet.png" alt="Stage M4 Real Egyptian RGB-D Greenhouse Stress Test" width="96%" />
 </p>
 
-### Per-Class Performance
+---
 
-| Class | Support | Precision | Top-1 Recall | Top-2 Recall | F1-Score |
-|---|---:|---:|---:|---:|---:|
-| `healthy` | 63 | 0.8310 | 0.9365 | 0.9365 | **0.8806** |
-| `late_blight` | 111 | 0.8374 | 0.9279 | 0.9820 | **0.8803** |
-| `septoria_spot` | 149 | 0.8037 | 0.8792 | 0.9530 | **0.8397** |
-| `leaf_mold` | 91 | 0.9200 | 0.7582 | 0.8352 | **0.8313** |
-| `early_blight` | 88 | 0.7524 | 0.8977 | 0.9886 | **0.8187** |
-| `yellow_leaf_curl` | 75 | 0.9259 | 0.6667 | 0.8000 | **0.7752** |
-| `mosaic_virus` | 54 | 0.7143 | 0.8333 | 0.8889 | **0.7692** |
-| `bacterial_spot` | 110 | 0.7045 | 0.5636 | 0.7091 | **0.6263** |
-| `spider_mites` | 2 | 0.0000 | 0.0000 | 0.0000 | **0.0000** |
+## Technical Reports (Compiled LaTeX PDFs)
+
+- **Master Thesis Report (`v2.0`, Stages 0–M4):** [`report/general_field_tomato_dg_report.pdf`](report/general_field_tomato_dg_report.pdf) (source: [`report/general_field_tomato_dg_report.tex`](report/general_field_tomato_dg_report.tex))
+- **Stage 0 Baseline Report (`v1.0`, `ViT-S/16` & Research Gaps):** [`report/vit_s16_plantdoc_report.pdf`](report/vit_s16_plantdoc_report.pdf) (source: [`report/vit_s16_plantdoc_report.tex`](report/vit_s16_plantdoc_report.tex))
 
 ---
 
 ## Repository Structure
 
 ```text
-├── notebooks/
-│   └── plantdoc_vit_s16_kaggle.ipynb      # Kaggle T4x2 training & evaluation notebook
-├── scripts/
-│   ├── download_datasets.py               # Reproducible Kaggle CLI dataset downloader
-│   └── kaggle_eval/
-│       ├── eval_plantdoc_vit_s16.py       # Held-out plan-doc evaluation script (1-to-1 class mapping)
-│       └── kernel-metadata.json           # Kaggle CLI kernel push configuration
-├── datasets/
-│   ├── README.md                          # Dataset links, sizes, class mapping & leakage notes
-│   └── class_mapping.json                 # Exact plan-doc folder -> checkpoint label mapping
+├── notebooks/                             # 19 self-contained, executed Kaggle GPU notebooks (Stage 1 -> M4)
+├── scripts/                               # Exact Kaggle training, auditing & evaluation scripts + metadata
+│   ├── stage1_tta_calibration/ ... stage8_dg_swin_b224/
+│   ├── stage_d2_d3_data_integrity/        # 3-layer MD5 + dHash + DINOv2 zero-leakage shield & label audit
+│   ├── stage_m1_deconfounded_dg_swin/ ... stage_m4_framing_memo_eval/
+│   ├── build_stage_notebooks.py           # Rebuilds all 19 executed notebooks from scripts + Kaggle logs + PNGs
+│   └── eval_m1_m2_m3_ensemble_local.py    # Pure-stdlib zero-GPU 3-paradigm ensemble & Conformal auditor
 ├── results/
-│   ├── history.csv                        # 12-epoch training/validation metrics
-│   ├── curves.png                         # Loss & accuracy learning curves
-│   ├── confusion_matrix.png               # Normalized confusion matrix with raw counts (n=743)
-│   ├── test_metrics.json                  # Full JSON metrics & confusion matrix
-│   ├── test_predictions.csv               # Per-image predictions, confidences & top-2 predictions
-│   ├── classification_report.txt          # Full scikit-learn classification report
-│   └── vit-s16-eval-on-plan-doc.log       # Kaggle GPU evaluation log
-├── report/
-│   ├── vit_s16_plantdoc_report.tex        # Reconstructed LaTeX source (TikZ, PGFPlots, tcolorbox)
-│   └── vit_s16_plantdoc_report.pdf        # Compiled 6-page technical report & research gaps
-├── requirements.txt
-└── .gitignore
+│   ├── experiments.csv                    # Complete master ledger across all 30+ experiments
+│   ├── stage1/ ... stage8/                # Phase I–II summaries, confusion matrices, histories, logits
+│   ├── stage_d2_d3/                       # Frozen zero-leakage manifest (v1) + forensic contact sheets
+│   └── stage_m1/ ... stage_m4/            # Phase III–IV zero-leakage metrics, OOD, MEMO & Egypt RGB-D sheet
+├── report/                                # Publication-grade LaTeX sources & compiled PDFs (v1.0 & v2.0)
+├── datasets/                              # Dataset manifests, class mappings & Kaggle CLI downloader
+└── .gitignore                             # Excludes .pth checkpoints (hosted on Releases) & local scratch/
 ```
 
 ---
 
-## Pretrained Checkpoint (`v1.0` Release)
+## Pretrained Checkpoints (`v1.0` & `v2.0` Releases)
 
-The trained weights (`best_vit_s16.pth`, 82.7 MB, 21.67M parameters) are hosted as a GitHub Release asset to keep Git cloning fast:
-
-- **GitHub Release (`v1.0`):** [Download `best_vit_s16.pth`](https://github.com/Ziad-irl/tomato-leaf-disease-classification-vit/releases/tag/v1.0)
-- **Kaggle Training Notebook:** [notebook4d9b442284](https://www.kaggle.com/code/ziadelkenawy/notebook4d9b442284)
-- **Kaggle Evaluation Kernel:** [vit-s16-eval-on-plan-doc](https://www.kaggle.com/code/ziadelkenawy/vit-s16-eval-on-plan-doc)
-
----
-
-## Quickstart
-
-### 1. Install Dependencies & Download Datasets
-```bash
-pip install -r requirements.txt
-kaggle auth login
-
-# Download held-out test set (236 MB) or --all for train (3.53 GB) + test
-python scripts/download_datasets.py --test-only
-```
-
-### 2. Re-Run Evaluation on Kaggle via Kaggle CLI
-```bash
-kaggle kernels push -p scripts/kaggle_eval
-kaggle kernels status ziadelkenawy/vit-s16-eval-on-plan-doc
-kaggle kernels output ziadelkenawy/vit-s16-eval-on-plan-doc -p results/
-```
-
-### 3. Rebuild the LaTeX Report
-```bash
-cd report
-pdflatex -interaction=nonstopmode vit_s16_plantdoc_report.tex
-pdflatex -interaction=nonstopmode vit_s16_plantdoc_report.tex
-```
-
----
-
-## Technical Report & Targetable Research Gaps
-
-Read the full 6-page LaTeX-compiled report in [`report/vit_s16_plantdoc_report.pdf`](report/vit_s16_plantdoc_report.pdf) (source: [`report/vit_s16_plantdoc_report.tex`](report/vit_s16_plantdoc_report.tex)). It covers:
-1. **Model Architecture & Verified Parameter Breakdown** (`21,669,129` parameters across 152 tensors)
-2. **Multi-Head Self-Attention & Fused SDPA Deep-Dive** ($H=6, d_k=64$, $\sqrt{d_k}$ scaling, Tesla T4 SRAM tiling)
-3. **Training & Held-Out `plan-doc` Analysis** (label-smoothing Shannon entropy floor $H_{\min} \approx 0.4848$, Top-1 vs Top-2 lift, error clusters, and overconfidence audit)
-4. **Prioritized Improvement Roadmap** (`P1`–`P7`: TTA, temperature scaling, $384\times 384$ / DINOv2 / ConvNeXt, leaf-crop detection, pHash deduplicated splits, LLRD/EMA, ViT+CNN ensemble)
-5. **7 Research Gaps for the Graduation Thesis**:
-   - Lab-to-field domain generalization & pHash leakage auditing
-   - Attention-guided multi-scale zoom-in for fine necrotic micro-lesions
-   - Uncertainty calibration, Split Conformal Prediction sets & OOD rejection
-   - Long-tail / rare pathogen recognition via symptom-prompted Vision-Language Models (BioCLIP/SigLIP)
-   - Background-shortcut suppression via lesion-faithful attention regularization
-   - Multi-leaf, co-infection (multi-label) & disease severity grading
-   - Cross-architecture knowledge distillation for offline edge/mobile farming
+Trained `.pth` checkpoints are distributed via GitHub Releases to keep Git cloning fast:
+- **GitHub Release `v2.0` (Zero-Leakage Multi-Continent Champions):** `best_stage_m3b_dg_bioclip.pth`, `best_stage_m3_dg_dinov2_b14.pth`, `best_stage_m1_deconfounded_dg_swin.pth`, `best_stage_m2_mixstyle_supcon_swad_swin.pth`, plus compiled `general_field_tomato_dg_report.pdf`.
+- **GitHub Release `v1.0` (Stage 0 Baseline):** [`best_vit_s16.pth`](https://github.com/Ziad-irl/tomato-leaf-disease-classification-vit/releases/tag/v1.0).

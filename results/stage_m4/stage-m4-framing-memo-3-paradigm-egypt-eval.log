@@ -1,0 +1,74 @@
+[{"stream_name":"stdout","time":0.906132366,"data":"Installing open_clip_torch...\n"}
+,{"stream_name":"stdout","time":33.833598072,"data":"Stage M4 Grand Finale | Device=cuda (GPUs=2)\n"}
+,{"stream_name":"stdout","time":34.451133086,"data":"\n"}
+,{"stream_name":"stdout","time":34.451221678,"data":"[1/5] Loading ALL 4 Zero-Leakage Checkpoints (3 Foundation Paradigms)...\n"}
+,{"stream_name":"stdout","time":37.732753487,"data":"  Loaded M1_Swin from /kaggle/input/notebooks/ziadelkenawy/stage-m1-deconfounded-dg-swin-b224/best_stage_m1_deconfounded_dg_swin.pth\n"}
+,{"stream_name":"stdout","time":40.466572761,"data":"  Loaded M2_Swin from /kaggle/input/notebooks/ziadelkenawy/stage-m2-mixstyle-supcon-swad-swin/best_stage_m2_mixstyle_supcon_swad_swin.pth\n"}
+,{"stream_name":"stdout","time":43.107457997,"data":"  Loaded M3_DINOv2 from /kaggle/input/notebooks/ziadelkenawy/stage-m3-dg-cosine-dinov2-b14/best_stage_m3_dg_dinov2_b14.pth\n"}
+,{"stream_name":"stderr","time":43.702639563,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":53.277542122,"data":"  Loaded M3b_BioCLIP from /kaggle/input/notebooks/ziadelkenawy/stage-m3b-dg-cosine-bioclip/best_stage_m3b_dg_bioclip.pth\n"}
+,{"stream_name":"stdout","time":1094.480495965,"data":"\n"}
+,{"stream_name":"stdout","time":1094.480544698,"data":"[2/5] Fitting Per-Model Mahalanobis \u0026 Cosine-Prototype OOD Spaces (n_ref=2251)...\n"}
+,{"stream_name":"stdout","time":1405.427099382,"data":"\n"}
+,{"stream_name":"stdout","time":1405.427143084,"data":"[3/5] Running Experiment A — Universal 5-Region 3-Paradigm Ensemble + Fused OOD + Conformal...\n"}
+,{"stream_name":"stdout","time":2712.737518565,"data":"\n"}
+,{"stream_name":"stdout","time":2712.737637925,"data":"==========================================================================================================================\n"}
+,{"stream_name":"stdout","time":2712.737649004,"data":"EXPERIMENT A — UNIVERSAL 5-REGION ZERO-LEAKAGE UNSEEN SCOREBOARD (EQUAL WEIGHTS, ZERO HOLDOUT TUNING)\n"}
+,{"stream_name":"stdout","time":2712.737809587,"data":"==========================================================================================================================\n"}
+,{"stream_name":"stdout","time":2712.737961516,"data":"Model / Ensemble         | 5R Mean | 5R MF1 | 5R ECE | plan-doc |  CM_Crop |  CM+Bl |     PW |  EngE2 | Taiwan\n"}
+,{"stream_name":"stdout","time":2712.738102275,"data":"M1_Swin                  |  63.81% | 0.6093 | 0.1649 |   61.78% |   47.94% |  65.0% |  53.2% |  63.4% |  92.7%\n"}
+,{"stream_name":"stdout","time":2712.738333628,"data":"M2_Swin                  |  63.96% | 0.6084 | 0.2171 |   62.58% |   47.70% |  65.2% |  51.5% |  64.4% |  93.6%\n"}
+,{"stream_name":"stdout","time":2712.73848795,"data":"M3_DINOv2                |  63.84% | 0.6089 | 0.1419 |   61.24% |   61.02% |  72.2% |  50.4% |  63.4% |  83.1%\n"}
+,{"stream_name":"stdout","time":2712.738648057,"data":"M3b_BioCLIP              |  68.32% | 0.6514 | 0.1604 |   69.31% |   48.43% |  64.5% |  53.5% |  73.2% |  97.1%\n"}
+,{"stream_name":"stdout","time":2712.738822519,"data":"Ens2_SwinM1_DINOv2       |  65.62% | 0.6244 | 0.1105 |   62.58% |   56.66% |  69.5% |  53.3% |  64.8% |  90.8%\n"}
+,{"stream_name":"stdout","time":2712.739017828,"data":"Ens2_SwinM2_DINOv2       |  65.28% | 0.6212 | 0.1402 |   62.31% |   55.45% |  69.7% |  52.1% |  64.2% |  92.4%\n"}
+,{"stream_name":"stdout","time":2712.739175291,"data":"Ens2_DINOv2_BioCLIP      |  69.55% | 0.6622 | 0.1009 |   67.83% |   57.14% |  70.4% |  54.5% |  72.0% |  96.2%\n"}
+,{"stream_name":"stdout","time":2712.739335061,"data":"Ens3_3Paradigm_M1M3M3b   |  68.28% | 0.6455 | 0.0995 |   66.08% |   55.45% |  69.2% |  56.1% |  68.6% |  95.2%\n"}
+,{"stream_name":"stdout","time":2712.739504197,"data":"Ens3_3Paradigm_M2M3M3b   |  68.53% | 0.6493 | 0.1083 |   65.68% |   56.17% |  70.0% |  55.0% |  69.3% |  96.5%\n"}
+,{"stream_name":"stdout","time":2712.739698766,"data":"Ens4_AllZeroLeak         |  67.61% | 0.6429 | 0.1075 |   65.55% |   54.96% |  68.9% |  54.6% |  67.7% |  95.2%\n"}
+,{"stream_name":"stdout","time":3150.277623022,"data":"\n"}
+,{"stream_name":"stdout","time":3150.277856974,"data":"FUSED 3-PARADIGM OOD UNKNOWN-DISEASE AUROC (5 BENCHMARKS):\n"}
+,{"stream_name":"stdout","time":3150.278141644,"data":"  OOD_CCMT_Ghana_Verticillium    | 3-Paradigm MSP=0.6673 | Mahal=0.6008 | Cos=0.5893 | Hybrid=0.6064\n"}
+,{"stream_name":"stdout","time":3150.278413043,"data":"  OOD_SLIF_SriLanka_WiltMildew   | 3-Paradigm MSP=0.7326 | Mahal=0.8630 | Cos=0.7818 | Hybrid=0.8504\n"}
+,{"stream_name":"stdout","time":3150.278437767,"data":"  OOD_Sylhet_BD_TargetBlack      | 3-Paradigm MSP=0.7686 | Mahal=0.6510 | Cos=0.7455 | Hybrid=0.6890\n"}
+,{"stream_name":"stdout","time":3150.278552963,"data":"  OOD_UNSEEN_Taiwan_3Diseases    | 3-Paradigm MSP=0.7572 | Mahal=0.7774 | Cos=0.6410 | Hybrid=0.7670\n"}
+,{"stream_name":"stdout","time":3150.27866371,"data":"  OOD_UNSEEN_FieldPlant_CM       | 3-Paradigm MSP=0.7181 | Mahal=0.6432 | Cos=0.6267 | Hybrid=0.6433\n"}
+,{"stream_name":"stdout","time":3150.278670815,"data":"\n"}
+,{"stream_name":"stdout","time":3150.278675607,"data":"[4/5] Running Experiment B — Framing Ablation (Full-Frame vs ExG-ROI vs TTA8 vs Oracle Leaf-Box)...\n"}
+,{"stream_name":"stdout","time":4295.405794406,"data":"\n"}
+,{"stream_name":"stdout","time":4295.405836176,"data":"EXPERIMENT B — FRAMING ABLATION (3-PARADIGM ENSEMBLE):\n"}
+,{"stream_name":"stdout","time":4295.405852792,"data":"  [UNSEEN_FieldPlant_CM_Full]\n"}
+,{"stream_name":"stdout","time":4295.405904698,"data":"    1view                    | Top1= 24.18% | Top2= 37.36% | ECE=0.3551 | +Blight=65.53%\n"}
+,{"stream_name":"stdout","time":4295.406039405,"data":"    exg_1view                | Top1= 24.18% | Top2= 37.36% | ECE=0.3504 | +Blight=65.22%\n"}
+,{"stream_name":"stdout","time":4295.40607086,"data":"    full_plus_exg            | Top1= 24.18% | Top2= 37.36% | ECE=0.3517 | +Blight=65.53%\n"}
+,{"stream_name":"stdout","time":4295.406137104,"data":"    tta8                     | Top1= 20.88% | Top2= 37.36% | ECE=0.3927 | +Blight=63.98%\n"}
+,{"stream_name":"stdout","time":4295.406275764,"data":"    oracle_gt_leaf_box_crop  | Top1= 55.45% | Top2= 68.04% | ECE=0.1083 | +Blight=69.16%\n"}
+,{"stream_name":"stdout","time":4295.40628325,"data":"  [UNSEEN_plan_doc_raw743]\n"}
+,{"stream_name":"stdout","time":4295.406345076,"data":"    1view                    | Top1= 65.95% | Top2= 83.71% | ECE=0.0804\n"}
+,{"stream_name":"stdout","time":4295.406489697,"data":"    exg_1view                | Top1= 66.22% | Top2= 83.85% | ECE=0.0785\n"}
+,{"stream_name":"stdout","time":4295.406495257,"data":"    full_plus_exg            | Top1= 66.22% | Top2= 83.58% | ECE=0.0794\n"}
+,{"stream_name":"stdout","time":4295.406617046,"data":"    tta8                     | Top1= 66.08% | Top2= 84.39% | ECE=0.0779\n"}
+,{"stream_name":"stdout","time":4295.406659986,"data":"  [VAL_Sylhet_BD_Full]\n"}
+,{"stream_name":"stdout","time":4295.406746558,"data":"    1view                    | Top1= 97.92% | Top2=100.00% | ECE=0.0982\n"}
+,{"stream_name":"stdout","time":4295.40675873,"data":"    exg_1view                | Top1= 97.92% | Top2=100.00% | ECE=0.0982\n"}
+,{"stream_name":"stdout","time":4295.406874292,"data":"    full_plus_exg            | Top1= 97.92% | Top2=100.00% | ECE=0.0982\n"}
+,{"stream_name":"stdout","time":4295.40688735,"data":"    tta8                     | Top1= 97.92% | Top2=100.00% | ECE=0.0951\n"}
+,{"stream_name":"stdout","time":4295.406911132,"data":"\n"}
+,{"stream_name":"stdout","time":4295.407000986,"data":"Running Experiment C — Zero-Label MEMO Single-Image LayerNorm TTA (Cameroon Crop, Full, plan-doc)...\n"}
+,{"stream_name":"stdout","time":5842.851960963,"data":"  [FieldPlant_CM_Crop] DINOv2: 1v=61.02% -\u003e TTA8=60.29% -\u003e MEMO1=59.81% | SwinM2: 1v=47.70% -\u003e TTA8=48.18% -\u003e MEMO1=48.18% | BioCLIP: 1v=48.43% -\u003e TTA8=50.61% -\u003e MEMO1=52.06%\n"}
+,{"stream_name":"stdout","time":6366.175408842,"data":"  [FieldPlant_CM_Full] DINOv2: 1v=32.97% -\u003e TTA8=31.87% -\u003e MEMO1=29.67% | SwinM2: 1v=17.58% -\u003e TTA8=16.48% -\u003e MEMO1=15.38% | BioCLIP: 1v=16.48% -\u003e TTA8=17.58% -\u003e MEMO1=16.48%\n"}
+,{"stream_name":"stdout","time":7114.296316444,"data":"  [plan_doc_raw743] DINOv2: 1v=60.57% -\u003e TTA8=61.24% -\u003e MEMO1=61.51% | SwinM2: 1v=61.24% -\u003e TTA8=62.58% -\u003e MEMO1=62.72% | BioCLIP: 1v=68.24% -\u003e TTA8=69.31% -\u003e MEMO1=69.45%\n"}
+,{"stream_name":"stdout","time":7114.296410265,"data":"\n"}
+,{"stream_name":"stdout","time":7114.296416631,"data":"[5/5] Running Experiment D — Real Egyptian Physical Farm RGB-D Stress Test (25 Robot Crops)...\n"}
+,{"stream_name":"stdout","time":7114.728051149,"data":"  Loaded 25 real Egyptian greenhouse robot crops from /kaggle/input/datasets/ziadelkenawy/egypt-physical-farm-stress-test\n"}
+,{"stream_name":"stdout","time":7125.933444308,"data":"  Egypt Stress Test OOD Separation (closeup vs non-frozen/far FP): {'msp_auroc': 0.4127, 'mahal_auroc': 0.5952, 'cos_auroc': 0.6667, 'hybrid_auroc': 0.5952}\n"}
+,{"stream_name":"stdout","time":7125.933593749,"data":"  Far Z\u003e60cm greenhouse-tunnel crops: MSP=[0.258, 0.317], MahZ=[-12.881, -10.341]\n"}
+,{"stream_name":"stdout","time":7125.937893747,"data":"\n"}
+,{"stream_name":"stdout","time":7125.937908185,"data":"Stage M4 COMPLETE in 7092.4s! Saved stage_m4_summary.json \u0026 contact sheet.\n"}
+,{"stream_name":"stderr","time":7133.296450898,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7133.296488337,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7133.500242583,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7133.500266408,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7134.249058935,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7135.384768399,"data":"[NbConvertApp] Writing 541528 bytes to __results__.html\n"}
+]

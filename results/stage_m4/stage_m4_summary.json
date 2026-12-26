@@ -1,0 +1,2153 @@
+{
+  "stage": "stage_m4_framing_memo_3paradigm_egypt_eval",
+  "runtime_sec": 7092.4,
+  "exp_a_5region_summary": {
+    "M1_Swin": {
+      "mean5_top1": 0.6381,
+      "mean5_top2": 0.7964,
+      "mean5_mf1": 0.6093,
+      "mean5_ece": 0.1649,
+      "mean5_sel80": 0.6972
+    },
+    "M2_Swin": {
+      "mean5_top1": 0.6396,
+      "mean5_top2": 0.7961,
+      "mean5_mf1": 0.6084,
+      "mean5_ece": 0.2171,
+      "mean5_sel80": 0.6903
+    },
+    "M3_DINOv2": {
+      "mean5_top1": 0.6384,
+      "mean5_top2": 0.8285,
+      "mean5_mf1": 0.6089,
+      "mean5_ece": 0.1419,
+      "mean5_sel80": 0.702
+    },
+    "M3b_BioCLIP": {
+      "mean5_top1": 0.6832,
+      "mean5_top2": 0.8258,
+      "mean5_mf1": 0.6514,
+      "mean5_ece": 0.1604,
+      "mean5_sel80": 0.7431
+    },
+    "Ens2_SwinM1_DINOv2": {
+      "mean5_top1": 0.6562,
+      "mean5_top2": 0.8334,
+      "mean5_mf1": 0.6244,
+      "mean5_ece": 0.1105,
+      "mean5_sel80": 0.7169
+    },
+    "Ens2_SwinM2_DINOv2": {
+      "mean5_top1": 0.6528,
+      "mean5_top2": 0.8367,
+      "mean5_mf1": 0.6212,
+      "mean5_ece": 0.1402,
+      "mean5_sel80": 0.7128
+    },
+    "Ens2_DINOv2_BioCLIP": {
+      "mean5_top1": 0.6955,
+      "mean5_top2": 0.8488,
+      "mean5_mf1": 0.6622,
+      "mean5_ece": 0.1009,
+      "mean5_sel80": 0.7504
+    },
+    "Ens3_3Paradigm_M1M3M3b": {
+      "mean5_top1": 0.6828,
+      "mean5_top2": 0.8436,
+      "mean5_mf1": 0.6455,
+      "mean5_ece": 0.0995,
+      "mean5_sel80": 0.7452
+    },
+    "Ens3_3Paradigm_M2M3M3b": {
+      "mean5_top1": 0.6853,
+      "mean5_top2": 0.841,
+      "mean5_mf1": 0.6493,
+      "mean5_ece": 0.1083,
+      "mean5_sel80": 0.7374
+    },
+    "Ens4_AllZeroLeak": {
+      "mean5_top1": 0.6761,
+      "mean5_top2": 0.8405,
+      "mean5_mf1": 0.6429,
+      "mean5_ece": 0.1075,
+      "mean5_sel80": 0.7294
+    }
+  },
+  "exp_a_holdout_details": {
+    "HOLDOUT_plan_doc_TTA8": {
+      "M1_Swin": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6178,
+        "exact_top2": 0.8116,
+        "exact_macro_f1": 0.5238,
+        "exact_ece": 0.1786,
+        "exact_nll": 1.2757,
+        "exact_sel80_top1": 0.6835,
+        "exact_sel70_top1": 0.7058,
+        "exact_err_ge_80": 0.3944
+      },
+      "M2_Swin": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6258,
+        "exact_top2": 0.817,
+        "exact_macro_f1": 0.5193,
+        "exact_ece": 0.2114,
+        "exact_nll": 1.3829,
+        "exact_sel80_top1": 0.6717,
+        "exact_sel70_top1": 0.6865,
+        "exact_err_ge_80": 0.5899
+      },
+      "M3_DINOv2": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6124,
+        "exact_top2": 0.8075,
+        "exact_macro_f1": 0.5149,
+        "exact_ece": 0.1505,
+        "exact_nll": 1.2898,
+        "exact_sel80_top1": 0.6785,
+        "exact_sel70_top1": 0.6788,
+        "exact_err_ge_80": 0.3333
+      },
+      "M3b_BioCLIP": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6931,
+        "exact_top2": 0.8479,
+        "exact_macro_f1": 0.6076,
+        "exact_ece": 0.1236,
+        "exact_nll": 1.054,
+        "exact_sel80_top1": 0.7694,
+        "exact_sel70_top1": 0.7942,
+        "exact_err_ge_80": 0.4298
+      },
+      "Ens2_SwinM1_DINOv2": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6258,
+        "exact_top2": 0.8304,
+        "exact_macro_f1": 0.5256,
+        "exact_ece": 0.1162,
+        "exact_nll": 1.1727,
+        "exact_sel80_top1": 0.6818,
+        "exact_sel70_top1": 0.7096,
+        "exact_err_ge_80": 0.3165
+      },
+      "Ens2_SwinM2_DINOv2": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6231,
+        "exact_top2": 0.825,
+        "exact_macro_f1": 0.5158,
+        "exact_ece": 0.1397,
+        "exact_nll": 1.216,
+        "exact_sel80_top1": 0.6886,
+        "exact_sel70_top1": 0.7115,
+        "exact_err_ge_80": 0.3786
+      },
+      "Ens2_DINOv2_BioCLIP": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6783,
+        "exact_top2": 0.8358,
+        "exact_macro_f1": 0.5842,
+        "exact_ece": 0.0762,
+        "exact_nll": 1.0502,
+        "exact_sel80_top1": 0.7458,
+        "exact_sel70_top1": 0.7788,
+        "exact_err_ge_80": 0.2552
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6608,
+        "exact_top2": 0.8439,
+        "exact_macro_f1": 0.5652,
+        "exact_ece": 0.0779,
+        "exact_nll": 1.0548,
+        "exact_sel80_top1": 0.7374,
+        "exact_sel70_top1": 0.7635,
+        "exact_err_ge_80": 0.2302
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6568,
+        "exact_top2": 0.8385,
+        "exact_macro_f1": 0.5537,
+        "exact_ece": 0.093,
+        "exact_nll": 1.0679,
+        "exact_sel80_top1": 0.7256,
+        "exact_sel70_top1": 0.7635,
+        "exact_err_ge_80": 0.2745
+      },
+      "Ens4_AllZeroLeak": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6555,
+        "exact_top2": 0.8412,
+        "exact_macro_f1": 0.5535,
+        "exact_ece": 0.0955,
+        "exact_nll": 1.0763,
+        "exact_sel80_top1": 0.7155,
+        "exact_sel70_top1": 0.7538,
+        "exact_err_ge_80": 0.2617
+      }
+    },
+    "HOLDOUT_FieldPlant_CM_Crop": {
+      "M1_Swin": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.4794,
+        "exact_top2": 0.5981,
+        "exact_macro_f1": 0.3501,
+        "exact_ece": 0.217,
+        "exact_nll": 1.8487,
+        "exact_sel80_top1": 0.5333,
+        "exact_sel70_top1": 0.5779,
+        "exact_err_ge_80": 0.2047,
+        "blight_merged_recall": 0.8243,
+        "all_with_blight_top1": 0.6499
+      },
+      "M2_Swin": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.477,
+        "exact_top2": 0.6102,
+        "exact_macro_f1": 0.3683,
+        "exact_ece": 0.3155,
+        "exact_nll": 2.0839,
+        "exact_sel80_top1": 0.5152,
+        "exact_sel70_top1": 0.5606,
+        "exact_err_ge_80": 0.4583,
+        "blight_merged_recall": 0.8317,
+        "all_with_blight_top1": 0.6524
+      },
+      "M3_DINOv2": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.6102,
+        "exact_top2": 0.7554,
+        "exact_macro_f1": 0.4488,
+        "exact_ece": 0.151,
+        "exact_nll": 1.2844,
+        "exact_sel80_top1": 0.6606,
+        "exact_sel70_top1": 0.7301,
+        "exact_err_ge_80": 0.2112,
+        "blight_merged_recall": 0.8366,
+        "all_with_blight_top1": 0.7222
+      },
+      "M3b_BioCLIP": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.4843,
+        "exact_top2": 0.6344,
+        "exact_macro_f1": 0.3423,
+        "exact_ece": 0.259,
+        "exact_nll": 1.7927,
+        "exact_sel80_top1": 0.5515,
+        "exact_sel70_top1": 0.5813,
+        "exact_err_ge_80": 0.3568,
+        "blight_merged_recall": 0.8094,
+        "all_with_blight_top1": 0.645
+      },
+      "Ens2_SwinM1_DINOv2": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5666,
+        "exact_top2": 0.6973,
+        "exact_macro_f1": 0.4226,
+        "exact_ece": 0.1052,
+        "exact_nll": 1.3781,
+        "exact_sel80_top1": 0.6394,
+        "exact_sel70_top1": 0.6747,
+        "exact_err_ge_80": 0.1061,
+        "blight_merged_recall": 0.8267,
+        "all_with_blight_top1": 0.6952
+      },
+      "Ens2_SwinM2_DINOv2": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5545,
+        "exact_top2": 0.7191,
+        "exact_macro_f1": 0.4323,
+        "exact_ece": 0.1487,
+        "exact_nll": 1.433,
+        "exact_sel80_top1": 0.6152,
+        "exact_sel70_top1": 0.654,
+        "exact_err_ge_80": 0.1957,
+        "blight_merged_recall": 0.8416,
+        "all_with_blight_top1": 0.6965
+      },
+      "Ens2_DINOv2_BioCLIP": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5714,
+        "exact_top2": 0.7143,
+        "exact_macro_f1": 0.4293,
+        "exact_ece": 0.1175,
+        "exact_nll": 1.3714,
+        "exact_sel80_top1": 0.6485,
+        "exact_sel70_top1": 0.6851,
+        "exact_err_ge_80": 0.1751,
+        "blight_merged_recall": 0.8391,
+        "all_with_blight_top1": 0.7038
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5545,
+        "exact_top2": 0.6804,
+        "exact_macro_f1": 0.3933,
+        "exact_ece": 0.1083,
+        "exact_nll": 1.4027,
+        "exact_sel80_top1": 0.6364,
+        "exact_sel70_top1": 0.6851,
+        "exact_err_ge_80": 0.1087,
+        "blight_merged_recall": 0.8317,
+        "all_with_blight_top1": 0.6916
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5617,
+        "exact_top2": 0.6877,
+        "exact_macro_f1": 0.4261,
+        "exact_ece": 0.1135,
+        "exact_nll": 1.4436,
+        "exact_sel80_top1": 0.6333,
+        "exact_sel70_top1": 0.6713,
+        "exact_err_ge_80": 0.1713,
+        "blight_merged_recall": 0.8416,
+        "all_with_blight_top1": 0.7001
+      },
+      "Ens4_AllZeroLeak": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5496,
+        "exact_top2": 0.6804,
+        "exact_macro_f1": 0.4235,
+        "exact_ece": 0.1146,
+        "exact_nll": 1.466,
+        "exact_sel80_top1": 0.6061,
+        "exact_sel70_top1": 0.6505,
+        "exact_err_ge_80": 0.1183,
+        "blight_merged_recall": 0.8317,
+        "all_with_blight_top1": 0.6891
+      }
+    },
+    "HOLDOUT_FieldPlant_CM_Full": {
+      "M1_Swin": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1868,
+        "exact_top2": 0.2747,
+        "exact_macro_f1": 0.2735,
+        "exact_ece": 0.5053,
+        "exact_nll": 3.507,
+        "exact_sel80_top1": 0.1944,
+        "exact_sel70_top1": 0.2222,
+        "exact_err_ge_80": 0.3108,
+        "blight_merged_recall": 0.7576,
+        "all_with_blight_top1": 0.5963
+      },
+      "M2_Swin": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1758,
+        "exact_top2": 0.2747,
+        "exact_macro_f1": 0.2966,
+        "exact_ece": 0.5955,
+        "exact_nll": 3.7047,
+        "exact_sel80_top1": 0.1806,
+        "exact_sel70_top1": 0.1905,
+        "exact_err_ge_80": 0.48,
+        "blight_merged_recall": 0.7792,
+        "all_with_blight_top1": 0.6087
+      },
+      "M3_DINOv2": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.3297,
+        "exact_top2": 0.6264,
+        "exact_macro_f1": 0.4274,
+        "exact_ece": 0.3373,
+        "exact_nll": 2.0337,
+        "exact_sel80_top1": 0.375,
+        "exact_sel70_top1": 0.381,
+        "exact_err_ge_80": 0.2787,
+        "blight_merged_recall": 0.8009,
+        "all_with_blight_top1": 0.6677
+      },
+      "M3b_BioCLIP": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1648,
+        "exact_top2": 0.4176,
+        "exact_macro_f1": 0.2949,
+        "exact_ece": 0.5493,
+        "exact_nll": 2.863,
+        "exact_sel80_top1": 0.1667,
+        "exact_sel70_top1": 0.127,
+        "exact_err_ge_80": 0.4342,
+        "blight_merged_recall": 0.8398,
+        "all_with_blight_top1": 0.6491
+      },
+      "Ens2_SwinM1_DINOv2": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2527,
+        "exact_top2": 0.4176,
+        "exact_macro_f1": 0.3455,
+        "exact_ece": 0.3769,
+        "exact_nll": 2.3744,
+        "exact_sel80_top1": 0.2778,
+        "exact_sel70_top1": 0.2857,
+        "exact_err_ge_80": 0.2206,
+        "blight_merged_recall": 0.7922,
+        "all_with_blight_top1": 0.6398
+      },
+      "Ens2_SwinM2_DINOv2": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2418,
+        "exact_top2": 0.5165,
+        "exact_macro_f1": 0.3634,
+        "exact_ece": 0.4171,
+        "exact_nll": 2.3846,
+        "exact_sel80_top1": 0.25,
+        "exact_sel70_top1": 0.254,
+        "exact_err_ge_80": 0.2899,
+        "blight_merged_recall": 0.7922,
+        "all_with_blight_top1": 0.6366
+      },
+      "Ens2_DINOv2_BioCLIP": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2637,
+        "exact_top2": 0.5165,
+        "exact_macro_f1": 0.4143,
+        "exact_ece": 0.3784,
+        "exact_nll": 2.2297,
+        "exact_sel80_top1": 0.2778,
+        "exact_sel70_top1": 0.3016,
+        "exact_err_ge_80": 0.2388,
+        "blight_merged_recall": 0.8312,
+        "all_with_blight_top1": 0.6708
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2418,
+        "exact_top2": 0.3736,
+        "exact_macro_f1": 0.3686,
+        "exact_ece": 0.3551,
+        "exact_nll": 2.4053,
+        "exact_sel80_top1": 0.25,
+        "exact_sel70_top1": 0.2698,
+        "exact_err_ge_80": 0.1739,
+        "blight_merged_recall": 0.8182,
+        "all_with_blight_top1": 0.6553
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2198,
+        "exact_top2": 0.4066,
+        "exact_macro_f1": 0.355,
+        "exact_ece": 0.4141,
+        "exact_nll": 2.4234,
+        "exact_sel80_top1": 0.2222,
+        "exact_sel70_top1": 0.2381,
+        "exact_err_ge_80": 0.2394,
+        "blight_merged_recall": 0.8052,
+        "all_with_blight_top1": 0.6398
+      },
+      "Ens4_AllZeroLeak": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2198,
+        "exact_top2": 0.3736,
+        "exact_macro_f1": 0.3467,
+        "exact_ece": 0.4019,
+        "exact_nll": 2.5372,
+        "exact_sel80_top1": 0.2083,
+        "exact_sel70_top1": 0.2222,
+        "exact_err_ge_80": 0.2676,
+        "blight_merged_recall": 0.7835,
+        "all_with_blight_top1": 0.6242
+      }
+    },
+    "HOLDOUT_PlantWild_Global": {
+      "M1_Swin": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.5322,
+        "exact_top2": 0.7554,
+        "exact_macro_f1": 0.5216,
+        "exact_ece": 0.2237,
+        "exact_nll": 1.59,
+        "exact_sel80_top1": 0.5698,
+        "exact_sel70_top1": 0.5889,
+        "exact_err_ge_80": 0.4068
+      },
+      "M2_Swin": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.5146,
+        "exact_top2": 0.7496,
+        "exact_macro_f1": 0.4985,
+        "exact_ece": 0.2968,
+        "exact_nll": 1.7271,
+        "exact_sel80_top1": 0.5598,
+        "exact_sel70_top1": 0.5805,
+        "exact_err_ge_80": 0.5498
+      },
+      "M3_DINOv2": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.504,
+        "exact_top2": 0.7512,
+        "exact_macro_f1": 0.4925,
+        "exact_ece": 0.2114,
+        "exact_nll": 1.5246,
+        "exact_sel80_top1": 0.5505,
+        "exact_sel70_top1": 0.5752,
+        "exact_err_ge_80": 0.3001
+      },
+      "M3b_BioCLIP": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.5354,
+        "exact_top2": 0.7432,
+        "exact_macro_f1": 0.5387,
+        "exact_ece": 0.249,
+        "exact_nll": 1.5988,
+        "exact_sel80_top1": 0.5864,
+        "exact_sel70_top1": 0.6117,
+        "exact_err_ge_80": 0.4691
+      },
+      "Ens2_SwinM1_DINOv2": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.5332,
+        "exact_top2": 0.7741,
+        "exact_macro_f1": 0.5194,
+        "exact_ece": 0.1663,
+        "exact_nll": 1.4134,
+        "exact_sel80_top1": 0.5811,
+        "exact_sel70_top1": 0.5965,
+        "exact_err_ge_80": 0.279
+      },
+      "Ens2_SwinM2_DINOv2": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.521,
+        "exact_top2": 0.7725,
+        "exact_macro_f1": 0.504,
+        "exact_ece": 0.2065,
+        "exact_nll": 1.4694,
+        "exact_sel80_top1": 0.5691,
+        "exact_sel70_top1": 0.5957,
+        "exact_err_ge_80": 0.3374
+      },
+      "Ens2_DINOv2_BioCLIP": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.5455,
+        "exact_top2": 0.7757,
+        "exact_macro_f1": 0.5433,
+        "exact_ece": 0.1476,
+        "exact_nll": 1.3635,
+        "exact_sel80_top1": 0.5878,
+        "exact_sel70_top1": 0.6094,
+        "exact_err_ge_80": 0.2561
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.5609,
+        "exact_top2": 0.7932,
+        "exact_macro_f1": 0.5523,
+        "exact_ece": 0.1454,
+        "exact_nll": 1.3369,
+        "exact_sel80_top1": 0.5918,
+        "exact_sel70_top1": 0.6231,
+        "exact_err_ge_80": 0.2482
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.5502,
+        "exact_top2": 0.7804,
+        "exact_macro_f1": 0.5382,
+        "exact_ece": 0.1571,
+        "exact_nll": 1.3691,
+        "exact_sel80_top1": 0.5884,
+        "exact_sel70_top1": 0.6033,
+        "exact_err_ge_80": 0.2707
+      },
+      "Ens4_AllZeroLeak": {
+        "n_total": 1881,
+        "n_exact": 1881,
+        "n_blight_merged": 0,
+        "exact_top1": 0.5465,
+        "exact_top2": 0.79,
+        "exact_macro_f1": 0.5314,
+        "exact_ece": 0.157,
+        "exact_nll": 1.3589,
+        "exact_sel80_top1": 0.5884,
+        "exact_sel70_top1": 0.6102,
+        "exact_err_ge_80": 0.2685
+      }
+    },
+    "HOLDOUT_Eng2026_E2": {
+      "M1_Swin": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6344,
+        "exact_top2": 0.8391,
+        "exact_macro_f1": 0.6954,
+        "exact_ece": 0.1595,
+        "exact_nll": 0.976,
+        "exact_sel80_top1": 0.7035,
+        "exact_sel70_top1": 0.7408,
+        "exact_err_ge_80": 0.2955
+      },
+      "M2_Swin": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6443,
+        "exact_top2": 0.8195,
+        "exact_macro_f1": 0.6958,
+        "exact_ece": 0.2262,
+        "exact_nll": 1.2756,
+        "exact_sel80_top1": 0.7205,
+        "exact_sel70_top1": 0.7538,
+        "exact_err_ge_80": 0.5987
+      },
+      "M3_DINOv2": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6344,
+        "exact_top2": 0.9018,
+        "exact_macro_f1": 0.6922,
+        "exact_ece": 0.1462,
+        "exact_nll": 0.8986,
+        "exact_sel80_top1": 0.6959,
+        "exact_sel70_top1": 0.7246,
+        "exact_err_ge_80": 0.3347
+      },
+      "M3b_BioCLIP": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.7319,
+        "exact_top2": 0.9033,
+        "exact_macro_f1": 0.7878,
+        "exact_ece": 0.1176,
+        "exact_nll": 0.8342,
+        "exact_sel80_top1": 0.8083,
+        "exact_sel70_top1": 0.8445,
+        "exact_err_ge_80": 0.4789
+      },
+      "Ens2_SwinM1_DINOv2": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.648,
+        "exact_top2": 0.8875,
+        "exact_macro_f1": 0.7113,
+        "exact_ece": 0.1167,
+        "exact_nll": 0.8473,
+        "exact_sel80_top1": 0.7063,
+        "exact_sel70_top1": 0.743,
+        "exact_err_ge_80": 0.2361
+      },
+      "Ens2_SwinM2_DINOv2": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.642,
+        "exact_top2": 0.8958,
+        "exact_macro_f1": 0.7002,
+        "exact_ece": 0.1422,
+        "exact_nll": 0.8803,
+        "exact_sel80_top1": 0.7148,
+        "exact_sel70_top1": 0.7527,
+        "exact_err_ge_80": 0.3143
+      },
+      "Ens2_DINOv2_BioCLIP": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.7205,
+        "exact_top2": 0.9245,
+        "exact_macro_f1": 0.7785,
+        "exact_ece": 0.0628,
+        "exact_nll": 0.7334,
+        "exact_sel80_top1": 0.7781,
+        "exact_sel70_top1": 0.8002,
+        "exact_err_ge_80": 0.2541
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6858,
+        "exact_top2": 0.9071,
+        "exact_macro_f1": 0.7474,
+        "exact_ece": 0.0754,
+        "exact_nll": 0.752,
+        "exact_sel80_top1": 0.7686,
+        "exact_sel70_top1": 0.7991,
+        "exact_err_ge_80": 0.1827
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6926,
+        "exact_top2": 0.9079,
+        "exact_macro_f1": 0.7511,
+        "exact_ece": 0.0896,
+        "exact_nll": 0.7667,
+        "exact_sel80_top1": 0.7479,
+        "exact_sel70_top1": 0.7981,
+        "exact_err_ge_80": 0.2359
+      },
+      "Ens4_AllZeroLeak": {
+        "n_total": 1324,
+        "n_exact": 1324,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6767,
+        "exact_top2": 0.9003,
+        "exact_macro_f1": 0.737,
+        "exact_ece": 0.0949,
+        "exact_nll": 0.7841,
+        "exact_sel80_top1": 0.745,
+        "exact_sel70_top1": 0.7959,
+        "exact_err_ge_80": 0.2056
+      }
+    },
+    "HOLDOUT_Taiwan_ID": {
+      "M1_Swin": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9268,
+        "exact_top2": 0.9777,
+        "exact_macro_f1": 0.9554,
+        "exact_ece": 0.0458,
+        "exact_nll": 0.2177,
+        "exact_sel80_top1": 0.996,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.1739
+      },
+      "M2_Swin": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9363,
+        "exact_top2": 0.9841,
+        "exact_macro_f1": 0.9601,
+        "exact_ece": 0.0354,
+        "exact_nll": 0.2062,
+        "exact_sel80_top1": 0.9841,
+        "exact_sel70_top1": 0.9954,
+        "exact_err_ge_80": 0.4
+      },
+      "M3_DINOv2": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.8312,
+        "exact_top2": 0.9268,
+        "exact_macro_f1": 0.8963,
+        "exact_ece": 0.0505,
+        "exact_nll": 0.4783,
+        "exact_sel80_top1": 0.9243,
+        "exact_sel70_top1": 0.9635,
+        "exact_err_ge_80": 0.1887
+      },
+      "M3b_BioCLIP": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9713,
+        "exact_top2": 1.0,
+        "exact_macro_f1": 0.9805,
+        "exact_ece": 0.0529,
+        "exact_nll": 0.1169,
+        "exact_sel80_top1": 1.0,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.5556
+      },
+      "Ens2_SwinM1_DINOv2": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9076,
+        "exact_top2": 0.9777,
+        "exact_macro_f1": 0.9433,
+        "exact_ece": 0.0482,
+        "exact_nll": 0.2805,
+        "exact_sel80_top1": 0.9761,
+        "exact_sel70_top1": 0.9954,
+        "exact_err_ge_80": 0.069
+      },
+      "Ens2_SwinM2_DINOv2": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9236,
+        "exact_top2": 0.9713,
+        "exact_macro_f1": 0.9536,
+        "exact_ece": 0.0639,
+        "exact_nll": 0.279,
+        "exact_sel80_top1": 0.9761,
+        "exact_sel70_top1": 0.9909,
+        "exact_err_ge_80": 0.2083
+      },
+      "Ens2_DINOv2_BioCLIP": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9618,
+        "exact_top2": 0.9936,
+        "exact_macro_f1": 0.9758,
+        "exact_ece": 0.1005,
+        "exact_nll": 0.2118,
+        "exact_sel80_top1": 0.992,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.1667
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9522,
+        "exact_top2": 0.9936,
+        "exact_macro_f1": 0.9692,
+        "exact_ece": 0.0906,
+        "exact_nll": 0.1965,
+        "exact_sel80_top1": 0.992,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.0667
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.965,
+        "exact_top2": 0.9904,
+        "exact_macro_f1": 0.9774,
+        "exact_ece": 0.0881,
+        "exact_nll": 0.1968,
+        "exact_sel80_top1": 0.992,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.1818
+      },
+      "Ens4_AllZeroLeak": {
+        "n_total": 314,
+        "n_exact": 314,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9522,
+        "exact_top2": 0.9904,
+        "exact_macro_f1": 0.9693,
+        "exact_ece": 0.0755,
+        "exact_nll": 0.1897,
+        "exact_sel80_top1": 0.992,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.1333
+      }
+    }
+  },
+  "exp_a_conformal_prediction": {
+    "HOLDOUT_plan_doc_TTA8": {
+      "M1_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9017,
+          "avg_set_size": 2.991,
+          "singleton_frac": 0.2355
+        },
+        "target_95": {
+          "empirical_coverage": 0.9542,
+          "avg_set_size": 4.817,
+          "singleton_frac": 0.0888
+        }
+      },
+      "M2_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9031,
+          "avg_set_size": 3.168,
+          "singleton_frac": 0.2288
+        },
+        "target_95": {
+          "empirical_coverage": 0.9515,
+          "avg_set_size": 5.353,
+          "singleton_frac": 0.07
+        }
+      },
+      "M3_DINOv2": {
+        "target_90": {
+          "empirical_coverage": 0.9031,
+          "avg_set_size": 3.339,
+          "singleton_frac": 0.1669
+        },
+        "target_95": {
+          "empirical_coverage": 0.9529,
+          "avg_set_size": 5.059,
+          "singleton_frac": 0.0444
+        }
+      },
+      "M3b_BioCLIP": {
+        "target_90": {
+          "empirical_coverage": 0.9031,
+          "avg_set_size": 2.494,
+          "singleton_frac": 0.3607
+        },
+        "target_95": {
+          "empirical_coverage": 0.9542,
+          "avg_set_size": 4.412,
+          "singleton_frac": 0.1238
+        }
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9031,
+          "avg_set_size": 2.437,
+          "singleton_frac": 0.2759
+        },
+        "target_95": {
+          "empirical_coverage": 0.9542,
+          "avg_set_size": 4.252,
+          "singleton_frac": 0.1009
+        }
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9031,
+          "avg_set_size": 2.45,
+          "singleton_frac": 0.2773
+        },
+        "target_95": {
+          "empirical_coverage": 0.9569,
+          "avg_set_size": 4.116,
+          "singleton_frac": 0.109
+        }
+      }
+    },
+    "HOLDOUT_FieldPlant_CM_Crop": {
+      "M1_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9056,
+          "avg_set_size": 5.506,
+          "singleton_frac": 0.0436
+        },
+        "target_95": {
+          "empirical_coverage": 0.954,
+          "avg_set_size": 6.903,
+          "singleton_frac": 0.0048
+        }
+      },
+      "M2_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.908,
+          "avg_set_size": 6.044,
+          "singleton_frac": 0.0557
+        },
+        "target_95": {
+          "empirical_coverage": 0.9564,
+          "avg_set_size": 7.639,
+          "singleton_frac": 0.0
+        }
+      },
+      "M3_DINOv2": {
+        "target_90": {
+          "empirical_coverage": 0.9056,
+          "avg_set_size": 3.414,
+          "singleton_frac": 0.2591
+        },
+        "target_95": {
+          "empirical_coverage": 0.9516,
+          "avg_set_size": 5.196,
+          "singleton_frac": 0.0896
+        }
+      },
+      "M3b_BioCLIP": {
+        "target_90": {
+          "empirical_coverage": 0.908,
+          "avg_set_size": 5.128,
+          "singleton_frac": 0.1453
+        },
+        "target_95": {
+          "empirical_coverage": 0.954,
+          "avg_set_size": 6.726,
+          "singleton_frac": 0.046
+        }
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9056,
+          "avg_set_size": 3.966,
+          "singleton_frac": 0.1719
+        },
+        "target_95": {
+          "empirical_coverage": 0.9564,
+          "avg_set_size": 5.663,
+          "singleton_frac": 0.0751
+        }
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9031,
+          "avg_set_size": 3.985,
+          "singleton_frac": 0.1622
+        },
+        "target_95": {
+          "empirical_coverage": 0.9588,
+          "avg_set_size": 5.823,
+          "singleton_frac": 0.0751
+        }
+      }
+    },
+    "HOLDOUT_FieldPlant_CM_Full": {
+      "M1_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9121,
+          "avg_set_size": 7.934,
+          "singleton_frac": 0.0
+        },
+        "target_95": {
+          "empirical_coverage": 0.978,
+          "avg_set_size": 8.604,
+          "singleton_frac": 0.0
+        }
+      },
+      "M2_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9231,
+          "avg_set_size": 8.055,
+          "singleton_frac": 0.0
+        },
+        "target_95": {
+          "empirical_coverage": 0.978,
+          "avg_set_size": 8.418,
+          "singleton_frac": 0.0
+        }
+      },
+      "M3_DINOv2": {
+        "target_90": {
+          "empirical_coverage": 0.9121,
+          "avg_set_size": 5.231,
+          "singleton_frac": 0.044
+        },
+        "target_95": {
+          "empirical_coverage": 0.978,
+          "avg_set_size": 6.44,
+          "singleton_frac": 0.022
+        }
+      },
+      "M3b_BioCLIP": {
+        "target_90": {
+          "empirical_coverage": 0.9231,
+          "avg_set_size": 7.165,
+          "singleton_frac": 0.0
+        },
+        "target_95": {
+          "empirical_coverage": 0.978,
+          "avg_set_size": 8.692,
+          "singleton_frac": 0.0
+        }
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9121,
+          "avg_set_size": 6.319,
+          "singleton_frac": 0.022
+        },
+        "target_95": {
+          "empirical_coverage": 0.967,
+          "avg_set_size": 7.319,
+          "singleton_frac": 0.0
+        }
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9341,
+          "avg_set_size": 6.132,
+          "singleton_frac": 0.022
+        },
+        "target_95": {
+          "empirical_coverage": 0.978,
+          "avg_set_size": 7.308,
+          "singleton_frac": 0.011
+        }
+      }
+    },
+    "HOLDOUT_PlantWild_Global": {
+      "M1_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9011,
+          "avg_set_size": 4.103,
+          "singleton_frac": 0.1707
+        },
+        "target_95": {
+          "empirical_coverage": 0.9516,
+          "avg_set_size": 5.381,
+          "singleton_frac": 0.0766
+        }
+      },
+      "M2_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9001,
+          "avg_set_size": 4.077,
+          "singleton_frac": 0.1505
+        },
+        "target_95": {
+          "empirical_coverage": 0.9522,
+          "avg_set_size": 5.845,
+          "singleton_frac": 0.0473
+        }
+      },
+      "M3_DINOv2": {
+        "target_90": {
+          "empirical_coverage": 0.9001,
+          "avg_set_size": 3.545,
+          "singleton_frac": 0.1191
+        },
+        "target_95": {
+          "empirical_coverage": 0.9495,
+          "avg_set_size": 5.372,
+          "singleton_frac": 0.0356
+        }
+      },
+      "M3b_BioCLIP": {
+        "target_90": {
+          "empirical_coverage": 0.9027,
+          "avg_set_size": 3.863,
+          "singleton_frac": 0.1632
+        },
+        "target_95": {
+          "empirical_coverage": 0.9506,
+          "avg_set_size": 5.529,
+          "singleton_frac": 0.0558
+        }
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9006,
+          "avg_set_size": 3.253,
+          "singleton_frac": 0.1505
+        },
+        "target_95": {
+          "empirical_coverage": 0.9506,
+          "avg_set_size": 4.622,
+          "singleton_frac": 0.0792
+        }
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9001,
+          "avg_set_size": 3.166,
+          "singleton_frac": 0.151
+        },
+        "target_95": {
+          "empirical_coverage": 0.9495,
+          "avg_set_size": 4.608,
+          "singleton_frac": 0.068
+        }
+      }
+    },
+    "HOLDOUT_Eng2026_E2": {
+      "M1_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9026,
+          "avg_set_size": 1.96,
+          "singleton_frac": 0.4018
+        },
+        "target_95": {
+          "empirical_coverage": 0.9524,
+          "avg_set_size": 2.329,
+          "singleton_frac": 0.318
+        }
+      },
+      "M2_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9011,
+          "avg_set_size": 2.267,
+          "singleton_frac": 0.3678
+        },
+        "target_95": {
+          "empirical_coverage": 0.9479,
+          "avg_set_size": 3.284,
+          "singleton_frac": 0.2372
+        }
+      },
+      "M3_DINOv2": {
+        "target_90": {
+          "empirical_coverage": 0.8988,
+          "avg_set_size": 1.797,
+          "singleton_frac": 0.4569
+        },
+        "target_95": {
+          "empirical_coverage": 0.9502,
+          "avg_set_size": 2.091,
+          "singleton_frac": 0.358
+        }
+      },
+      "M3b_BioCLIP": {
+        "target_90": {
+          "empirical_coverage": 0.9011,
+          "avg_set_size": 1.602,
+          "singleton_frac": 0.574
+        },
+        "target_95": {
+          "empirical_coverage": 0.9524,
+          "avg_set_size": 2.174,
+          "singleton_frac": 0.3905
+        }
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9026,
+          "avg_set_size": 1.674,
+          "singleton_frac": 0.4736
+        },
+        "target_95": {
+          "empirical_coverage": 0.9486,
+          "avg_set_size": 1.947,
+          "singleton_frac": 0.3731
+        }
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9018,
+          "avg_set_size": 1.656,
+          "singleton_frac": 0.4887
+        },
+        "target_95": {
+          "empirical_coverage": 0.9524,
+          "avg_set_size": 1.906,
+          "singleton_frac": 0.3844
+        }
+      }
+    },
+    "HOLDOUT_Taiwan_ID": {
+      "M1_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9268,
+          "avg_set_size": 1.0,
+          "singleton_frac": 1.0
+        },
+        "target_95": {
+          "empirical_coverage": 0.9522,
+          "avg_set_size": 1.08,
+          "singleton_frac": 0.9236
+        }
+      },
+      "M2_Swin": {
+        "target_90": {
+          "empirical_coverage": 0.9363,
+          "avg_set_size": 1.0,
+          "singleton_frac": 1.0
+        },
+        "target_95": {
+          "empirical_coverage": 0.9586,
+          "avg_set_size": 1.057,
+          "singleton_frac": 0.9459
+        }
+      },
+      "M3_DINOv2": {
+        "target_90": {
+          "empirical_coverage": 0.9108,
+          "avg_set_size": 1.258,
+          "singleton_frac": 0.7771
+        },
+        "target_95": {
+          "empirical_coverage": 0.9554,
+          "avg_set_size": 1.666,
+          "singleton_frac": 0.6242
+        }
+      },
+      "M3b_BioCLIP": {
+        "target_90": {
+          "empirical_coverage": 0.9713,
+          "avg_set_size": 1.0,
+          "singleton_frac": 1.0
+        },
+        "target_95": {
+          "empirical_coverage": 0.9713,
+          "avg_set_size": 1.0,
+          "singleton_frac": 1.0
+        }
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.9522,
+          "avg_set_size": 1.0,
+          "singleton_frac": 1.0
+        },
+        "target_95": {
+          "empirical_coverage": 0.9618,
+          "avg_set_size": 1.025,
+          "singleton_frac": 0.9745
+        }
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "target_90": {
+          "empirical_coverage": 0.965,
+          "avg_set_size": 1.0,
+          "singleton_frac": 1.0
+        },
+        "target_95": {
+          "empirical_coverage": 0.9682,
+          "avg_set_size": 1.01,
+          "singleton_frac": 0.9904
+        }
+      }
+    }
+  },
+  "exp_a_fused_ood_5bench": {
+    "OOD_CCMT_Ghana_Verticillium": {
+      "M1_Swin": {
+        "msp_auroc": 0.6585,
+        "mahal_auroc": 0.551,
+        "cos_auroc": 0.6095,
+        "hybrid_mah_cos_auroc": 0.5923
+      },
+      "M2_Swin": {
+        "msp_auroc": 0.6802,
+        "mahal_auroc": 0.5476,
+        "cos_auroc": 0.6435,
+        "hybrid_mah_cos_auroc": 0.6247
+      },
+      "M3_DINOv2": {
+        "msp_auroc": 0.6234,
+        "mahal_auroc": 0.5552,
+        "cos_auroc": 0.5614,
+        "hybrid_mah_cos_auroc": 0.5787
+      },
+      "M3b_BioCLIP": {
+        "msp_auroc": 0.6805,
+        "mahal_auroc": 0.6311,
+        "cos_auroc": 0.4995,
+        "hybrid_mah_cos_auroc": 0.6094
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "msp_auroc": 0.6673,
+        "mahal_auroc": 0.6008,
+        "cos_auroc": 0.5893,
+        "hybrid_mah_cos_auroc": 0.6064
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "msp_auroc": 0.6768,
+        "mahal_auroc": 0.6,
+        "cos_auroc": 0.6047,
+        "hybrid_mah_cos_auroc": 0.6203
+      }
+    },
+    "OOD_SLIF_SriLanka_WiltMildew": {
+      "M1_Swin": {
+        "msp_auroc": 0.8615,
+        "mahal_auroc": 0.8672,
+        "cos_auroc": 0.8472,
+        "hybrid_mah_cos_auroc": 0.8733
+      },
+      "M2_Swin": {
+        "msp_auroc": 0.7862,
+        "mahal_auroc": 0.8421,
+        "cos_auroc": 0.7483,
+        "hybrid_mah_cos_auroc": 0.8169
+      },
+      "M3_DINOv2": {
+        "msp_auroc": 0.6921,
+        "mahal_auroc": 0.8186,
+        "cos_auroc": 0.7634,
+        "hybrid_mah_cos_auroc": 0.8135
+      },
+      "M3b_BioCLIP": {
+        "msp_auroc": 0.5986,
+        "mahal_auroc": 0.7778,
+        "cos_auroc": 0.3877,
+        "hybrid_mah_cos_auroc": 0.6994
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "msp_auroc": 0.7326,
+        "mahal_auroc": 0.863,
+        "cos_auroc": 0.7818,
+        "hybrid_mah_cos_auroc": 0.8504
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "msp_auroc": 0.713,
+        "mahal_auroc": 0.8423,
+        "cos_auroc": 0.721,
+        "hybrid_mah_cos_auroc": 0.818
+      }
+    },
+    "OOD_Sylhet_BD_TargetBlack": {
+      "M1_Swin": {
+        "msp_auroc": 0.8646,
+        "mahal_auroc": 0.6674,
+        "cos_auroc": 0.7924,
+        "hybrid_mah_cos_auroc": 0.7738
+      },
+      "M2_Swin": {
+        "msp_auroc": 0.7634,
+        "mahal_auroc": 0.6347,
+        "cos_auroc": 0.6436,
+        "hybrid_mah_cos_auroc": 0.6347
+      },
+      "M3_DINOv2": {
+        "msp_auroc": 0.6592,
+        "mahal_auroc": 0.7396,
+        "cos_auroc": 0.6592,
+        "hybrid_mah_cos_auroc": 0.718
+      },
+      "M3b_BioCLIP": {
+        "msp_auroc": 0.6562,
+        "mahal_auroc": 0.4978,
+        "cos_auroc": 0.4665,
+        "hybrid_mah_cos_auroc": 0.4673
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "msp_auroc": 0.7686,
+        "mahal_auroc": 0.651,
+        "cos_auroc": 0.7455,
+        "hybrid_mah_cos_auroc": 0.689
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "msp_auroc": 0.7113,
+        "mahal_auroc": 0.66,
+        "cos_auroc": 0.6265,
+        "hybrid_mah_cos_auroc": 0.5878
+      }
+    },
+    "OOD_UNSEEN_Taiwan_3Diseases": {
+      "M1_Swin": {
+        "msp_auroc": 0.693,
+        "mahal_auroc": 0.705,
+        "cos_auroc": 0.6873,
+        "hybrid_mah_cos_auroc": 0.7423
+      },
+      "M2_Swin": {
+        "msp_auroc": 0.7357,
+        "mahal_auroc": 0.7541,
+        "cos_auroc": 0.6372,
+        "hybrid_mah_cos_auroc": 0.763
+      },
+      "M3_DINOv2": {
+        "msp_auroc": 0.7218,
+        "mahal_auroc": 0.7284,
+        "cos_auroc": 0.6959,
+        "hybrid_mah_cos_auroc": 0.7433
+      },
+      "M3b_BioCLIP": {
+        "msp_auroc": 0.7428,
+        "mahal_auroc": 0.745,
+        "cos_auroc": 0.3828,
+        "hybrid_mah_cos_auroc": 0.6393
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "msp_auroc": 0.7572,
+        "mahal_auroc": 0.7774,
+        "cos_auroc": 0.641,
+        "hybrid_mah_cos_auroc": 0.767
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "msp_auroc": 0.7672,
+        "mahal_auroc": 0.7924,
+        "cos_auroc": 0.6203,
+        "hybrid_mah_cos_auroc": 0.7763
+      }
+    },
+    "OOD_UNSEEN_FieldPlant_CM": {
+      "M1_Swin": {
+        "msp_auroc": 0.6836,
+        "mahal_auroc": 0.6794,
+        "cos_auroc": 0.6674,
+        "hybrid_mah_cos_auroc": 0.6791
+      },
+      "M2_Swin": {
+        "msp_auroc": 0.6807,
+        "mahal_auroc": 0.6107,
+        "cos_auroc": 0.6242,
+        "hybrid_mah_cos_auroc": 0.619
+      },
+      "M3_DINOv2": {
+        "msp_auroc": 0.7502,
+        "mahal_auroc": 0.7022,
+        "cos_auroc": 0.73,
+        "hybrid_mah_cos_auroc": 0.7247
+      },
+      "M3b_BioCLIP": {
+        "msp_auroc": 0.6051,
+        "mahal_auroc": 0.5908,
+        "cos_auroc": 0.4064,
+        "hybrid_mah_cos_auroc": 0.5536
+      },
+      "Ens3_3Paradigm_M1M3M3b": {
+        "msp_auroc": 0.7181,
+        "mahal_auroc": 0.6432,
+        "cos_auroc": 0.6267,
+        "hybrid_mah_cos_auroc": 0.6433
+      },
+      "Ens3_3Paradigm_M2M3M3b": {
+        "msp_auroc": 0.7197,
+        "mahal_auroc": 0.625,
+        "cos_auroc": 0.604,
+        "hybrid_mah_cos_auroc": 0.6237
+      }
+    }
+  },
+  "exp_b_framing_ablation": {
+    "UNSEEN_FieldPlant_CM_Full": {
+      "1view": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2418,
+        "exact_top2": 0.3736,
+        "exact_macro_f1": 0.3686,
+        "exact_ece": 0.3551,
+        "exact_nll": 2.4053,
+        "exact_sel80_top1": 0.25,
+        "exact_sel70_top1": 0.2698,
+        "exact_err_ge_80": 0.1739,
+        "blight_merged_recall": 0.8182,
+        "all_with_blight_top1": 0.6553
+      },
+      "exg_1view": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2418,
+        "exact_top2": 0.3736,
+        "exact_macro_f1": 0.3686,
+        "exact_ece": 0.3504,
+        "exact_nll": 2.3827,
+        "exact_sel80_top1": 0.25,
+        "exact_sel70_top1": 0.2698,
+        "exact_err_ge_80": 0.1739,
+        "blight_merged_recall": 0.8139,
+        "all_with_blight_top1": 0.6522
+      },
+      "full_plus_exg": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2418,
+        "exact_top2": 0.3736,
+        "exact_macro_f1": 0.3686,
+        "exact_ece": 0.3517,
+        "exact_nll": 2.3927,
+        "exact_sel80_top1": 0.25,
+        "exact_sel70_top1": 0.2698,
+        "exact_err_ge_80": 0.1739,
+        "blight_merged_recall": 0.8182,
+        "all_with_blight_top1": 0.6553
+      },
+      "tta8": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2088,
+        "exact_top2": 0.3736,
+        "exact_macro_f1": 0.3253,
+        "exact_ece": 0.3927,
+        "exact_nll": 2.3725,
+        "exact_sel80_top1": 0.2222,
+        "exact_sel70_top1": 0.254,
+        "exact_err_ge_80": 0.1806,
+        "blight_merged_recall": 0.8095,
+        "all_with_blight_top1": 0.6398
+      },
+      "oracle_gt_leaf_box_crop": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5545,
+        "exact_top2": 0.6804,
+        "exact_macro_f1": 0.3933,
+        "exact_ece": 0.1083,
+        "exact_nll": 1.4027,
+        "exact_sel80_top1": 0.6364,
+        "exact_sel70_top1": 0.6851,
+        "exact_err_ge_80": 0.1087,
+        "blight_merged_recall": 0.8317,
+        "all_with_blight_top1": 0.6916
+      }
+    },
+    "UNSEEN_plan_doc_raw743": {
+      "1view": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6595,
+        "exact_top2": 0.8371,
+        "exact_macro_f1": 0.5609,
+        "exact_ece": 0.0804,
+        "exact_nll": 1.0741,
+        "exact_sel80_top1": 0.7306,
+        "exact_sel70_top1": 0.7673,
+        "exact_err_ge_80": 0.2411
+      },
+      "exg_1view": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6622,
+        "exact_top2": 0.8385,
+        "exact_macro_f1": 0.5642,
+        "exact_ece": 0.0785,
+        "exact_nll": 1.0688,
+        "exact_sel80_top1": 0.7323,
+        "exact_sel70_top1": 0.7673,
+        "exact_err_ge_80": 0.243
+      },
+      "full_plus_exg": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6622,
+        "exact_top2": 0.8358,
+        "exact_macro_f1": 0.564,
+        "exact_ece": 0.0794,
+        "exact_nll": 1.0696,
+        "exact_sel80_top1": 0.7323,
+        "exact_sel70_top1": 0.7673,
+        "exact_err_ge_80": 0.243
+      },
+      "tta8": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6608,
+        "exact_top2": 0.8439,
+        "exact_macro_f1": 0.5652,
+        "exact_ece": 0.0779,
+        "exact_nll": 1.0548,
+        "exact_sel80_top1": 0.7374,
+        "exact_sel70_top1": 0.7635,
+        "exact_err_ge_80": 0.2302
+      }
+    },
+    "VAL_Sylhet_BD_Full": {
+      "1view": {
+        "n_total": 48,
+        "n_exact": 48,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9792,
+        "exact_top2": 1.0,
+        "exact_macro_f1": 0.9616,
+        "exact_ece": 0.0982,
+        "exact_nll": 0.1571,
+        "exact_sel80_top1": 1.0,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.0
+      },
+      "exg_1view": {
+        "n_total": 48,
+        "n_exact": 48,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9792,
+        "exact_top2": 1.0,
+        "exact_macro_f1": 0.9616,
+        "exact_ece": 0.0982,
+        "exact_nll": 0.1571,
+        "exact_sel80_top1": 1.0,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.0
+      },
+      "full_plus_exg": {
+        "n_total": 48,
+        "n_exact": 48,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9792,
+        "exact_top2": 1.0,
+        "exact_macro_f1": 0.9616,
+        "exact_ece": 0.0982,
+        "exact_nll": 0.1571,
+        "exact_sel80_top1": 1.0,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.0
+      },
+      "tta8": {
+        "n_total": 48,
+        "n_exact": 48,
+        "n_blight_merged": 0,
+        "exact_top1": 0.9792,
+        "exact_top2": 1.0,
+        "exact_macro_f1": 0.9616,
+        "exact_ece": 0.0951,
+        "exact_nll": 0.1479,
+        "exact_sel80_top1": 1.0,
+        "exact_sel70_top1": 1.0,
+        "exact_err_ge_80": 0.0
+      }
+    }
+  },
+  "exp_c_memo_tta": {
+    "FieldPlant_CM_Crop": {
+      "M3_DINOv2_1view": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.6102,
+        "exact_top2": 0.7554,
+        "exact_macro_f1": 0.4488,
+        "exact_ece": 0.151,
+        "exact_nll": 1.2844,
+        "exact_sel80_top1": 0.6606,
+        "exact_sel70_top1": 0.7301,
+        "exact_err_ge_80": 0.2112,
+        "blight_merged_recall": 0.8366,
+        "all_with_blight_top1": 0.7222
+      },
+      "M3_DINOv2_TTA8": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.6029,
+        "exact_top2": 0.7482,
+        "exact_macro_f1": 0.4601,
+        "exact_ece": 0.1278,
+        "exact_nll": 1.2535,
+        "exact_sel80_top1": 0.6758,
+        "exact_sel70_top1": 0.737,
+        "exact_err_ge_80": 0.1951,
+        "blight_merged_recall": 0.8391,
+        "all_with_blight_top1": 0.7197
+      },
+      "M3_DINOv2_MEMO1_LN": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5981,
+        "exact_top2": 0.7458,
+        "exact_macro_f1": 0.4607,
+        "exact_ece": 0.1376,
+        "exact_nll": 1.2558,
+        "exact_sel80_top1": 0.6818,
+        "exact_sel70_top1": 0.7405,
+        "exact_err_ge_80": 0.1988,
+        "blight_merged_recall": 0.8366,
+        "all_with_blight_top1": 0.716
+      },
+      "M2_Swin_1view": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.477,
+        "exact_top2": 0.6102,
+        "exact_macro_f1": 0.3683,
+        "exact_ece": 0.3155,
+        "exact_nll": 2.0839,
+        "exact_sel80_top1": 0.5152,
+        "exact_sel70_top1": 0.5606,
+        "exact_err_ge_80": 0.4583,
+        "blight_merged_recall": 0.8317,
+        "all_with_blight_top1": 0.6524
+      },
+      "M2_Swin_TTA8": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.4818,
+        "exact_top2": 0.6126,
+        "exact_macro_f1": 0.3748,
+        "exact_ece": 0.3,
+        "exact_nll": 2.0241,
+        "exact_sel80_top1": 0.5303,
+        "exact_sel70_top1": 0.5398,
+        "exact_err_ge_80": 0.4766,
+        "blight_merged_recall": 0.8391,
+        "all_with_blight_top1": 0.6585
+      },
+      "M2_Swin_MEMO1_LN": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.4818,
+        "exact_top2": 0.6223,
+        "exact_macro_f1": 0.3755,
+        "exact_ece": 0.3005,
+        "exact_nll": 2.0014,
+        "exact_sel80_top1": 0.5303,
+        "exact_sel70_top1": 0.5536,
+        "exact_err_ge_80": 0.4579,
+        "blight_merged_recall": 0.8391,
+        "all_with_blight_top1": 0.6585
+      },
+      "M3b_BioCLIP_1view": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.4843,
+        "exact_top2": 0.6344,
+        "exact_macro_f1": 0.3423,
+        "exact_ece": 0.259,
+        "exact_nll": 1.7927,
+        "exact_sel80_top1": 0.5515,
+        "exact_sel70_top1": 0.5813,
+        "exact_err_ge_80": 0.3568,
+        "blight_merged_recall": 0.8094,
+        "all_with_blight_top1": 0.645
+      },
+      "M3b_BioCLIP_TTA8": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5061,
+        "exact_top2": 0.6465,
+        "exact_macro_f1": 0.3458,
+        "exact_ece": 0.22,
+        "exact_nll": 1.7055,
+        "exact_sel80_top1": 0.5636,
+        "exact_sel70_top1": 0.6021,
+        "exact_err_ge_80": 0.3235,
+        "blight_merged_recall": 0.8292,
+        "all_with_blight_top1": 0.6659
+      },
+      "M3b_BioCLIP_MEMO1_LN": {
+        "n_total": 817,
+        "n_exact": 413,
+        "n_blight_merged": 404,
+        "exact_top1": 0.5206,
+        "exact_top2": 0.6538,
+        "exact_macro_f1": 0.3718,
+        "exact_ece": 0.2153,
+        "exact_nll": 1.6893,
+        "exact_sel80_top1": 0.5697,
+        "exact_sel70_top1": 0.5986,
+        "exact_err_ge_80": 0.3333,
+        "blight_merged_recall": 0.8317,
+        "all_with_blight_top1": 0.6744
+      }
+    },
+    "FieldPlant_CM_Full": {
+      "M3_DINOv2_1view": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.3297,
+        "exact_top2": 0.6264,
+        "exact_macro_f1": 0.4274,
+        "exact_ece": 0.3373,
+        "exact_nll": 2.0337,
+        "exact_sel80_top1": 0.375,
+        "exact_sel70_top1": 0.381,
+        "exact_err_ge_80": 0.2787,
+        "blight_merged_recall": 0.8009,
+        "all_with_blight_top1": 0.6677
+      },
+      "M3_DINOv2_TTA8": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.3187,
+        "exact_top2": 0.6374,
+        "exact_macro_f1": 0.4067,
+        "exact_ece": 0.3214,
+        "exact_nll": 1.9802,
+        "exact_sel80_top1": 0.375,
+        "exact_sel70_top1": 0.381,
+        "exact_err_ge_80": 0.2581,
+        "blight_merged_recall": 0.8052,
+        "all_with_blight_top1": 0.6677
+      },
+      "M3_DINOv2_MEMO1_LN": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.2967,
+        "exact_top2": 0.6374,
+        "exact_macro_f1": 0.3932,
+        "exact_ece": 0.3336,
+        "exact_nll": 1.9857,
+        "exact_sel80_top1": 0.3611,
+        "exact_sel70_top1": 0.381,
+        "exact_err_ge_80": 0.25,
+        "blight_merged_recall": 0.8095,
+        "all_with_blight_top1": 0.6646
+      },
+      "M2_Swin_1view": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1758,
+        "exact_top2": 0.2747,
+        "exact_macro_f1": 0.2966,
+        "exact_ece": 0.5955,
+        "exact_nll": 3.7047,
+        "exact_sel80_top1": 0.1806,
+        "exact_sel70_top1": 0.1905,
+        "exact_err_ge_80": 0.48,
+        "blight_merged_recall": 0.7792,
+        "all_with_blight_top1": 0.6087
+      },
+      "M2_Swin_TTA8": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1648,
+        "exact_top2": 0.2637,
+        "exact_macro_f1": 0.2778,
+        "exact_ece": 0.5819,
+        "exact_nll": 3.5906,
+        "exact_sel80_top1": 0.1667,
+        "exact_sel70_top1": 0.1905,
+        "exact_err_ge_80": 0.4342,
+        "blight_merged_recall": 0.7662,
+        "all_with_blight_top1": 0.5963
+      },
+      "M2_Swin_MEMO1_LN": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1538,
+        "exact_top2": 0.2637,
+        "exact_macro_f1": 0.2643,
+        "exact_ece": 0.5917,
+        "exact_nll": 3.5946,
+        "exact_sel80_top1": 0.1667,
+        "exact_sel70_top1": 0.1905,
+        "exact_err_ge_80": 0.4286,
+        "blight_merged_recall": 0.7662,
+        "all_with_blight_top1": 0.5932
+      },
+      "M3b_BioCLIP_1view": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1648,
+        "exact_top2": 0.4176,
+        "exact_macro_f1": 0.2949,
+        "exact_ece": 0.5493,
+        "exact_nll": 2.863,
+        "exact_sel80_top1": 0.1667,
+        "exact_sel70_top1": 0.127,
+        "exact_err_ge_80": 0.4342,
+        "blight_merged_recall": 0.8398,
+        "all_with_blight_top1": 0.6491
+      },
+      "M3b_BioCLIP_TTA8": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1758,
+        "exact_top2": 0.3626,
+        "exact_macro_f1": 0.3225,
+        "exact_ece": 0.5269,
+        "exact_nll": 2.8172,
+        "exact_sel80_top1": 0.1667,
+        "exact_sel70_top1": 0.127,
+        "exact_err_ge_80": 0.4133,
+        "blight_merged_recall": 0.8485,
+        "all_with_blight_top1": 0.6584
+      },
+      "M3b_BioCLIP_MEMO1_LN": {
+        "n_total": 322,
+        "n_exact": 91,
+        "n_blight_merged": 231,
+        "exact_top1": 0.1648,
+        "exact_top2": 0.3626,
+        "exact_macro_f1": 0.318,
+        "exact_ece": 0.5367,
+        "exact_nll": 2.8078,
+        "exact_sel80_top1": 0.1528,
+        "exact_sel70_top1": 0.127,
+        "exact_err_ge_80": 0.3947,
+        "blight_merged_recall": 0.8442,
+        "all_with_blight_top1": 0.6522
+      }
+    },
+    "plan_doc_raw743": {
+      "M3_DINOv2_1view": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6057,
+        "exact_top2": 0.8048,
+        "exact_macro_f1": 0.5074,
+        "exact_ece": 0.1463,
+        "exact_nll": 1.3085,
+        "exact_sel80_top1": 0.6667,
+        "exact_sel70_top1": 0.6808,
+        "exact_err_ge_80": 0.3379
+      },
+      "M3_DINOv2_TTA8": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6124,
+        "exact_top2": 0.8075,
+        "exact_macro_f1": 0.5149,
+        "exact_ece": 0.1505,
+        "exact_nll": 1.2898,
+        "exact_sel80_top1": 0.6785,
+        "exact_sel70_top1": 0.6788,
+        "exact_err_ge_80": 0.3333
+      },
+      "M3_DINOv2_MEMO1_LN": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6151,
+        "exact_top2": 0.8102,
+        "exact_macro_f1": 0.5159,
+        "exact_ece": 0.1459,
+        "exact_nll": 1.2886,
+        "exact_sel80_top1": 0.6818,
+        "exact_sel70_top1": 0.6769,
+        "exact_err_ge_80": 0.3462
+      },
+      "M2_Swin_1view": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6124,
+        "exact_top2": 0.817,
+        "exact_macro_f1": 0.5107,
+        "exact_ece": 0.2216,
+        "exact_nll": 1.4198,
+        "exact_sel80_top1": 0.6616,
+        "exact_sel70_top1": 0.6827,
+        "exact_err_ge_80": 0.5764
+      },
+      "M2_Swin_TTA8": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6258,
+        "exact_top2": 0.817,
+        "exact_macro_f1": 0.5193,
+        "exact_ece": 0.2114,
+        "exact_nll": 1.3829,
+        "exact_sel80_top1": 0.6717,
+        "exact_sel70_top1": 0.6865,
+        "exact_err_ge_80": 0.5899
+      },
+      "M2_Swin_MEMO1_LN": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6272,
+        "exact_top2": 0.8129,
+        "exact_macro_f1": 0.5208,
+        "exact_ece": 0.2066,
+        "exact_nll": 1.3768,
+        "exact_sel80_top1": 0.6751,
+        "exact_sel70_top1": 0.6962,
+        "exact_err_ge_80": 0.5848
+      },
+      "M3b_BioCLIP_1view": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6824,
+        "exact_top2": 0.8479,
+        "exact_macro_f1": 0.5987,
+        "exact_ece": 0.143,
+        "exact_nll": 1.1089,
+        "exact_sel80_top1": 0.7609,
+        "exact_sel70_top1": 0.7827,
+        "exact_err_ge_80": 0.4449
+      },
+      "M3b_BioCLIP_TTA8": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6931,
+        "exact_top2": 0.8479,
+        "exact_macro_f1": 0.6076,
+        "exact_ece": 0.1236,
+        "exact_nll": 1.054,
+        "exact_sel80_top1": 0.7694,
+        "exact_sel70_top1": 0.7942,
+        "exact_err_ge_80": 0.4298
+      },
+      "M3b_BioCLIP_MEMO1_LN": {
+        "n_total": 743,
+        "n_exact": 743,
+        "n_blight_merged": 0,
+        "exact_top1": 0.6945,
+        "exact_top2": 0.852,
+        "exact_macro_f1": 0.6085,
+        "exact_ece": 0.1221,
+        "exact_nll": 1.0506,
+        "exact_sel80_top1": 0.766,
+        "exact_sel70_top1": 0.8,
+        "exact_err_ge_80": 0.4273
+      }
+    }
+  },
+  "exp_d_egypt_physical_farm": {
+    "n_total": 25,
+    "n_closeup_leaf": 18,
+    "n_far_background_fp": 7,
+    "closeup_vs_fp_ood_auroc": {
+      "msp_auroc": 0.4127,
+      "mahal_auroc": 0.5952,
+      "cos_auroc": 0.6667,
+      "hybrid_auroc": 0.5952
+    },
+    "closeup_mean_conf": 0.5343,
+    "fp_mean_conf": 0.5641,
+    "closeup_mean_mah_z": -6.1854,
+    "fp_mean_mah_z": -7.4248,
+    "far_z60_crops_mah_z": [
+      -12.881,
+      -10.341
+    ],
+    "far_z60_crops_msp": [
+      0.258,
+      0.317
+    ]
+  }
+}

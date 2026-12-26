@@ -1,0 +1,18 @@
+{
+  "id": "ziadelkenawy/stage-4-field-datasets-leakage-audit",
+  "title": "Stage 4 Field Datasets Leakage Audit",
+  "code_file": "audit_field_datasets.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "mohamedgwad/plan-doc",
+    "mariaboukhelf/plantwild",
+    "mamtag/tomato-village"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

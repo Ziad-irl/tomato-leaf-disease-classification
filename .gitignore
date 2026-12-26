@@ -14,6 +14,7 @@ datasets/*.zip
 __results___files/
 __huggingface_repos__.json
 /ViT_S16_PlantDoc_Report.pdf
+scratch/
 
 # Python & Jupyter
 __pycache__/

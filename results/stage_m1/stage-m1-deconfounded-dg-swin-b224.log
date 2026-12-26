@@ -1,0 +1,67 @@
+[{"stream_name":"stdout","time":24.246679514,"data":"Stage M1 | Device=cuda (GPUs=2) | Batch=128 | Epochs=12 | Model=swin_base_patch4_window7_224.ms_in22k_ft_in1k\n"}
+,{"stream_name":"stdout","time":24.665108053,"data":"Loaded Stage D2+D3 manifest from /kaggle/input/notebooks/ziadelkenawy/stage-d2-d3-data-integrity-audit/clean_multidomain_manifest_v1.json.gz (11 dataset keys)\n"}
+,{"stream_name":"stdout","time":978.073242076,"data":"\n"}
+,{"stream_name":"stdout","time":978.073331697,"data":"=== Clean Zero-Leakage Train / Val Split Summary ===\n"}
+,{"stream_name":"stdout","time":978.079677218,"data":"  TRAIN TRAIN_balanced_orig   : 40887 | {0: 5508, 1: 3768, 2: 4327, 3: 5349, 4: 3715, 5: 3588, 6: 4180, 7: 3680, 8: 6772}\n"}
+,{"stream_name":"stdout","time":978.080370124,"data":"  TRAIN TRAIN_CCMT_Ghana      :  3829 | {-1: 1091, 2: 392, 6: 1926, 8: 420}\n"}
+,{"stream_name":"stdout","time":978.080540658,"data":"  TRAIN TRAIN_Sylhet_BD_Full  :   251 | {0: 17, 1: 83, 2: 92, 3: 59}\n"}
+,{"stream_name":"stdout","time":978.080654674,"data":"  TRAIN TRAIN_Sylhet_BD_Crop  :   148 | {0: 6, 1: 17, 2: 74, 3: 47, 4: 4}\n"}
+,{"stream_name":"stdout","time":978.080909052,"data":"  TRAIN TRAIN_Eng2026_E1      :   709 | {0: 333, 1: 155, 2: 72, 3: 149}\n"}
+,{"stream_name":"stdout","time":978.081239387,"data":"  TRAIN TRAIN_Eng2026_Target  :  1045 | {0: 83, 1: 413, 2: 285, 3: 82, 8: 182}\n"}
+,{"stream_name":"stdout","time":978.081496199,"data":"  TRAIN TRAIN_SLIF_SriLanka   :   698 | {0: 18, 1: 434, 2: 38, 3: 29, 5: 169, 6: 10}\n"}
+,{"stream_name":"stdout","time":978.081933125,"data":"  VAL   val_lab               :  2610 | {0: 352, 1: 241, 2: 276, 3: 341, 4: 237, 5: 229, 6: 267, 7: 235, 8: 432}\n"}
+,{"stream_name":"stdout","time":978.082180702,"data":"  VAL   val_ghana             :   688 | {-1: 188, 2: 69, 6: 346, 8: 85}\n"}
+,{"stream_name":"stdout","time":978.082370259,"data":"  VAL   val_eng               :   304 | {0: 52, 1: 113, 2: 82, 3: 25, 8: 32}\n"}
+,{"stream_name":"stdout","time":978.082470237,"data":"  VAL   val_slif              :   123 | {0: 3, 1: 78, 2: 6, 3: 5, 5: 29, 6: 2}\n"}
+,{"stream_name":"stdout","time":978.08256877,"data":"  VAL   val_sylhet            :    48 | {1: 20, 2: 22, 3: 6}\n"}
+,{"stream_name":"stdout","time":978.082647913,"data":"\n"}
+,{"stream_name":"stdout","time":978.08265674,"data":"=== Building Train-Only Real Outdoor Background Bank (for Leaf Copy-Paste) ===\n"}
+,{"stream_name":"stdout","time":1004.000143172,"data":"  Cached 160 real outdoor field/canopy background patches (100% train-only, zero holdout!)\n"}
+,{"stream_name":"stderr","time":1005.791690727,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":1011.141132112,"data":"\n"}
+,{"stream_name":"stdout","time":1011.141182821,"data":"=== Training Stage M1 De-Confounded DG-Cosine-Swin (86.75M params) ===\n"}
+,{"stream_name":"stdout","time":1645.360195776,"data":"Ep 01/12 | loss=1.2744 s=16.57 | RAW mean=77.27% (lab= 92.5 gh= 72.1 eng= 74.0 slif= 70.7 syl= 77.1) | EMA mean=75.76% | best=ep1_raw (634s)\n"}
+,{"stream_name":"stdout","time":2036.016615219,"data":"Ep 02/12 | loss=0.6430 s=16.70 | RAW mean=81.10% (lab= 96.0 gh= 75.4 eng= 69.1 slif= 83.7 syl= 81.2) | EMA mean=84.52% | best=ep2_ema (391s)\n"}
+,{"stream_name":"stdout","time":2376.113737885,"data":"Ep 03/12 | loss=0.5719 s=16.64 | RAW mean=88.25% (lab= 96.7 gh= 76.3 eng= 87.2 slif= 89.4 syl= 91.7) | EMA mean=87.56% | best=ep3_raw (340s)\n"}
+,{"stream_name":"stdout","time":2690.073065917,"data":"Ep 04/12 | loss=0.5358 s=16.55 | RAW mean=89.24% (lab= 97.4 gh= 81.4 eng= 87.2 slif= 92.7 syl= 87.5) | EMA mean=90.53% | best=ep4_ema (314s)\n"}
+,{"stream_name":"stdout","time":2988.520458452,"data":"Ep 05/12 | loss=0.5169 s=16.48 | RAW mean=89.23% (lab= 98.1 gh= 78.9 eng= 86.8 slif= 92.7 syl= 89.6) | EMA mean=90.79% | best=ep5_ema (298s)\n"}
+,{"stream_name":"stdout","time":3277.599692391,"data":"Ep 06/12 | loss=0.4955 s=16.52 | RAW mean=90.88% (lab= 98.3 gh= 83.3 eng= 88.5 slif= 92.7 syl= 91.7) | EMA mean=90.40% | best=ep6_raw (289s)\n"}
+,{"stream_name":"stdout","time":3561.151600063,"data":"Ep 07/12 | loss=0.4846 s=16.52 | RAW mean=90.61% (lab= 98.5 gh= 82.6 eng= 86.8 slif= 93.5 syl= 91.7) | EMA mean=90.96% | best=ep7_ema (284s)\n"}
+,{"stream_name":"stdout","time":3841.120162736,"data":"Ep 08/12 | loss=0.4763 s=16.51 | RAW mean=92.28% (lab= 98.9 gh= 83.4 eng= 89.8 slif= 93.5 syl= 95.8) | EMA mean=91.43% | best=ep8_raw (280s)\n"}
+,{"stream_name":"stdout","time":4118.034905666,"data":"Ep 09/12 | loss=0.4688 s=16.52 | RAW mean=92.13% (lab= 98.8 gh= 85.5 eng= 89.1 slif= 93.5 syl= 93.8) | EMA mean=91.91% | best=ep8_raw (277s)\n"}
+,{"stream_name":"stdout","time":4394.065123719,"data":"Ep 10/12 | loss=0.4608 s=16.55 | RAW mean=91.84% (lab= 99.0 gh= 84.0 eng= 89.8 slif= 92.7 syl= 93.8) | EMA mean=92.04% | best=ep8_raw (276s)\n"}
+,{"stream_name":"stdout","time":4669.313347231,"data":"Ep 11/12 | loss=0.4574 s=16.55 | RAW mean=91.84% (lab= 99.0 gh= 83.9 eng= 89.1 slif= 93.5 syl= 93.8) | EMA mean=92.03% | best=ep8_raw (275s)\n"}
+,{"stream_name":"stdout","time":4941.890961329,"data":"Ep 12/12 | loss=0.4558 s=16.55 | RAW mean=92.06% (lab= 99.1 gh= 84.5 eng= 89.5 slif= 93.5 syl= 93.8) | EMA mean=91.93% | best=ep8_raw (273s)\n"}
+,{"stream_name":"stdout","time":4943.618147391,"data":"\n"}
+,{"stream_name":"stdout","time":4943.618183578,"data":"=== Fitting Feature-Space Mahalanobis Stats on Clean Training Embeddings ===\n"}
+,{"stream_name":"stdout","time":4960.009511922,"data":"\n"}
+,{"stream_name":"stdout","time":4960.009551443,"data":"=== Running Universal 5-Region Strict Unseen Holdout Evaluation ===\n"}
+,{"stream_name":"stdout","time":5481.69436182,"data":"\n"}
+,{"stream_name":"stdout","time":5481.694417636,"data":"========================================================================================\n"}
+,{"stream_name":"stdout","time":5481.694423621,"data":"STAGE M1 — UNIVERSAL 5-REGION STRICT UNSEEN GENERALIZATION SCOREBOARD (0% LEAKAGE!)\n"}
+,{"stream_name":"stdout","time":5481.694445137,"data":"========================================================================================\n"}
+,{"stream_name":"stdout","time":5481.694449794,"data":"  HOLDOUT_plan_doc_raw743_1view   : Top1= 61.37% | Top2= 80.89% | MF1=0.5231 | ECE=0.1802 | Sel80= 67.51%\n"}
+,{"stream_name":"stdout","time":5481.694454408,"data":"  HOLDOUT_plan_doc_raw743_TTA8    : Top1= 62.05% | Top2= 81.83% | MF1=0.5266 | ECE=0.1735 | Sel80= 68.35%\n"}
+,{"stream_name":"stdout","time":5481.694459007,"data":"  HOLDOUT_FieldPlant_CM_Crop      : Top1= 51.82% | Top2= 59.81% | MF1=0.3933 | ECE=0.1722 | Sel80= 58.18% | +Blight=65.36%\n"}
+,{"stream_name":"stdout","time":5481.694463588,"data":"  HOLDOUT_FieldPlant_CM_Full      : Top1= 20.88% | Top2= 27.47% | MF1=0.3051 | ECE=0.4809 | Sel80= 20.83% | +Blight=60.56%\n"}
+,{"stream_name":"stdout","time":5481.694472545,"data":"  HOLDOUT_PlantWild_Global        : Top1= 53.00% | Top2= 75.44% | MF1=0.5192 | ECE=0.2255 | Sel80= 56.58%\n"}
+,{"stream_name":"stdout","time":5481.694477295,"data":"  HOLDOUT_Eng2026_E2              : Top1= 63.44% | Top2= 83.91% | MF1=0.6954 | ECE=0.1595 | Sel80= 70.35%\n"}
+,{"stream_name":"stdout","time":5481.694481853,"data":"  HOLDOUT_Taiwan_ID               : Top1= 92.68% | Top2= 97.77% | MF1=0.9554 | ECE=0.0458 | Sel80= 99.60%\n"}
+,{"stream_name":"stdout","time":5481.694486441,"data":"\n"}
+,{"stream_name":"stdout","time":5481.694490633,"data":"  \u003e\u003e\u003e 5-REGION UNSEEN MEAN: Top1=64.60% | MF1=0.6180\n"}
+,{"stream_name":"stdout","time":5481.694504796,"data":"\n"}
+,{"stream_name":"stdout","time":5481.694508265,"data":"=== OOD UNKNOWN-DISEASE DETECTION (AUROC) ===\n"}
+,{"stream_name":"stdout","time":5481.694511747,"data":"  OOD_CCMT_Ghana_Verticillium      (id= 688, ood=768): MSP=0.6585 | Energy=0.5834 | CosProto=0.6095 | Mahal=0.6063\n"}
+,{"stream_name":"stdout","time":5481.694515515,"data":"  OOD_SLIF_SriLanka_WiltMildew     (id= 123, ood= 67): MSP=0.8692 | Energy=0.8534 | CosProto=0.8579 | Mahal=0.7442\n"}
+,{"stream_name":"stdout","time":5481.694519173,"data":"  OOD_Sylhet_BD_TargetBlack        (id=  48, ood= 28): MSP=0.8653 | Energy=0.7857 | CosProto=0.8058 | Mahal=0.7076\n"}
+,{"stream_name":"stdout","time":5481.694522912,"data":"  OOD_UNSEEN_Taiwan_3Diseases      (id= 314, ood=308): MSP=0.6930 | Energy=0.6866 | CosProto=0.6873 | Mahal=0.7073\n"}
+,{"stream_name":"stdout","time":5481.694526599,"data":"  OOD_UNSEEN_FieldPlant_CM         (id= 817, ood=400): MSP=0.6640 | Energy=0.6338 | CosProto=0.6455 | Mahal=0.6647\n"}
+,{"stream_name":"stdout","time":5481.694530309,"data":"\n"}
+,{"stream_name":"stdout","time":5481.694533583,"data":"DONE in 5457.7s!\n"}
+,{"stream_name":"stderr","time":5491.104100185,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5491.10413507,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5491.388168504,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5491.38819652,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5492.258550039,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5493.568502053,"data":"[NbConvertApp] Writing 549900 bytes to __results__.html\n"}
+]
