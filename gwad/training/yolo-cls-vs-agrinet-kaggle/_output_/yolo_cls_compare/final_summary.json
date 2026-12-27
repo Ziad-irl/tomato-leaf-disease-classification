@@ -1,0 +1,300 @@
+{
+  "config": {
+    "TRAIN_ROOT": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc",
+    "TRAIN_SUBDIR": null,
+    "TEST_ROOT": "/kaggle/input/datasets/mohamedgwad/plan-doc",
+    "MANIFEST_OVERRIDE": null,
+    "PLANTDOC_OVERRIDE": null,
+    "OUT_ROOT": "/kaggle/working",
+    "EXPERIMENT": "yolo_cls_compare",
+    "CLASSES": [
+      "bacterial_spot",
+      "early_blight",
+      "healthy",
+      "late_blight",
+      "leaf_mold",
+      "mosaic_virus",
+      "septoria_leaf_spot",
+      "spider_mites",
+      "yellow_leaf_curl"
+    ],
+    "SPLIT": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "SEED": 42,
+    "MODELS": [
+      "yolo26l-cls",
+      "yolo26m-cls"
+    ],
+    "IMGSZ": 224,
+    "EPOCHS": 12,
+    "BATCH": 128,
+    "OPTIMIZER": "AdamW",
+    "LR0": 0.001,
+    "LRF": 0.01,
+    "COS_LR": true,
+    "WEIGHT_DECAY": 0.0005,
+    "WARMUP_EPOCHS": 1.0,
+    "LABEL_SMOOTHING": 0.0,
+    "PATIENCE": 5,
+    "AMP": true,
+    "WORKERS": 4,
+    "DEVICE": "0,1",
+    "AUG": {},
+    "EVAL_BATCH": 128,
+    "EVAL_WORKERS": 4,
+    "RESUME": true,
+    "RUN_TRAINING": true,
+    "SMOKE": false,
+    "REQUIRE_TWO_GPUS": true,
+    "OUT_DIR": "/kaggle/working/yolo_cls_compare"
+  },
+  "trained": {
+    "yolo26l-cls": {
+      "used": "yolo26l-cls",
+      "minutes": 157.99677766561507,
+      "best": "/kaggle/working/yolo_cls_compare/yolo26l-cls/train/weights/best.pt"
+    },
+    "yolo26m-cls": {
+      "used": "yolo26m-cls",
+      "minutes": 83.18020449479421,
+      "best": "/kaggle/working/yolo_cls_compare/yolo26m-cls/train/weights/best.pt"
+    }
+  },
+  "complexity": {
+    "yolo26l-cls": {
+      "params_unfused_M": 12.846153,
+      "params_fused_M": 12.829961,
+      "gflops": 6.046155776,
+      "fp32_MB": 48.94241714477539
+    },
+    "yolo26m-cls": {
+      "params_unfused_M": 10.364745,
+      "params_fused_M": 10.353161,
+      "gflops": 4.81096064,
+      "fp32_MB": 39.49417495727539
+    }
+  },
+  "summary": {
+    "test_acc": {
+      "yolo26l-cls": 0.9958124300344127,
+      "yolo26m-cls": 0.9951905137028898
+    },
+    "pd_acc_squash": {
+      "yolo26l-cls": 0.7550471063257066,
+      "yolo26m-cls": 0.7550471063257066
+    },
+    "pd_acc_crop": {
+      "yolo26l-cls": 0.7590847913862718,
+      "yolo26m-cls": 0.765814266487214
+    },
+    "pd_macroF1": {
+      "yolo26l-cls": 0.6645647155358994,
+      "yolo26m-cls": 0.6637439278876537
+    },
+    "pd_macroF1_excl_small": {
+      "yolo26l-cls": 0.7476353049778868,
+      "yolo26m-cls": 0.7467119188736104
+    },
+    "pd_balanced_acc": {
+      "yolo26l-cls": 0.6768495711933444,
+      "yolo26m-cls": 0.6733577429998011
+    },
+    "pd_top3": {
+      "yolo26l-cls": 0.9057873485868102,
+      "yolo26m-cls": 0.9192462987886945
+    },
+    "pd_group_acc": {
+      "yolo26l-cls": 0.82907133243607,
+      "yolo26m-cls": 0.8317631224764468
+    },
+    "pd_ece": {
+      "yolo26l-cls": 0.12577840015994107,
+      "yolo26m-cls": 0.12904151134985137
+    },
+    "pd_ece_T": {
+      "yolo26l-cls": 0.11348909661073542,
+      "yolo26m-cls": 0.11802075143457263
+    },
+    "pd_nll": {
+      "yolo26l-cls": 1.2111722230911255,
+      "yolo26m-cls": 1.2521830797195435
+    },
+    "pd_mcc": {
+      "yolo26l-cls": 0.7195200264838532,
+      "yolo26m-cls": 0.7187437538660503
+    },
+    "T_val": {
+      "yolo26l-cls": 1.1265403617096248,
+      "yolo26m-cls": 1.131198057411228
+    },
+    "pd_acc_ci_lo": {
+      "yolo26l-cls": 0.7254374158815612,
+      "yolo26m-cls": 0.7267833109017496
+    },
+    "pd_acc_ci_hi": {
+      "yolo26l-cls": 0.784656796769852,
+      "yolo26m-cls": 0.7833109017496636
+    }
+  },
+  "plantdoc_bootstrap_95ci": {
+    "yolo26l-cls": {
+      "acc": [
+        0.7254374158815612,
+        0.784656796769852
+      ],
+      "macro_f1": [
+        0.6349094474893787,
+        0.6908016695065291
+      ],
+      "macro_f1_excl_small": [
+        0.6595213278995731,
+        0.7771021544469772
+      ]
+    },
+    "yolo26m-cls": {
+      "acc": [
+        0.7267833109017496,
+        0.7833109017496636
+      ],
+      "macro_f1": [
+        0.6364626440740458,
+        0.6895464830767981
+      ],
+      "macro_f1_excl_small": [
+        0.658510968340464,
+        0.7750372568079049
+      ]
+    }
+  },
+  "plantdoc_metrics": {
+    "yolo26l-cls": {
+      "n": 743,
+      "accuracy": 0.7550471063257066,
+      "balanced_accuracy": 0.6768495711933444,
+      "precision_macro": 0.6742996045736444,
+      "recall_macro": 0.6768495711933444,
+      "f1_macro": 0.6645647155358994,
+      "precision_weighted": 0.7660429356358816,
+      "recall_weighted": 0.7550471063257066,
+      "f1_weighted": 0.7501201648134281,
+      "precision_micro": 0.7550471063257066,
+      "recall_micro": 0.7550471063257066,
+      "f1_micro": 0.7550471063257066,
+      "f1_macro_excl_small": 0.7476353049778868,
+      "excluded_small_classes": [
+        "spider_mites"
+      ],
+      "mcc": 0.7195200264838532,
+      "kappa": 0.717102193919285,
+      "top2": 0.857335127860027,
+      "top3": 0.9057873485868102,
+      "roc_auc_macro_ovr": 0.9336249876873767,
+      "ap_macro": 0.7263990459587271,
+      "nll": 1.2111722230911255,
+      "brier": 0.3885337671421579,
+      "ece": 0.12577840015994107,
+      "mce": 0.3240639743981538,
+      "mean_confidence": 0.8795594573020935,
+      "conf_correct": 0.919938862323761,
+      "conf_wrong": 0.7550935745239258,
+      "group_accuracy": 0.82907133243607
+    },
+    "yolo26m-cls": {
+      "n": 743,
+      "accuracy": 0.7550471063257066,
+      "balanced_accuracy": 0.6733577429998011,
+      "precision_macro": 0.6678355823043518,
+      "recall_macro": 0.6733577429998011,
+      "f1_macro": 0.6637439278876537,
+      "precision_weighted": 0.753673256347535,
+      "recall_weighted": 0.7550471063257066,
+      "f1_weighted": 0.7467029639691961,
+      "precision_micro": 0.7550471063257066,
+      "recall_micro": 0.7550471063257066,
+      "f1_micro": 0.7550471063257066,
+      "f1_macro_excl_small": 0.7467119188736104,
+      "excluded_small_classes": [
+        "spider_mites"
+      ],
+      "mcc": 0.7187437538660503,
+      "kappa": 0.7165721040684623,
+      "top2": 0.8654104979811574,
+      "top3": 0.9192462987886945,
+      "roc_auc_macro_ovr": 0.9290004279798164,
+      "ap_macro": 0.7158781225850356,
+      "nll": 1.2521830797195435,
+      "brier": 0.3882468722569461,
+      "ece": 0.12904151134985137,
+      "mce": 0.328745573759079,
+      "mean_confidence": 0.8840008974075317,
+      "conf_correct": 0.9256428480148315,
+      "conf_wrong": 0.7556432485580444,
+      "group_accuracy": 0.8317631224764468
+    }
+  },
+  "test_metrics": {
+    "yolo26l-cls": {
+      "n": 24119,
+      "accuracy": 0.9958124300344127,
+      "balanced_accuracy": 0.9958026539660513,
+      "precision_macro": 0.9958134535877993,
+      "recall_macro": 0.9958026539660513,
+      "f1_macro": 0.9958056570765854,
+      "precision_weighted": 0.9958177455777676,
+      "recall_weighted": 0.9958124300344127,
+      "f1_weighted": 0.9958126968943053,
+      "precision_micro": 0.9958124300344127,
+      "recall_micro": 0.9958124300344127,
+      "f1_micro": 0.9958124300344127,
+      "f1_macro_excl_small": 0.9958056570765854,
+      "excluded_small_classes": [],
+      "mcc": 0.9952895667501422,
+      "kappa": 0.995288968137608,
+      "top2": 0.9995024669347817,
+      "top3": 0.9999170778224636,
+      "roc_auc_macro_ovr": 0.9999768167440966,
+      "ap_macro": 0.9998397688940748,
+      "nll": 0.012976874597370625,
+      "brier": 0.006317334837762151,
+      "ece": 0.0010193550392457794,
+      "mce": 0.19178162709526392,
+      "mean_confidence": 0.9958999156951904,
+      "conf_correct": 0.9970315098762512,
+      "conf_wrong": 0.7268120050430298,
+      "group_accuracy": 0.9973464903188358
+    },
+    "yolo26m-cls": {
+      "n": 24119,
+      "accuracy": 0.9951905137028898,
+      "balanced_accuracy": 0.9951796455638975,
+      "precision_macro": 0.995183967989457,
+      "recall_macro": 0.9951796455638975,
+      "f1_macro": 0.9951788167742587,
+      "precision_weighted": 0.9951936345738475,
+      "recall_weighted": 0.9951905137028898,
+      "f1_weighted": 0.9951890862460853,
+      "precision_micro": 0.9951905137028898,
+      "recall_micro": 0.9951905137028898,
+      "f1_micro": 0.9951905137028898,
+      "f1_macro_excl_small": 0.9951788167742587,
+      "excluded_small_classes": [],
+      "mcc": 0.99459005912439,
+      "kappa": 0.994589312828221,
+      "top2": 0.9994610058460135,
+      "top3": 0.9998341556449273,
+      "roc_auc_macro_ovr": 0.9999767126818837,
+      "ap_macro": 0.9998279400207645,
+      "nll": 0.014135308563709259,
+      "brier": 0.007124224166496462,
+      "ece": 0.0007962671138392301,
+      "mce": 0.3481350839138031,
+      "mean_confidence": 0.9954462647438049,
+      "conf_correct": 0.9967610836029053,
+      "conf_wrong": 0.7233710885047913,
+      "group_accuracy": 0.997387951407604
+    }
+  }
+}

@@ -1,0 +1,2 @@
+A,B,n,acc_A,acc_B,diff,ci_lo,ci_hi,A_only_correct,B_only_correct,mcnemar_p
+yolo26l-cls,yolo26m-cls,743,0.7550471063257066,0.7550471063257066,0.0,-0.02288021534320323,0.021534320323014805,37,37,1.0

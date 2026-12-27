@@ -1,0 +1,21 @@
+{
+  "method": "Grad-CAM: final ResNet50 bottleneck (layer4[-1]), predicted-class logit gradients",
+  "class_specific": true,
+  "causal_attribution": false,
+  "target_class": 5,
+  "positive_map_nonconstant": true,
+  "map_normalization": "Per-image min/max for visualization; intensity is not comparable across images or models",
+  "spatial_contrast_available": true,
+  "sample_id": "plantdoc/tomato_early_blight/august-11-early-leaf-blight-single-leaf.jpg",
+  "model": "resnet50",
+  "seed": 42,
+  "true_class": "Early blight",
+  "predicted_class": "Septoria leaf spot",
+  "saved_probability": 0.940109,
+  "correct": false,
+  "selection_reason": "high-confidence incorrect",
+  "explanation_forward_class": "Septoria leaf spot",
+  "explanation_forward_probability": 0.9401788115501404,
+  "precision": "FP32 explanation; stored inference may use AMP",
+  "interpretation": "Attention flow/Grad-CAM is a post-hoc visualization; neither establishes causal symptom localization."
+}

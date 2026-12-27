@@ -1,0 +1,11 @@
+metric,ResNet50,ViT-B/16
+accuracy,0.7268 (SD N/A),0.7968 (SD N/A)
+macro_precision,0.6447 (SD N/A),0.7120 (SD N/A)
+macro_recall,0.6407 (SD N/A),0.7054 (SD N/A)
+macro_f1,0.6292 (SD N/A),0.7017 (SD N/A)
+weighted_f1,0.7137 (SD N/A),0.7894 (SD N/A)
+total_parameters,23526473.0000 (SD N/A),85805577.0000 (SD N/A)
+training_seconds,5875.7585 (SD N/A),11099.6606 (SD N/A)
+latency_ms,32.7624 (SD N/A),90.3401 (SD N/A)
+images_per_second,976.8017 (SD N/A),354.2234 (SD N/A)
+peak_allocated_mib,326.3496 (SD N/A),693.6377 (SD N/A)

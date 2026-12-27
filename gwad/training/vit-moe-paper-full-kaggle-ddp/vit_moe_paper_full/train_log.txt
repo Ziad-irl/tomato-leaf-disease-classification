@@ -1,0 +1,186 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+world=2 device=cuda:0 | train=112555 val=24119 test=24119 plantdoc=743
+
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 198/198 [00:00<00:00, 2669.57it/s]
+[transformers] [1mViTModel LOAD REPORT[0m from: google/vit-base-patch16-224-in21k
+Key                 | Status     |  | 
+--------------------+------------+--+-
+pooler.dense.weight | UNEXPECTED |  | 
+pooler.dense.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank0]:[W1219 16:49:17.057692137 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+NCCL version 2.32.3+cuda12.9
+
+[2026-12-19 16:49:18] 0597d4084078:61:61 [0] transport/rma_socket.cc:32 (ncclRmaSocketProxyInit) NCCL WARN RMA/Socket : rma_soc
+[2026-12-19 16:49:18] 0597d4084078:62:62 [1] transport/rma_socket.cc:32 (ncclRmaSocketProxyInit) NCCL WARN RMA/Socket : rma_socket requires GDRCopy; and GDR Copy is not available
+ket requires GDRCopy; and GDR Copy is not available
+params total=90,082,788 trainable=89,340,132 active/forward=87,294,373
+
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 198/198 [00:00<00:00, 3160.44it/s]
+[transformers] [1mViTModel LOAD REPORT[0m from: google/vit-base-patch16-224-in21k
+Key                 | Status     |  | 
+--------------------+------------+--+-
+pooler.dense.bias   | UNEXPECTED |  | 
+pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+steps/epoch=879 total_steps=10548 effective batch=128
+  ep 1/12 it 0/879 loss 4.6762 11 img/s (all GPUs) eta 167.9 min
+  ep 1/12 it 100/879 loss 2.2298 76 img/s (all GPUs) eta 21.9 min
+  ep 1/12 it 200/879 loss 1.4102 77 img/s (all GPUs) eta 18.7 min
+  ep 1/12 it 300/879 loss 1.4351 77 img/s (all GPUs) eta 15.9 min
+  ep 1/12 it 400/879 loss 1.5244 77 img/s (all GPUs) eta 13.2 min
+  ep 1/12 it 500/879 loss 0.7665 77 img/s (all GPUs) eta 10.5 min
+  ep 1/12 it 600/879 loss 1.0442 76 img/s (all GPUs) eta 7.8 min
+  ep 1/12 it 700/879 loss 0.9353 76 img/s (all GPUs) eta 5.0 min
+  ep 1/12 it 800/879 loss 0.7658 76 img/s (all GPUs) eta 2.2 min
+[epoch 1] train loss 1.4117 acc 0.9180 | val acc 0.9816 F1 0.9815 nll 0.0602 | gate(train) [0.017, 0.032, 0.029, 0.071, 0.213, 0.015, 0.011, 0.511, 0.013, 0.088] | 24.8+5.4 min  *best*
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 2/12 it 0/879 loss 0.7674 112 img/s (all GPUs) eta 16.7 min
+  ep 2/12 it 100/879 loss 0.6956 202 img/s (all GPUs) eta 8.2 min
+  ep 2/12 it 200/879 loss 0.8659 200 img/s (all GPUs) eta 7.2 min
+  ep 2/12 it 300/879 loss 0.6679 200 img/s (all GPUs) eta 6.2 min
+  ep 2/12 it 400/879 loss 0.6934 200 img/s (all GPUs) eta 5.1 min
+  ep 2/12 it 500/879 loss 0.6024 200 img/s (all GPUs) eta 4.0 min
+  ep 2/12 it 600/879 loss 0.5249 200 img/s (all GPUs) eta 3.0 min
+  ep 2/12 it 700/879 loss 0.7583 200 img/s (all GPUs) eta 1.9 min
+  ep 2/12 it 800/879 loss 0.6537 200 img/s (all GPUs) eta 0.8 min
+[epoch 2] train loss 0.7197 acc 0.9866 | val acc 0.9861 F1 0.9861 nll 0.0471 | gate(train) [0.001, 0.048, 0.002, 0.008, 0.645, 0.001, 0.001, 0.281, 0.001, 0.013] | 9.4+0.9 min  *best*
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 3/12 it 0/879 loss 0.6646 119 img/s (all GPUs) eta 15.7 min
+  ep 3/12 it 100/879 loss 0.4836 199 img/s (all GPUs) eta 8.4 min
+  ep 3/12 it 200/879 loss 0.5253 200 img/s (all GPUs) eta 7.2 min
+  ep 3/12 it 300/879 loss 0.4286 200 img/s (all GPUs) eta 6.2 min
+  ep 3/12 it 400/879 loss 0.3795 201 img/s (all GPUs) eta 5.1 min
+  ep 3/12 it 500/879 loss 0.3319 201 img/s (all GPUs) eta 4.0 min
+  ep 3/12 it 600/879 loss 0.3411 201 img/s (all GPUs) eta 2.9 min
+  ep 3/12 it 700/879 loss 0.4486 201 img/s (all GPUs) eta 1.9 min
+  ep 3/12 it 800/879 loss 0.6225 201 img/s (all GPUs) eta 0.8 min
+[epoch 3] train loss 0.4585 acc 0.9925 | val acc 0.9922 F1 0.9922 nll 0.0290 | gate(train) [0.0, 0.21, 0.001, 0.078, 0.668, 0.0, 0.0, 0.039, 0.0, 0.003] | 9.3+0.9 min  *best*
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 4/12 it 0/879 loss 0.3617 113 img/s (all GPUs) eta 16.6 min
+  ep 4/12 it 100/879 loss 0.4547 199 img/s (all GPUs) eta 8.3 min
+  ep 4/12 it 200/879 loss 0.3554 200 img/s (all GPUs) eta 7.2 min
+  ep 4/12 it 300/879 loss 0.3254 201 img/s (all GPUs) eta 6.1 min
+  ep 4/12 it 400/879 loss 0.5222 201 img/s (all GPUs) eta 5.1 min
+  ep 4/12 it 500/879 loss 0.3933 201 img/s (all GPUs) eta 4.0 min
+  ep 4/12 it 600/879 loss 0.2871 202 img/s (all GPUs) eta 2.9 min
+  ep 4/12 it 700/879 loss 0.3744 202 img/s (all GPUs) eta 1.9 min
+  ep 4/12 it 800/879 loss 0.3087 202 img/s (all GPUs) eta 0.8 min
+[epoch 4] train loss 0.3997 acc 0.9953 | val acc 0.9933 F1 0.9933 nll 0.0286 | gate(train) [0.0, 0.218, 0.0, 0.451, 0.316, 0.0, 0.0, 0.01, 0.0, 0.002] | 9.3+0.9 min  *best*
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 5/12 it 0/879 loss 0.4620 112 img/s (all GPUs) eta 16.7 min
+  ep 5/12 it 100/879 loss 0.3347 202 img/s (all GPUs) eta 8.2 min
+  ep 5/12 it 200/879 loss 0.3297 204 img/s (all GPUs) eta 7.1 min
+  ep 5/12 it 300/879 loss 0.2802 204 img/s (all GPUs) eta 6.0 min
+  ep 5/12 it 400/879 loss 0.3118 205 img/s (all GPUs) eta 5.0 min
+  ep 5/12 it 500/879 loss 0.3153 206 img/s (all GPUs) eta 3.9 min
+  ep 5/12 it 600/879 loss 0.3446 206 img/s (all GPUs) eta 2.9 min
+  ep 5/12 it 700/879 loss 0.2876 206 img/s (all GPUs) eta 1.8 min
+  ep 5/12 it 800/879 loss 0.3842 206 img/s (all GPUs) eta 0.8 min
+[epoch 5] train loss 0.3303 acc 0.9975 | val acc 0.9927 F1 0.9927 nll 0.0335 | gate(train) [0.0, 0.219, 0.0, 0.658, 0.117, 0.0, 0.0, 0.004, 0.0, 0.001] | 9.1+0.9 min
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 6/12 it 0/879 loss 0.4988 118 img/s (all GPUs) eta 15.9 min
+  ep 6/12 it 100/879 loss 0.3720 202 img/s (all GPUs) eta 8.2 min
+  ep 6/12 it 200/879 loss 0.3024 204 img/s (all GPUs) eta 7.1 min
+  ep 6/12 it 300/879 loss 0.3047 204 img/s (all GPUs) eta 6.0 min
+  ep 6/12 it 400/879 loss 0.3351 205 img/s (all GPUs) eta 5.0 min
+  ep 6/12 it 500/879 loss 0.2984 206 img/s (all GPUs) eta 3.9 min
+  ep 6/12 it 600/879 loss 0.2824 206 img/s (all GPUs) eta 2.9 min
+  ep 6/12 it 700/879 loss 0.3091 207 img/s (all GPUs) eta 1.8 min
+  ep 6/12 it 800/879 loss 0.2873 207 img/s (all GPUs) eta 0.8 min
+[epoch 6] train loss 0.3148 acc 0.9985 | val acc 0.9931 F1 0.9931 nll 0.0400 | gate(train) [0.0, 0.22, 0.0, 0.768, 0.008, 0.0, 0.0, 0.003, 0.0, 0.001] | 9.1+0.9 min
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 7/12 it 0/879 loss 0.2929 117 img/s (all GPUs) eta 16.0 min
+  ep 7/12 it 100/879 loss 0.2891 206 img/s (all GPUs) eta 8.1 min
+  ep 7/12 it 200/879 loss 0.3847 207 img/s (all GPUs) eta 7.0 min
+  ep 7/12 it 300/879 loss 0.3005 207 img/s (all GPUs) eta 5.9 min
+  ep 7/12 it 400/879 loss 0.3477 208 img/s (all GPUs) eta 4.9 min
+  ep 7/12 it 500/879 loss 0.2858 208 img/s (all GPUs) eta 3.9 min
+  ep 7/12 it 600/879 loss 0.2921 208 img/s (all GPUs) eta 2.8 min
+  ep 7/12 it 700/879 loss 0.3082 208 img/s (all GPUs) eta 1.8 min
+  ep 7/12 it 800/879 loss 0.2765 208 img/s (all GPUs) eta 0.8 min
+[epoch 7] train loss 0.3151 acc 0.9987 | val acc 0.9960 F1 0.9960 nll 0.0259 | gate(train) [0.0, 0.247, 0.0, 0.741, 0.006, 0.0, 0.0, 0.004, 0.0, 0.001] | 9.0+0.9 min  *best*
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 8/12 it 0/879 loss 0.2885 121 img/s (all GPUs) eta 15.4 min
+  ep 8/12 it 100/879 loss 0.2752 205 img/s (all GPUs) eta 8.1 min
+  ep 8/12 it 200/879 loss 0.2774 207 img/s (all GPUs) eta 7.0 min
+  ep 8/12 it 300/879 loss 0.6319 207 img/s (all GPUs) eta 6.0 min
+  ep 8/12 it 400/879 loss 0.2808 208 img/s (all GPUs) eta 4.9 min
+  ep 8/12 it 500/879 loss 0.2760 208 img/s (all GPUs) eta 3.9 min
+  ep 8/12 it 600/879 loss 0.2777 208 img/s (all GPUs) eta 2.8 min
+  ep 8/12 it 700/879 loss 0.2783 209 img/s (all GPUs) eta 1.8 min
+  ep 8/12 it 800/879 loss 0.3419 209 img/s (all GPUs) eta 0.8 min
+[epoch 8] train loss 0.2882 acc 0.9995 | val acc 0.9965 F1 0.9965 nll 0.0285 | gate(train) [0.0, 0.328, 0.0, 0.667, 0.003, 0.0, 0.0, 0.001, 0.0, 0.001] | 9.0+0.9 min  *best*
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 9/12 it 0/879 loss 0.2863 114 img/s (all GPUs) eta 16.4 min
+  ep 9/12 it 100/879 loss 0.2779 208 img/s (all GPUs) eta 8.0 min
+  ep 9/12 it 200/879 loss 0.2770 209 img/s (all GPUs) eta 6.9 min
+  ep 9/12 it 300/879 loss 0.2775 210 img/s (all GPUs) eta 5.9 min
+  ep 9/12 it 400/879 loss 0.2751 210 img/s (all GPUs) eta 4.8 min
+  ep 9/12 it 500/879 loss 0.2844 211 img/s (all GPUs) eta 3.8 min
+  ep 9/12 it 600/879 loss 0.2836 211 img/s (all GPUs) eta 2.8 min
+  ep 9/12 it 700/879 loss 0.2764 211 img/s (all GPUs) eta 1.8 min
+  ep 9/12 it 800/879 loss 0.4226 211 img/s (all GPUs) eta 0.8 min
+[epoch 9] train loss 0.2837 acc 0.9997 | val acc 0.9964 F1 0.9964 nll 0.0262 | gate(train) [0.0, 0.329, 0.0, 0.667, 0.002, 0.0, 0.0, 0.001, 0.0, 0.001] | 8.9+0.9 min
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 10/12 it 0/879 loss 0.2722 118 img/s (all GPUs) eta 15.9 min
+  ep 10/12 it 100/879 loss 0.2779 207 img/s (all GPUs) eta 8.0 min
+  ep 10/12 it 200/879 loss 0.3058 209 img/s (all GPUs) eta 6.9 min
+  ep 10/12 it 300/879 loss 0.2745 209 img/s (all GPUs) eta 5.9 min
+  ep 10/12 it 400/879 loss 0.2777 209 img/s (all GPUs) eta 4.9 min
+  ep 10/12 it 500/879 loss 0.2717 209 img/s (all GPUs) eta 3.9 min
+  ep 10/12 it 600/879 loss 0.2829 210 img/s (all GPUs) eta 2.8 min
+  ep 10/12 it 700/879 loss 0.2775 210 img/s (all GPUs) eta 1.8 min
+  ep 10/12 it 800/879 loss 0.2746 210 img/s (all GPUs) eta 0.8 min
+[epoch 10] train loss 0.2807 acc 0.9998 | val acc 0.9966 F1 0.9966 nll 0.0277 | gate(train) [0.0, 0.33, 0.0, 0.667, 0.001, 0.0, 0.0, 0.001, 0.0, 0.001] | 8.9+0.9 min  *best*
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 11/12 it 0/879 loss 0.2745 121 img/s (all GPUs) eta 15.4 min
+  ep 11/12 it 100/879 loss 0.2799 208 img/s (all GPUs) eta 8.0 min
+  ep 11/12 it 200/879 loss 0.2743 210 img/s (all GPUs) eta 6.9 min
+  ep 11/12 it 300/879 loss 0.2814 210 img/s (all GPUs) eta 5.9 min
+  ep 11/12 it 400/879 loss 0.2713 210 img/s (all GPUs) eta 4.9 min
+  ep 11/12 it 500/879 loss 0.2779 210 img/s (all GPUs) eta 3.8 min
+  ep 11/12 it 600/879 loss 0.3191 210 img/s (all GPUs) eta 2.8 min
+  ep 11/12 it 700/879 loss 0.2746 210 img/s (all GPUs) eta 1.8 min
+  ep 11/12 it 800/879 loss 0.2829 210 img/s (all GPUs) eta 0.8 min
+[epoch 11] train loss 0.2798 acc 0.9998 | val acc 0.9966 F1 0.9966 nll 0.0282 | gate(train) [0.0, 0.33, 0.0, 0.667, 0.001, 0.0, 0.0, 0.001, 0.0, 0.001] | 8.9+0.9 min  *best*
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+  ep 12/12 it 0/879 loss 0.2803 118 img/s (all GPUs) eta 15.9 min
+  ep 12/12 it 100/879 loss 0.2861 208 img/s (all GPUs) eta 8.0 min
+  ep 12/12 it 200/879 loss 0.2786 209 img/s (all GPUs) eta 6.9 min
+  ep 12/12 it 300/879 loss 0.2814 209 img/s (all GPUs) eta 5.9 min
+  ep 12/12 it 400/879 loss 0.2786 210 img/s (all GPUs) eta 4.9 min
+  ep 12/12 it 500/879 loss 0.2828 210 img/s (all GPUs) eta 3.8 min
+  ep 12/12 it 600/879 loss 0.2786 210 img/s (all GPUs) eta 2.8 min
+  ep 12/12 it 700/879 loss 0.2861 210 img/s (all GPUs) eta 1.8 min
+  ep 12/12 it 800/879 loss 0.2744 209 img/s (all GPUs) eta 0.8 min
+[epoch 12] train loss 0.2790 acc 0.9999 | val acc 0.9966 F1 0.9966 nll 0.0284 | gate(train) [0.0, 0.33, 0.0, 0.667, 0.001, 0.0, 0.0, 0.001, 0.0, 0.001] | 8.9+0.9 min
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+loaded best checkpoint (epoch 11, val acc 0.9966); evaluating ...
+  val: acc 0.9966  macroF1 0.9966
+  test: acc 0.9970  macroF1 0.9970
+  plantdoc: acc 0.7914  macroF1 0.6944
+done. total training time 140.0 min. outputs in /kaggle/working/vit_moe_paper_full
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)

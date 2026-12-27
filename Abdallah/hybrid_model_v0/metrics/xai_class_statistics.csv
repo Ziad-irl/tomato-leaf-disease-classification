@@ -1,0 +1,10 @@
+cls,n,gradcam_centre_mass,rollout_centre_mass,gradcam_entropy,rollout_entropy,gradcam_vs_rollout_corr
+bacterial_spot,110,0.3650,0.4222,4.0768,4.4524,
+early_blight,88,0.3732,0.4419,3.2399,4.3208,
+healthy,63,0.2716,0.4294,2.7294,4.7126,
+late_blight,111,0.2346,0.4760,2.4798,4.2557,
+leaf_mold,91,0.1901,0.4132,3.9341,4.2437,
+mosaic_virus,54,0.3440,0.3904,3.2829,4.5771,
+septoria_leaf_spot,149,0.3509,0.4057,3.6433,4.4686,
+spider_mites,2,0.3253,0.4171,4.5017,4.4371,0.2159
+yellow_leaf_curl,75,0.3231,0.3809,2.9489,4.6761,

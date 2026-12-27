@@ -1,0 +1,21 @@
+{
+  "method": "Grad-CAM: final ResNet50 bottleneck (layer4[-1]), predicted-class logit gradients",
+  "class_specific": true,
+  "causal_attribution": false,
+  "target_class": 1,
+  "positive_map_nonconstant": true,
+  "map_normalization": "Per-image min/max for visualization; intensity is not comparable across images or models",
+  "spatial_contrast_available": true,
+  "sample_id": "plantdoc/tomato_early_blight/BCH%20medium%20thumbnail%20for%20upload%20%2836%29.jpg",
+  "model": "resnet50",
+  "seed": 42,
+  "true_class": "Early blight",
+  "predicted_class": "Early blight",
+  "saved_probability": 0.84192914,
+  "correct": true,
+  "selection_reason": "nearest median confidence within true class",
+  "explanation_forward_class": "Early blight",
+  "explanation_forward_probability": 0.8421111702919006,
+  "precision": "FP32 explanation; stored inference may use AMP",
+  "interpretation": "Attention flow/Grad-CAM is a post-hoc visualization; neither establishes causal symptom localization."
+}

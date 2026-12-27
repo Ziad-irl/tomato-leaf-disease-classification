@@ -1,0 +1,6 @@
+,bacterial,fungal,healthy,pest,viral
+bacterial,61,39,7,0,3
+fungal,9,417,6,1,6
+healthy,1,1,60,0,1
+pest,1,1,0,0,0
+viral,2,7,11,0,109

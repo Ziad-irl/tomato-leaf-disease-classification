@@ -1,0 +1,25 @@
+{
+  "method": "Attention rollout: head mean, residual identity, row normalization, successive layer composition, CLS-to-patch",
+  "class_specific": false,
+  "causal_attribution": false,
+  "selected_layers": [
+    1,
+    7,
+    12
+  ],
+  "max_logit_capture_difference": 2.384185791015625e-06,
+  "map_normalization": "Per-image min/max for visualization; intensity is not comparable across images or models",
+  "spatial_contrast_available": true,
+  "sample_id": "plantdoc/tomato_bacterial_spot/3bacterial-canker1.jpg",
+  "model": "vit_b_16",
+  "seed": 42,
+  "true_class": "Bacterial spot",
+  "predicted_class": "Bacterial spot",
+  "saved_probability": 0.82523566,
+  "correct": true,
+  "selection_reason": "nearest median confidence within true class",
+  "explanation_forward_class": "Bacterial spot",
+  "explanation_forward_probability": 0.8247682452201843,
+  "precision": "FP32 explanation; stored inference may use AMP",
+  "interpretation": "Attention flow/Grad-CAM is a post-hoc visualization; neither establishes causal symptom localization."
+}

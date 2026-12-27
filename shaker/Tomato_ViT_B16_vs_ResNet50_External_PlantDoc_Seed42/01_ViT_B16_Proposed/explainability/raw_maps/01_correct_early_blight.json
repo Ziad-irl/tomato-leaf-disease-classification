@@ -1,0 +1,25 @@
+{
+  "method": "Attention rollout: head mean, residual identity, row normalization, successive layer composition, CLS-to-patch",
+  "class_specific": false,
+  "causal_attribution": false,
+  "selected_layers": [
+    1,
+    7,
+    12
+  ],
+  "max_logit_capture_difference": 2.562999725341797e-06,
+  "map_normalization": "Per-image min/max for visualization; intensity is not comparable across images or models",
+  "spatial_contrast_available": true,
+  "sample_id": "plantdoc/tomato_early_blight/Early-blight-660x440.jpg",
+  "model": "vit_b_16",
+  "seed": 42,
+  "true_class": "Early blight",
+  "predicted_class": "Early blight",
+  "saved_probability": 0.9402278,
+  "correct": true,
+  "selection_reason": "nearest median confidence within true class",
+  "explanation_forward_class": "Early blight",
+  "explanation_forward_probability": 0.9403862953186035,
+  "precision": "FP32 explanation; stored inference may use AMP",
+  "interpretation": "Attention flow/Grad-CAM is a post-hoc visualization; neither establishes causal symptom localization."
+}

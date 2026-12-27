@@ -1,0 +1,6 @@
+,deletion,insertion
+gradcam,0.6049,0.7320
+gradcampp,0.5633,0.7811
+rollout,0.5653,0.7629
+fused,0.5963,0.7352
+random,0.3579,0.3557

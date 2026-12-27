@@ -1,0 +1,49 @@
+{
+  "TRAIN_ROOT": "/kaggle/input/datasets/mohamedgwad/balanced-classifier-plantdoc",
+  "TEST_ROOT": "/kaggle/input/datasets/mohamedgwad/plan-doc",
+  "TEACHER_CKPT": "/kaggle/input/models/mohamedgwad/last-ema-pth/tensorflow2/default/1/last_ema.pth",
+  "WORK_DIR": "/kaggle/working",
+  "CACHE_DIR": "/tmp/distill_cache",
+  "STUDENT": "vit_small_patch14_dinov2.lvd142m",
+  "PRETRAINED": true,
+  "RUNS": {
+    "baseline": [
+      0.0,
+      0.0
+    ],
+    "logits": [
+      0.7,
+      0.0
+    ],
+    "features": [
+      0.7,
+      1.0
+    ]
+  },
+  "FINAL_RUN": "features",
+  "FIELD_LABELED_ROOT": null,
+  "FIELD_UNLABELED_ROOT": null,
+  "FIELD_FRAC": 0.1,
+  "UNLABELED_PER_BATCH": 16,
+  "TEMPERATURE": 2.0,
+  "IMG": 224,
+  "EPOCHS": 30,
+  "PER_CLASS_PER_EPOCH": 4000,
+  "BATCH_PER_GPU": 64,
+  "WORKERS": 2,
+  "SEED": 42,
+  "LR": 6e-05,
+  "HEAD_LR": 0.0004,
+  "LAYER_DECAY": 0.8,
+  "MIN_LR": 1e-06,
+  "WD": 0.05,
+  "WARMUP_EPOCHS": 1.0,
+  "DROP_PATH": 0.1,
+  "EMA_DECAY": 0.999,
+  "MIXUP": 0.2,
+  "CUTMIX": 1.0,
+  "MIX_PROB": 0.5,
+  "LABEL_SMOOTH": 0.1,
+  "MONITOR_VAL_PER_CLASS": 150,
+  "EXPECTED_TEACHER_ACC": 0.8273
+}

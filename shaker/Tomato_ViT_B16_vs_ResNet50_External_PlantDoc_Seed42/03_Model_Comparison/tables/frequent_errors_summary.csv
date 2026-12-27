@@ -1,0 +1,82 @@
+model,true_class,predicted_class,mean_count,std_count,min_count,max_count,n_seeds
+resnet50,Bacterial spot,Septoria leaf spot,36.0,N/A,36,36,1
+resnet50,Yellow leaf curl virus,Mosaic virus,20.0,N/A,20,20,1
+resnet50,Bacterial spot,Early blight,10.0,N/A,10,10,1
+resnet50,Leaf mold,Late blight,9.0,N/A,9,9,1
+resnet50,Septoria leaf spot,Bacterial spot,8.0,N/A,8,8,1
+resnet50,Bacterial spot,Late blight,7.0,N/A,7,7,1
+resnet50,Bacterial spot,Leaf mold,7.0,N/A,7,7,1
+resnet50,Bacterial spot,Healthy,6.0,N/A,6,6,1
+resnet50,Early blight,Septoria leaf spot,6.0,N/A,6,6,1
+resnet50,Late blight,Early blight,6.0,N/A,6,6,1
+resnet50,Yellow leaf curl virus,Healthy,6.0,N/A,6,6,1
+resnet50,Leaf mold,Early blight,5.0,N/A,5,5,1
+resnet50,Leaf mold,Healthy,5.0,N/A,5,5,1
+resnet50,Leaf mold,Septoria leaf spot,5.0,N/A,5,5,1
+resnet50,Mosaic virus,Healthy,5.0,N/A,5,5,1
+resnet50,Yellow leaf curl virus,Bacterial spot,5.0,N/A,5,5,1
+resnet50,Yellow leaf curl virus,Early blight,5.0,N/A,5,5,1
+resnet50,Early blight,Bacterial spot,4.0,N/A,4,4,1
+resnet50,Healthy,Mosaic virus,4.0,N/A,4,4,1
+resnet50,Early blight,Late blight,3.0,N/A,3,3,1
+resnet50,Mosaic virus,Bacterial spot,3.0,N/A,3,3,1
+resnet50,Mosaic virus,Yellow leaf curl virus,3.0,N/A,3,3,1
+resnet50,Septoria leaf spot,Early blight,3.0,N/A,3,3,1
+resnet50,Early blight,Leaf mold,2.0,N/A,2,2,1
+resnet50,Healthy,Bacterial spot,2.0,N/A,2,2,1
+resnet50,Late blight,Bacterial spot,2.0,N/A,2,2,1
+resnet50,Late blight,Mosaic virus,2.0,N/A,2,2,1
+resnet50,Leaf mold,Bacterial spot,2.0,N/A,2,2,1
+resnet50,Mosaic virus,Leaf mold,2.0,N/A,2,2,1
+resnet50,Mosaic virus,Septoria leaf spot,2.0,N/A,2,2,1
+resnet50,Septoria leaf spot,Healthy,2.0,N/A,2,2,1
+resnet50,Spider mites,Bacterial spot,2.0,N/A,2,2,1
+resnet50,Yellow leaf curl virus,Late blight,2.0,N/A,2,2,1
+resnet50,Yellow leaf curl virus,Leaf mold,2.0,N/A,2,2,1
+resnet50,Bacterial spot,Mosaic virus,1.0,N/A,1,1,1
+resnet50,Bacterial spot,Yellow leaf curl virus,1.0,N/A,1,1,1
+resnet50,Healthy,Late blight,1.0,N/A,1,1,1
+resnet50,Leaf mold,Mosaic virus,1.0,N/A,1,1,1
+resnet50,Leaf mold,Spider mites,1.0,N/A,1,1,1
+resnet50,Leaf mold,Yellow leaf curl virus,1.0,N/A,1,1,1
+resnet50,Septoria leaf spot,Late blight,1.0,N/A,1,1,1
+resnet50,Septoria leaf spot,Leaf mold,1.0,N/A,1,1,1
+resnet50,Septoria leaf spot,Mosaic virus,1.0,N/A,1,1,1
+resnet50,Septoria leaf spot,Yellow leaf curl virus,1.0,N/A,1,1,1
+vit_b_16,Bacterial spot,Septoria leaf spot,20.0,N/A,20,20,1
+vit_b_16,Yellow leaf curl virus,Mosaic virus,13.0,N/A,13,13,1
+vit_b_16,Bacterial spot,Late blight,11.0,N/A,11,11,1
+vit_b_16,Bacterial spot,Early blight,10.0,N/A,10,10,1
+vit_b_16,Leaf mold,Late blight,9.0,N/A,9,9,1
+vit_b_16,Bacterial spot,Leaf mold,6.0,N/A,6,6,1
+vit_b_16,Early blight,Late blight,6.0,N/A,6,6,1
+vit_b_16,Early blight,Septoria leaf spot,5.0,N/A,5,5,1
+vit_b_16,Late blight,Early blight,5.0,N/A,5,5,1
+vit_b_16,Septoria leaf spot,Bacterial spot,5.0,N/A,5,5,1
+vit_b_16,Septoria leaf spot,Early blight,5.0,N/A,5,5,1
+vit_b_16,Yellow leaf curl virus,Bacterial spot,5.0,N/A,5,5,1
+vit_b_16,Yellow leaf curl virus,Septoria leaf spot,5.0,N/A,5,5,1
+vit_b_16,Leaf mold,Bacterial spot,4.0,N/A,4,4,1
+vit_b_16,Leaf mold,Healthy,4.0,N/A,4,4,1
+vit_b_16,Leaf mold,Septoria leaf spot,4.0,N/A,4,4,1
+vit_b_16,Yellow leaf curl virus,Healthy,4.0,N/A,4,4,1
+vit_b_16,Mosaic virus,Bacterial spot,3.0,N/A,3,3,1
+vit_b_16,Mosaic virus,Healthy,3.0,N/A,3,3,1
+vit_b_16,Mosaic virus,Yellow leaf curl virus,3.0,N/A,3,3,1
+vit_b_16,Early blight,Bacterial spot,2.0,N/A,2,2,1
+vit_b_16,Leaf mold,Yellow leaf curl virus,2.0,N/A,2,2,1
+vit_b_16,Spider mites,Bacterial spot,2.0,N/A,2,2,1
+vit_b_16,Yellow leaf curl virus,Early blight,2.0,N/A,2,2,1
+vit_b_16,Bacterial spot,Healthy,1.0,N/A,1,1,1
+vit_b_16,Bacterial spot,Yellow leaf curl virus,1.0,N/A,1,1,1
+vit_b_16,Healthy,Bacterial spot,1.0,N/A,1,1,1
+vit_b_16,Healthy,Late blight,1.0,N/A,1,1,1
+vit_b_16,Healthy,Mosaic virus,1.0,N/A,1,1,1
+vit_b_16,Leaf mold,Mosaic virus,1.0,N/A,1,1,1
+vit_b_16,Leaf mold,Spider mites,1.0,N/A,1,1,1
+vit_b_16,Mosaic virus,Late blight,1.0,N/A,1,1,1
+vit_b_16,Mosaic virus,Leaf mold,1.0,N/A,1,1,1
+vit_b_16,Septoria leaf spot,Healthy,1.0,N/A,1,1,1
+vit_b_16,Septoria leaf spot,Leaf mold,1.0,N/A,1,1,1
+vit_b_16,Septoria leaf spot,Yellow leaf curl virus,1.0,N/A,1,1,1
+vit_b_16,Yellow leaf curl virus,Leaf mold,1.0,N/A,1,1,1

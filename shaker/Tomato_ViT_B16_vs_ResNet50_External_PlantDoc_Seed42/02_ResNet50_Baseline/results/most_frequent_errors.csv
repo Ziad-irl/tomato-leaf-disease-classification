@@ -1,0 +1,45 @@
+true_class,predicted_class,count
+Bacterial spot,Septoria leaf spot,36
+Yellow leaf curl virus,Mosaic virus,20
+Bacterial spot,Early blight,10
+Leaf mold,Late blight,9
+Septoria leaf spot,Bacterial spot,8
+Bacterial spot,Leaf mold,7
+Bacterial spot,Late blight,7
+Bacterial spot,Healthy,6
+Late blight,Early blight,6
+Early blight,Septoria leaf spot,6
+Yellow leaf curl virus,Healthy,6
+Leaf mold,Septoria leaf spot,5
+Yellow leaf curl virus,Early blight,5
+Mosaic virus,Healthy,5
+Yellow leaf curl virus,Bacterial spot,5
+Leaf mold,Healthy,5
+Leaf mold,Early blight,5
+Early blight,Bacterial spot,4
+Healthy,Mosaic virus,4
+Early blight,Late blight,3
+Mosaic virus,Bacterial spot,3
+Mosaic virus,Yellow leaf curl virus,3
+Septoria leaf spot,Early blight,3
+Early blight,Leaf mold,2
+Spider mites,Bacterial spot,2
+Mosaic virus,Septoria leaf spot,2
+Healthy,Bacterial spot,2
+Septoria leaf spot,Healthy,2
+Leaf mold,Bacterial spot,2
+Late blight,Bacterial spot,2
+Yellow leaf curl virus,Late blight,2
+Yellow leaf curl virus,Leaf mold,2
+Late blight,Mosaic virus,2
+Mosaic virus,Leaf mold,2
+Bacterial spot,Mosaic virus,1
+Bacterial spot,Yellow leaf curl virus,1
+Leaf mold,Yellow leaf curl virus,1
+Leaf mold,Mosaic virus,1
+Leaf mold,Spider mites,1
+Healthy,Late blight,1
+Septoria leaf spot,Late blight,1
+Septoria leaf spot,Leaf mold,1
+Septoria leaf spot,Mosaic virus,1
+Septoria leaf spot,Yellow leaf curl virus,1

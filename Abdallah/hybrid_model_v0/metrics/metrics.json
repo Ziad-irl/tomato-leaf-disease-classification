@@ -1,0 +1,158 @@
+{
+  "n": 743,
+  "n_classes_present": 9,
+  "accuracy": 0.8088829071332436,
+  "balanced_accuracy": 0.7212585422577965,
+  "precision_macro": 0.7211537475988424,
+  "recall_macro": 0.7212585422577965,
+  "f1_macro": 0.7132089510870956,
+  "precision_weighted": 0.8154359507300905,
+  "recall_weighted": 0.8088829071332436,
+  "f1_weighted": 0.8032727782900861,
+  "precision_micro": 0.8088829071332436,
+  "recall_micro": 0.8088829071332436,
+  "f1_micro": 0.8088829071332436,
+  "mcc": 0.7811762668576175,
+  "cohen_kappa": 0.7787948674941294,
+  "top1_accuracy": 0.8088829071332436,
+  "top2_accuracy": 0.8721399730820996,
+  "top3_accuracy": 0.9044414535666218,
+  "nll": 0.8419248077803385,
+  "brier": 0.3259576880345571,
+  "ece": 0.08371816457928984,
+  "mce": 0.49608808798992643,
+  "mean_confidence": 0.892011200303014,
+  "mean_confidence_correct": 0.9049981549048002,
+  "mean_confidence_wrong": 0.8370452868123555,
+  "accuracy_ci95": [
+    0.7792732166890982,
+    0.8344549125168237
+  ],
+  "macro_f1_ci95": [
+    0.6840972800890366,
+    0.7365763063690313
+  ],
+  "auc_ovr_macro": 0.8859086122106892,
+  "avg_precision_macro": 0.7322067006783912,
+  "top_confusions": [
+    [
+      "bacterial_spot",
+      "septoria_leaf_spot",
+      22,
+      0.2
+    ],
+    [
+      "yellow_leaf_curl",
+      "mosaic_virus",
+      10,
+      0.13333333333333333
+    ],
+    [
+      "leaf_mold",
+      "late_blight",
+      9,
+      0.0989010989010989
+    ],
+    [
+      "bacterial_spot",
+      "early_blight",
+      8,
+      0.07272727272727272
+    ],
+    [
+      "bacterial_spot",
+      "late_blight",
+      8,
+      0.07272727272727272
+    ],
+    [
+      "septoria_leaf_spot",
+      "bacterial_spot",
+      8,
+      0.053691275167785234
+    ],
+    [
+      "bacterial_spot",
+      "healthy",
+      7,
+      0.06363636363636363
+    ],
+    [
+      "yellow_leaf_curl",
+      "healthy",
+      7,
+      0.09333333333333334
+    ],
+    [
+      "septoria_leaf_spot",
+      "early_blight",
+      6,
+      0.040268456375838924
+    ],
+    [
+      "leaf_mold",
+      "septoria_leaf_spot",
+      5,
+      0.054945054945054944
+    ]
+  ],
+  "temperature_diagnostic": {
+    "T": 1.19,
+    "nll": 0.8151608459531835,
+    "ece": 0.03479278822130521
+  },
+  "aurc": 0.12135862158210997,
+  "accuracy_at_coverage_90": 0.8535127055306427,
+  "accuracy_at_coverage_80": 0.8872053872053872,
+  "accuracy_at_coverage_70": 0.8923076923076924,
+  "accuracy_at_coverage_50": 0.8951612903225806,
+  "taxonomy": {
+    "group_acc_from_class_pred": 0.8707940780619112,
+    "group_acc_group_head": 0.8721399730820996,
+    "group_acc_router_layer0": 0.873485868102288,
+    "group_acc_router_layer1": 0.8721399730820996,
+    "class_wrong_but_group_right": 0.323943661971831
+  },
+  "expert_usage": [
+    {
+      "layer": 0,
+      "mean_gate": [
+        0.10005082935094833,
+        0.6299755573272705,
+        0.10954438894987106,
+        0.001484108972363174,
+        0.1589449793100357
+      ],
+      "top1_fraction": [
+        0.09825033647375504,
+        0.629878869448183,
+        0.11036339165545088,
+        0.0013458950201884253,
+        0.1601615074024226
+      ],
+      "dead_experts": [
+        "pest"
+      ]
+    },
+    {
+      "layer": 1,
+      "mean_gate": [
+        0.10012377053499222,
+        0.6285812258720398,
+        0.11114861071109772,
+        0.0015071851667016745,
+        0.1586393117904663
+      ],
+      "top1_fraction": [
+        0.09825033647375504,
+        0.6271870794078062,
+        0.11305518169582772,
+        0.0013458950201884253,
+        0.1601615074024226
+      ],
+      "dead_experts": [
+        "pest"
+      ]
+    }
+  ]
+}

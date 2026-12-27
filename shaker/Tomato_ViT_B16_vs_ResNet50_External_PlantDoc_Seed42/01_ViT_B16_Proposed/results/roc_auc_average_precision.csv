@@ -1,0 +1,10 @@
+label,class_name,positive_support,negative_support,positive_groups,negative_groups,roc_auc,average_precision,status,model,seed
+0,Bacterial spot,110,633,110,633,0.8666738474795347,0.6537312693429509,Supported,vit_b_16,42
+1,Early blight,88,655,88,655,0.968025676613463,0.9033275519183507,Supported,vit_b_16,42
+2,Healthy,63,680,63,680,0.9789215686274509,0.957358535322636,Supported,vit_b_16,42
+3,Late blight,111,632,111,632,0.9843910366062264,0.9423298336468283,Supported,vit_b_16,42
+4,Leaf mold,91,652,91,652,0.941979033236702,0.8639277599161593,Supported,vit_b_16,42
+5,Septoria leaf spot,149,594,149,594,0.9678722346507581,0.8716563715938572,Supported,vit_b_16,42
+6,Spider mites,2,741,2,741,N/A,N/A,N/A — insufficient external test support,vit_b_16,42
+7,Mosaic virus,54,689,54,689,0.9784980917056388,0.7718924935118614,Supported,vit_b_16,42
+8,Yellow leaf curl virus,75,668,75,668,0.9312075848303394,0.8019262199003032,Supported,vit_b_16,42

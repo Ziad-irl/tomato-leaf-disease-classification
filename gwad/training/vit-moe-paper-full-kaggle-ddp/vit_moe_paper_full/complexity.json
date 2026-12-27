@@ -1,0 +1,6 @@
+{
+  "params_total": 90082788,
+  "params_active": 87294373,
+  "gflops": 35.134674432,
+  "weights_fp32_mb": 343.63856506347656
+}

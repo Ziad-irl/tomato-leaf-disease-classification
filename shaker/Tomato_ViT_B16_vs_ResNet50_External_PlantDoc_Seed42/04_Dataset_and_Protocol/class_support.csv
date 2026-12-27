@@ -1,0 +1,10 @@
+class,train,val,test
+Bacterial spot,17877,0,110
+Early blight,17840,0,88
+Healthy,17907,0,63
+Late blight,17744,0,111
+Leaf mold,17868,0,91
+Septoria leaf spot,17722,0,149
+Spider mites,17995,0,2
+Mosaic virus,17899,0,54
+Yellow leaf curl virus,17941,0,75

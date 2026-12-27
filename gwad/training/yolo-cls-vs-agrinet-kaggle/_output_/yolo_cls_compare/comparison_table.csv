@@ -1,0 +1,9 @@
+model,PlantDoc acc,macro-F1,params (M),GFLOPs
+AgriNet-V2,0.8089,0.7132,13.51,3.421
+Pretrained ViT-B/16 (linear head),0.7968,0.7017,85.81,
+Paper ViT-MoE full (ViT-MoE run),0.7914,0.6944,90.08,35.13
+MambaVision-T-MoE,0.7873,0.6943,91.15,12.991
+Earlier ViT-MoE (no reg.),0.7604,0.6707,88.28,35.131
+yolo26m-cls (this run),0.7550471063257066,0.6637439278876537,10.353161,4.81096064
+yolo26l-cls (this run),0.7550471063257066,0.6645647155358994,12.829961,6.046155776
+Pretrained ResNet50,0.7268,0.6292,23.53,

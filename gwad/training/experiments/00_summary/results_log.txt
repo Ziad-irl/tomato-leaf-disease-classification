@@ -1,0 +1,302 @@
+trained on our dataset on  10 classes  by mistake
+(trained on the whole augmented dataset spliting after augmentation)
+=================================================================
+  PLANTDOC CROSS-DATASET EVALUATION RESULTS (9 MATCHING CLASSES)
+=================================================================
+  Classes evaluated:          9
+  Total test samples:         743
+─────────────────────────────────────────────────────────────────
+  Top-1 Accuracy:             0.8170  (81.70%)
+  Macro F1-Score:             0.7238
+  Weighted F1-Score:          0.8105
+  Weighted Precision:         0.8187
+  Weighted Recall:            0.8170
+=================================================================
+
+Unconstrained (Full 10-Class) Benchmark:
+  Unconstrained Accuracy:        0.8170  (81.70%)
+  Predictions for 'target_spot': 0 / 743 (0.00%) [absent from PlantDoc]
+=================================================================
+
+Per-Class Classification Report (9 Matching Classes):
+                  precision    recall  f1-score   support
+
+yellow_leaf_curl     0.8750    0.7467    0.8058        75
+     late_blight     0.8120    0.9730    0.8852       111
+  bacterial_spot     0.7703    0.5182    0.6196       110
+         healthy     0.8551    0.9365    0.8939        63
+   septoria_spot     0.8095    0.9128    0.8580       149
+       leaf_mold     0.8800    0.7253    0.7952        91
+    early_blight     0.8316    0.8977    0.8634        88
+    spider_mites     0.0000    0.0000    0.0000         2
+    mosaic_virus     0.7419    0.8519    0.7931        54
+
+        accuracy                         0.8170       743
+       macro avg     0.7306    0.7291    0.7238       743
+    weighted avg     0.8187    0.8170    0.8105       743
+
+
+##############################################################################################################################################
+
+============================================================
+trained on our dataset the matching 9 classes only to PLANTDOC CROSS-DATASET EVALUATION RESULTS
+(trained on the whole augmented dataset spliting after augmentation)
+============================================================
+  Classes evaluated: 9
+  Total images:      743
+────────────────────────────────────────────────────────────
+  Accuracy:            0.7927
+  Macro F1-Score:      0.6978
+  Weighted F1-Score:   0.7834
+  Weighted Precision:  0.8020
+  Weighted Recall:     0.7927
+============================================================
+
+Per-Class Classification Report:
+                  precision    recall  f1-score   support
+
+yellow_leaf_curl     0.9615    0.6667    0.7874        75
+     late_blight     0.8015    0.9459    0.8678       111
+  bacterial_spot     0.7812    0.4545    0.5747       110
+         healthy     0.7317    0.9524    0.8276        63
+   septoria_spot     0.7727    0.9128    0.8369       149
+       leaf_mold     0.8800    0.7253    0.7952        91
+    early_blight     0.7822    0.8977    0.8360        88
+    spider_mites     0.0000    0.0000    0.0000         2
+    mosaic_virus     0.7167    0.7963    0.7544        54
+
+        accuracy                         0.7927       743
+       macro avg     0.7142    0.7057    0.6978       743
+    weighted avg     0.8020    0.7927    0.7834       743
+
+##############################################################################################################################################
+
+============================================================
+trained on our dataset the matching 9 classes only to PLANTDOC CROSS-DATASET EVALUATION RESULTS (epoch 15)
+(trained on the spilted leak free version splitting before augmentation real val and test images)
+============================================================
+  Classes evaluated: 9
+  Total images:      743
+────────────────────────────────────────────────────────────
+  Accuracy:            0.7820
+  Macro F1-Score:      0.6907
+  Weighted F1-Score:   0.7737
+  Weighted Precision:  0.7899
+  Weighted Recall:     0.7820
+============================================================
+
+Per-Class Classification Report:
+                  precision    recall  f1-score   support
+
+yellow_leaf_curl     0.9434    0.6667    0.7812        75
+     late_blight     0.8110    0.9279    0.8655       111
+  bacterial_spot     0.7059    0.4364    0.5393       110
+         healthy     0.8000    0.8889    0.8421        63
+   septoria_spot     0.7657    0.8993    0.8272       149
+       leaf_mold     0.9014    0.7033    0.7901        91
+    early_blight     0.7524    0.8977    0.8187        88
+    spider_mites     0.0000    0.0000    0.0000         2
+    mosaic_virus     0.6620    0.8704    0.7520        54
+
+        accuracy                         0.7820       743
+       macro avg     0.7046    0.6990    0.6907       743
+    weighted avg     0.7899    0.7820    0.7737       743
+
+##############################################################################################################################################
+
+============================================================
+trained on our dataset on  the matching 9 classes to PLANTDOC CROSS-DATASET EVALUATION RESULTS (best epoch 12)
+(trained on the spilted leak free version splitting before augmentation real val and test images)
+============================================================
+  Classes evaluated: 9
+  Total images:      743
+────────────────────────────────────────────────────────────
+  Accuracy:            0.7779
+  Macro F1-Score:      0.6852
+  Weighted F1-Score:   0.7709
+  Weighted Precision:  0.7873
+  Weighted Recall:     0.7779
+============================================================
+
+Per-Class Classification Report:
+                  precision    recall  f1-score   support
+
+yellow_leaf_curl     0.9412    0.6400    0.7619        75
+     late_blight     0.8062    0.9369    0.8667       111
+  bacterial_spot     0.6892    0.4636    0.5543       110
+         healthy     0.7671    0.8889    0.8235        63
+   septoria_spot     0.7784    0.8725    0.8228       149
+       leaf_mold     0.9130    0.6923    0.7875        91
+    early_blight     0.7843    0.9091    0.8421        88
+    spider_mites     0.0000    0.0000    0.0000         2
+    mosaic_virus     0.6053    0.8519    0.7077        54
+
+        accuracy                         0.7779       743
+       macro avg     0.6983    0.6950    0.6852       743
+    weighted avg     0.7873    0.7779    0.7709       743
+
+##############################################################################################################################################
+
+plant village retrain on the matching 9 classes only 
+============================================================
+  PLANTDOC CROSS-DATASET EVALUATION RESULTS
+============================================================
+  Classes evaluated: 9
+  Total images:      743
+────────────────────────────────────────────────────────────
+  Accuracy:            0.3203
+  Macro F1-Score:      0.2045
+  Weighted F1-Score:   0.2544
+  Weighted Precision:  0.4057
+  Weighted Recall:     0.3203
+============================================================
+
+Per-Class Classification Report:
+                                               precision    recall  f1-score   support
+
+                      Tomato___Bacterial_spot     0.0000    0.0000    0.0000       110
+                        Tomato___Early_blight     0.5000    0.0909    0.1538        88
+                         Tomato___Late_blight     0.2198    1.0000    0.3604       111
+                           Tomato___Leaf_Mold     0.3077    0.0440    0.0769        91
+                  Tomato___Septoria_leaf_spot     0.5305    0.5839    0.5559       149
+Tomato___Spider_mites Two-spotted_spider_mite     0.0000    0.0000    0.0000         2
+       Tomato___Tomato_Yellow_Leaf_Curl_Virus     0.6000    0.1600    0.2526        75
+                 Tomato___Tomato_mosaic_virus     0.3333    0.0741    0.1212        54
+                             Tomato___healthy     1.0000    0.1905    0.3200        63
+
+                                     accuracy                         0.3203       743
+                                    macro avg     0.3879    0.2381    0.2045       743
+                                 weighted avg     0.4057    0.3203    0.2544       743
+
+
+
+
+
+##############################################################################################################################################
+
+
+
+
+
+
+paper wights trained on the whole plant village dataset  with REG 
+====================================================================
+  MOE_REG_PV200.pt ON PLANTDOC EVALUATION BENCHMARK
+====================================================================
+  Total test samples:     743
+  PlantDoc matching cats: 9 (no target_spot in PlantDoc)
+────────────────────────────────────────────────────────────────────
+  [1] CONSTRAINED 9 MATCHING CLASSES (Logit Masking):
+      Top-1 Accuracy:     0.2826  (28.26%)
+      Macro F1-Score:     0.1222
+      Weighted F1-Score:  0.1632
+      Weighted Precision: 0.1152
+      Weighted Recall:    0.2826
+────────────────────────────────────────────────────────────────────
+  [2] CONSTRAINED 10 TOMATO CLASSES (Includes target_spot output):
+      Top-1 Accuracy:     0.2490  (24.90%)
+      Macro F1-Score:     0.1176
+      Weighted F1-Score:  0.1750
+      'target_spot' leak: 208 / 743 (27.99%)
+====================================================================
+
+Per-Class Classification Report (Constrained 9 Matching Classes):
+                  precision    recall  f1-score   support
+
+yellow_leaf_curl     0.0000    0.0000    0.0000        75
+     late_blight     0.0000    0.0000    0.0000       111
+  bacterial_spot     0.0000    0.0000    0.0000       110
+         healthy     0.0000    0.0000    0.0000        63
+   septoria_spot     0.3739    0.8456    0.5185       149
+       leaf_mold     0.2285    0.6703    0.3408        91
+    early_blight     0.0000    0.0000    0.0000        88
+    spider_mites     0.0000    0.0000    0.0000         2
+    mosaic_virus     0.1679    0.4259    0.2408        54
+
+        accuracy                         0.2826       743
+       macro avg     0.0856    0.2158    0.1222       743
+    weighted avg     0.1152    0.2826    0.1632       743
+
+
+Per-Class Classification Report (Constrained 10-Class):
+                  precision    recall  f1-score   support
+
+yellow_leaf_curl     0.0000    0.0000    0.0000        75
+     late_blight     0.0000    0.0000    0.0000       111
+  bacterial_spot     0.0000    0.0000    0.0000       110
+         healthy     0.0000    0.0000    0.0000        63
+   septoria_spot     0.4146    0.7987    0.5459       149
+       leaf_mold     0.3141    0.5385    0.3968        91
+    early_blight     0.0000    0.0000    0.0000        88
+     target_spot     0.0000    0.0000    0.0000         0
+    spider_mites     0.0000    0.0000    0.0000         2
+    mosaic_virus     0.1848    0.3148    0.2329        54
+
+        accuracy                         0.2490       743
+       macro avg     0.0914    0.1652    0.1176       743
+    weighted avg     0.1350    0.2490    0.1750       743
+
+##############################################################################################################################################
+
+paper wights trained on the whole plant village dataset with  NOREG 
+====================================================================
+  MOE_NOREG_PV200.pt ON PLANTDOC EVALUATION BENCHMARK
+====================================================================
+  Total test samples:     743
+  PlantDoc matching cats: 9 (no target_spot in PlantDoc)
+────────────────────────────────────────────────────────────────────
+  [1] CONSTRAINED 9 MATCHING CLASSES (Logit Masking):
+      Top-1 Accuracy:     0.2476  (24.76%)
+      Macro F1-Score:     0.1070
+      Weighted F1-Score:  0.1539
+      Weighted Precision: 0.1226
+      Weighted Recall:    0.2476
+────────────────────────────────────────────────────────────────────
+  [2] CONSTRAINED 10 TOMATO CLASSES (Includes target_spot output):
+      Top-1 Accuracy:     0.1952  (19.52%)
+      Macro F1-Score:     0.0937
+      Weighted F1-Score:  0.1481
+      'target_spot' leak: 209 / 743 (28.13%)
+====================================================================
+
+Per-Class Classification Report (Constrained 9 Matching Classes):
+                  precision    recall  f1-score   support
+
+yellow_leaf_curl     0.0000    0.0000    0.0000        75
+     late_blight     0.0000    0.0000    0.0000       111
+  bacterial_spot     0.0000    0.0000    0.0000       110
+         healthy     0.0000    0.0000    0.0000        63
+   septoria_spot     0.4636    0.6846    0.5528       149
+       leaf_mold     0.1588    0.8132    0.2657        91
+    early_blight     0.0000    0.0000    0.0000        88
+    spider_mites     0.0000    0.0000    0.0000         2
+    mosaic_virus     0.1404    0.1481    0.1441        54
+
+        accuracy                         0.2476       743
+       macro avg     0.0848    0.1829    0.1070       743
+    weighted avg     0.1226    0.2476    0.1539       743
+
+
+Per-Class Classification Report (Constrained 10-Class):
+                  precision    recall  f1-score   support
+
+yellow_leaf_curl     0.0000    0.0000    0.0000        75
+     late_blight     0.0000    0.0000    0.0000       111
+  bacterial_spot     0.0000    0.0000    0.0000       110
+         healthy     0.0000    0.0000    0.0000        63
+   septoria_spot     0.4882    0.5570    0.5204       149
+       leaf_mold     0.1748    0.5934    0.2700        91
+    early_blight     0.0000    0.0000    0.0000        88
+     target_spot     0.0000    0.0000    0.0000         0
+    spider_mites     0.0000    0.0000    0.0000         2
+    mosaic_virus     0.1455    0.1481    0.1468        54
+
+        accuracy                         0.1952       743
+       macro avg     0.0808    0.1299    0.0937       743
+    weighted avg     0.1299    0.1952    0.1481       743
+
+
+
+##############################################################################################################################################
+
+
